@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T12:08:27.215310+00:00",
+  "updated_at": "2026-12-09T12:38:23.668646+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -37,6 +37,15 @@
       "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
       "frame_index": 4291,
       "posted_at": "2026-12-09T12:08:27.215298+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::12183",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 12183,
+      "posted_at": "2026-12-09T12:38:23.668633+00:00"
     }
   ]
 }
