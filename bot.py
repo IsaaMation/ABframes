@@ -6,32 +6,41 @@ import re
 import secrets
 import sys
 import time
-import urllib.error
 import urllib.parse
 import urllib.request
 import ssl
 
-# OpenCV's bundled FFmpeg may not automatically use the same trusted CA
-# bundle as Python's urllib. Pass Python's system CA bundle to FFmpeg while
-# keeping TLS certificate verification enabled. This avoids disabling HTTPS
-# verification for Internet Archive video streams.
+# -----------------------------------------------------------------------------
+# SSL CONFIGURATION
+# Give OpenCV's FFmpeg backend the system CA bundle while keeping TLS
+# certificate verification enabled.
+# -----------------------------------------------------------------------------
 _ssl_paths = ssl.get_default_verify_paths()
 _ca_candidates = [
     _ssl_paths.cafile,
     "/etc/ssl/certs/ca-certificates.crt",
+    "/usr/lib/ssl/cert.pem",
     "/etc/pki/tls/certs/ca-bundle.crt",
 ]
 _CA_BUNDLE = next(
-    (candidate for candidate in _ca_candidates if candidate and os.path.isfile(candidate)),
+    (
+        candidate
+        for candidate in _ca_candidates
+        if candidate and os.path.isfile(candidate)
+    ),
     None,
 )
+
 if _CA_BUNDLE:
     os.environ["OPENCV_FFMPEG_CAPTURE_OPTIONS"] = (
         f"ca_file;{_CA_BUNDLE}|tls_verify;1"
     )
     print(f"🔒 Configured OpenCV/FFmpeg to use trusted CA bundle: {_CA_BUNDLE}")
 else:
-    print("⚠️ No system CA bundle found for OpenCV/FFmpeg; HTTPS video verification may fail.")
+    print(
+        "⚠️ No system CA bundle found for OpenCV/FFmpeg; "
+        "HTTPS video verification may fail."
+    )
 
 import cv2
 from atproto import Client
@@ -40,38 +49,49 @@ from atproto.exceptions import AtProtocolError
 # -----------------------------------------------------------------------------
 # BLUESKY CONFIGURATION
 # -----------------------------------------------------------------------------
-HANDLE = "twistedfelixframes.bsky.social"
-_raw_app_password = os.getenv("BLUESKY_APP_PASSWORD") or os.getenv("BSKY_PASSWORD") or ""
+HANDLE = "astroblastooc.bsky.social"
+_raw_app_password = (
+    os.getenv("BLUESKY_APP_PASSWORD")
+    or os.getenv("BSKY_PASSWORD")
+    or ""
+)
 APP_PASSWORD = _raw_app_password.strip()
 
 # -----------------------------------------------------------------------------
-# INTERNET ARCHIVE EPISODE LIBRARY
-# The two directories currently contain 13 Season 1 MP4s and 8 Season 2 MP4s.
-# The directory is scanned at runtime so new MP4s can be picked up automatically.
+# INTERNET ARCHIVE CONFIGURATION
+# The Archive item contains 52 MPEG4 episode files: 26 in each season.
+# The item also has H.264 IA derivatives ending in '.ia.mp4'; those are
+# deliberately excluded so each episode appears only once in the random pool.
 # -----------------------------------------------------------------------------
-ARCHIVE_ROOT = (
-    "https://archive.org/download/"
-    "the-twisted-tales-of-felix-the-cat-ntsc_202506/"
+ARCHIVE_IDENTIFIER = "astroblast-series"
+ARCHIVE_ITEM_PAGE = f"https://archive.org/details/{ARCHIVE_IDENTIFIER}"
+ARCHIVE_DOWNLOAD_ROOT = f"https://archive.org/download/{ARCHIVE_IDENTIFIER}/"
+SERIES_TITLE = "Astroblast!"
+
+# Matches names such as:
+# Astroblast! S1E01 Spic 'n' Span.mp4
+EPISODE_FILENAME_RE = re.compile(
+    r"^Astroblast!\s+S(?P<season>\d{1,2})E(?P<episode>\d{1,2})\s+"
+    r"(?P<title>.+)\.mp4$",
+    re.IGNORECASE,
 )
-SEASON_DIRECTORIES = ("S01/", "S02/")
-SERIES_TITLE = "The Twisted Tales of Felix the Cat"
 
 # -----------------------------------------------------------------------------
 # POSTING / LOCAL STATE
 # -----------------------------------------------------------------------------
 MAX_BYTES = 950_000
-TARGET_ASPECT_RATIO = 4 / 3  # Width:height (4:3)
+TARGET_ASPECT_RATIO = 16 / 9  # Width:height (16:9)
 HISTORY_FILE = "random_frame_history.json"
 HISTORY_LIMIT = 250
 SESSION_FILE = "bsky_session.txt"
 TEMP_IMG = "temp_frame.png"
-DIRECTORY_TIMEOUT = 45
+REQUEST_TIMEOUT = 45
 VIDEO_OPEN_ATTEMPTS = 3
 BLUESKY_POST_ATTEMPTS = 3
 
 
-class ArchiveDirectoryParser(HTMLParser):
-    """Collect links from an Internet Archive directory index."""
+class ArchiveLinkParser(HTMLParser):
+    """Collect anchor hrefs from an Internet Archive item page or listing."""
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -85,99 +105,112 @@ class ArchiveDirectoryParser(HTMLParser):
             self.hrefs.append(href)
 
 
-def request_text(url, timeout=DIRECTORY_TIMEOUT):
+def request_text(url, timeout=REQUEST_TIMEOUT):
     request = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (compatible; RandomFrameBot/1.0)"},
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; ABframesRandomBot/1.0)"
+        },
     )
     with urllib.request.urlopen(request, timeout=timeout) as response:
         charset = response.headers.get_content_charset() or "utf-8"
         return response.read().decode(charset, errors="replace")
 
 
+def parse_episode_links(html, source_url):
+    """Extract only the normal MPEG4 episode files, excluding .ia.mp4 copies."""
+    parser = ArchiveLinkParser()
+    parser.feed(html)
+
+    episodes_by_key = {}
+    for href in parser.hrefs:
+        if href.startswith(("#", "?", "../", "./")):
+            continue
+
+        absolute_url = urllib.parse.urljoin(source_url, href)
+        parsed = urllib.parse.urlsplit(absolute_url)
+        filename = urllib.parse.unquote(parsed.path.rsplit("/", 1)[-1])
+
+        if not filename.lower().endswith(".mp4"):
+            continue
+        if filename.lower().endswith(".ia.mp4"):
+            continue
+
+        match = EPISODE_FILENAME_RE.match(filename)
+        if not match:
+            continue
+
+        season = int(match.group("season"))
+        episode_number = int(match.group("episode"))
+        title = match.group("title").strip().rstrip(".")
+
+        # Construct the canonical Archive download URL from the original file
+        # name. quote() safely encodes spaces, apostrophes and punctuation.
+        encoded_filename = urllib.parse.quote(filename, safe="")
+        video_url = ARCHIVE_DOWNLOAD_ROOT + encoded_filename
+        key = (season, episode_number)
+
+        episodes_by_key[key] = {
+            "season": season,
+            "episode": episode_number,
+            "title": title,
+            "filename": filename,
+            "url": video_url,
+        }
+
+    return list(episodes_by_key.values())
+
+
 def fetch_episode_catalog():
-    """Discover MP4s in both season folders; ignore .sfk and other sidecar files."""
-    episodes = []
-    seen_urls = set()
+    """Read the Archive item page and discover the 52 MPEG4 episode files."""
+    urls_to_try = [ARCHIVE_ITEM_PAGE, ARCHIVE_DOWNLOAD_ROOT]
+    last_error = None
 
-    for season_directory in SEASON_DIRECTORIES:
-        directory_url = urllib.parse.urljoin(ARCHIVE_ROOT, season_directory)
-        print(f"📚 Reading episode directory: {season_directory}")
-
-        last_error = None
+    for page_url in urls_to_try:
+        print(f"📚 Reading Internet Archive listing: {page_url}")
         html = None
+
         for attempt in range(1, 4):
             try:
-                html = request_text(directory_url)
+                html = request_text(page_url)
                 break
             except Exception as exc:
                 last_error = exc
                 print(
-                    f"⚠️ Directory request attempt {attempt}/3 failed: {exc}"
+                    f"⚠️ Archive listing attempt {attempt}/3 failed: {exc}"
                 )
                 if attempt < 3:
                     time.sleep(attempt * 4)
 
         if html is None:
-            raise RuntimeError(
-                f"Could not read Internet Archive directory {directory_url}: "
-                f"{last_error}"
+            continue
+
+        episodes = parse_episode_links(html, page_url)
+        if episodes:
+            episodes.sort(
+                key=lambda item: (item["season"], item["episode"])
             )
+            season_counts = {}
+            for item in episodes:
+                season_counts[item["season"]] = (
+                    season_counts.get(item["season"], 0) + 1
+                )
+            for season in sorted(season_counts):
+                print(
+                    f"   Found {season_counts[season]} MPEG4 episode(s) "
+                    f"in Season {season}."
+                )
+            return episodes
 
-        parser = ArchiveDirectoryParser()
-        parser.feed(html)
-
-        season_found = 0
-        for href in parser.hrefs:
-            if href in ("../", "./") or href.startswith(("#", "?")):
-                continue
-
-            video_url = urllib.parse.urljoin(directory_url, href)
-            path = urllib.parse.urlsplit(video_url).path
-            filename = urllib.parse.unquote(path.rsplit("/", 1)[-1])
-
-            # Episode files end in .mp4. This excludes Vegas .sfk sidecars.
-            if not filename.lower().endswith(".mp4"):
-                continue
-
-            match = re.search(r"_S(\d{2})E(\d{2})_", filename, re.IGNORECASE)
-            if not match:
-                continue
-
-            if video_url in seen_urls:
-                continue
-            seen_urls.add(video_url)
-
-            season_number = int(match.group(1))
-            episode_number = int(match.group(2))
-            title = filename[match.end():]
-            title = re.sub(r"\.mp4-NTSC\.mp4$", "", title, flags=re.IGNORECASE)
-            title = re.sub(r"\.mp4$", "", title, flags=re.IGNORECASE)
-
-            episodes.append(
-                {
-                    "season": season_number,
-                    "episode": episode_number,
-                    "title": title.replace("_", " ").strip(),
-                    "filename": filename,
-                    "url": video_url,
-                }
-            )
-            season_found += 1
-
-        print(f"   Found {season_found} MP4 episode file(s) in {season_directory}.")
-        if season_found == 0:
-            raise RuntimeError(
-                f"No episode MP4s were found in {directory_url}. "
-                "The directory listing format or archive contents may have changed."
-            )
-
-    episodes.sort(key=lambda item: (item["season"], item["episode"], item["filename"]))
-    return episodes
+    raise RuntimeError(
+        "Could not discover Astroblast MPEG4 episodes from Internet Archive. "
+        "The item page or its file listing may have changed. "
+        f"Last request error: {last_error}"
+    )
 
 
 def load_history():
-    """Load recently posted episode/frame keys to avoid immediate repeats."""
+    """Load recent episode/frame selections to reduce immediate repeats."""
     if not os.path.exists(HISTORY_FILE):
         return []
 
@@ -189,15 +222,33 @@ def load_history():
 
     if not isinstance(data, dict) or not isinstance(data.get("recent"), list):
         raise RuntimeError(
-            f"{HISTORY_FILE} has an unexpected format. Please inspect the file "
-            "rather than overwriting posting history."
+            f"{HISTORY_FILE} has an unexpected format. Inspect it before "
+            "replacing the posting history."
         )
 
-    return data["recent"][-HISTORY_LIMIT:]
+    # ABframes was initially copied from the Felix project. Ignore any old
+    # Felix entries in the copied history file so the two accounts remain
+    # logically independent. The next successful Astroblast post will save
+    # a clean Astroblast-only history.
+    all_recent = data["recent"]
+    astroblast_recent = [
+        item
+        for item in all_recent
+        if isinstance(item, dict)
+        and isinstance(item.get("filename"), str)
+        and item["filename"].lower().startswith("astroblast!")
+    ]
+    ignored_count = len(all_recent) - len(astroblast_recent)
+    if ignored_count:
+        print(
+            f"🧹 Ignoring {ignored_count} history record(s) from another show."
+        )
+
+    return astroblast_recent[-HISTORY_LIMIT:]
 
 
 def save_history(history):
-    """Atomically save the most recent successful selections."""
+    """Write history atomically after a confirmed successful Bluesky post."""
     data = {
         "version": 1,
         "updated_at": datetime.now(timezone.utc).isoformat(),
@@ -211,7 +262,7 @@ def save_history(history):
 
 
 def resolve_archive_url(url):
-    """Resolve Archive.org's redirect to a direct storage-server URL if possible."""
+    """Resolve Archive.org's redirect to a storage endpoint when possible."""
     try:
         request = urllib.request.Request(
             url,
@@ -222,25 +273,18 @@ def resolve_archive_url(url):
             return response.url
     except Exception as exc:
         print(
-            "⚠️ Could not pre-resolve the Archive.org redirect; "
-            f"using the original URL: {exc}"
+            "⚠️ Could not pre-resolve Archive.org redirect; using the original "
+            f"download URL: {exc}"
         )
         return url
 
 
 def open_random_episode(episode):
-    """Open the selected remote MP4 and return its capture and total frame count."""
-    print(
-        "🎬 Selected episode: "
-        f"S{episode['season']:02d}E{episode['episode']:02d} — {episode['title']}"
-    )
+    """Open a remote episode with FFmpeg and return its frame count."""
     stream_url = resolve_archive_url(episode["url"])
     print(f"🔗 Stream endpoint: {stream_url}")
 
     for attempt in range(1, VIDEO_OPEN_ATTEMPTS + 1):
-        # Force FFmpeg for remote MP4s. If HTTPS initialization fails, do not
-        # let OpenCV fall back to its image-sequence reader and emit a
-        # misleading CAP_IMAGES filename-pattern warning.
         cap = cv2.VideoCapture(stream_url, cv2.CAP_FFMPEG)
         if cap.isOpened():
             total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
@@ -248,71 +292,79 @@ def open_random_episode(episode):
                 print(f"📊 Video opened. Total frames: {total_frames:,}")
                 return cap, total_frames
             cap.release()
-            print("⚠️ OpenCV opened the video but returned no frame count.")
+            print("⚠️ Video opened, but OpenCV returned no frame count.")
         else:
             cap.release()
-            print(f"⚠️ Video connection attempt {attempt}/{VIDEO_OPEN_ATTEMPTS} failed.")
+            print(
+                f"⚠️ Video connection attempt {attempt}/"
+                f"{VIDEO_OPEN_ATTEMPTS} failed."
+            )
 
         if attempt < VIDEO_OPEN_ATTEMPTS:
             time.sleep(attempt * 4)
 
     raise RuntimeError(
-        "Could not open the selected Internet Archive episode or read its frame count."
+        "Could not open the selected Astroblast episode or read its frame count."
     )
 
 
 def choose_random_frame(episode, total_frames, recent_keys):
-    """Choose a random frame, avoiding frame selections in the recent history."""
-    # The per-episode choice is uniform, then the frame within that episode is uniform.
-    for _ in range(100):
+    """Choose a random frame, avoiding exact episode/frame repeats in history."""
+    for _ in range(200):
         frame_index = secrets.randbelow(total_frames)
         selection_key = f"{episode['filename']}::{frame_index}"
         if selection_key not in recent_keys:
             return frame_index, selection_key
 
-    # Extremely unlikely fallback if many recent records belong to this episode.
+    # Fallback is extraordinarily unlikely with a history of only 250 entries.
     frame_index = secrets.randbelow(total_frames)
     selection_key = f"{episode['filename']}::{frame_index}"
     return frame_index, selection_key
 
 
 def extract_frame(cap, frame_index):
-    """Seek to a zero-based frame index and return the decoded image."""
+    """Seek to a zero-based frame index and decode the selected frame."""
     seek_ok = cap.set(cv2.CAP_PROP_POS_FRAMES, frame_index)
     if not seek_ok:
-        print("⚠️ OpenCV did not confirm the seek; attempting to read the target frame anyway.")
+        print(
+            "⚠️ OpenCV did not confirm the seek; attempting to read the "
+            "selected frame anyway."
+        )
 
-    ret, frame = cap.read()
-    if not ret or frame is None:
-        raise RuntimeError(f"Failed to extract selected frame {frame_index + 1:,}.")
+    success, frame = cap.read()
+    if not success or frame is None:
+        raise RuntimeError(
+            f"Failed to extract selected frame {frame_index + 1:,}."
+        )
     return frame
 
 
-def crop_frame_to_aspect_ratio(frame, target_ratio=TARGET_ASPECT_RATIO):
-    """Center-crop a frame to the requested width:height aspect ratio."""
+def crop_frame_to_aspect_ratio(frame):
+    """Center-crop to 16:9 without stretching or distorting the image."""
     height, width = frame.shape[:2]
     current_ratio = width / height
 
-    # Crop the longer dimension; do not stretch or distort the picture.
-    if current_ratio > target_ratio:
-        cropped_width = max(1, round(height * target_ratio))
+    if current_ratio > TARGET_ASPECT_RATIO:
+        # Too wide: crop the left and right edges.
+        cropped_width = max(1, round(height * TARGET_ASPECT_RATIO))
         left = (width - cropped_width) // 2
         frame = frame[:, left:left + cropped_width]
-    elif current_ratio < target_ratio:
-        cropped_height = max(1, round(width / target_ratio))
+    elif current_ratio < TARGET_ASPECT_RATIO:
+        # Too tall: crop the top and bottom edges.
+        cropped_height = max(1, round(width / TARGET_ASPECT_RATIO))
         top = (height - cropped_height) // 2
         frame = frame[top:top + cropped_height, :]
 
     cropped_height, cropped_width = frame.shape[:2]
     print(
-        f"✂️ Center-cropped frame to 4:3: "
+        f"✂️ Center-cropped frame to 16:9: "
         f"{cropped_width}x{cropped_height}."
     )
     return frame
 
 
 def write_compressed_frame(frame):
-    """Write PNG and resize until it fits below the Bluesky upload-size target."""
+    """Save PNG and reduce dimensions until it fits the upload target."""
     write_ok = cv2.imwrite(
         TEMP_IMG,
         frame,
@@ -322,20 +374,22 @@ def write_compressed_frame(frame):
         raise RuntimeError("OpenCV could not write the extracted frame image.")
 
     file_size = os.path.getsize(TEMP_IMG)
+    scale_factor = 0.90
+
     while file_size > MAX_BYTES:
         original_height, original_width = frame.shape[:2]
-        width = int(original_width * 0.90)
-        height = int(original_height * 0.90)
+        new_width = int(original_width * scale_factor)
+        new_height = int(original_height * scale_factor)
 
-        if width < 100 or height < 100:
+        if new_width < 320 or new_height < 180:
             raise RuntimeError(
-                f"Frame image remains too large ({file_size:,} bytes) "
-                f"for the {MAX_BYTES:,}-byte upload target."
+                f"Image remains too large ({file_size:,} bytes) even after "
+                "resizing; refusing to create an excessively small image."
             )
 
         frame = cv2.resize(
             frame,
-            (width, height),
+            (new_width, new_height),
             interpolation=cv2.INTER_AREA,
         )
         write_ok = cv2.imwrite(
@@ -348,17 +402,17 @@ def write_compressed_frame(frame):
         file_size = os.path.getsize(TEMP_IMG)
 
     print(f"🖼️ Prepared upload image: {file_size:,} bytes.")
+    return file_size
 
 
 def get_authenticated_client():
-    """Reuse a saved session, falling back to a Bluesky app-password login."""
+    """Resume a saved session if available; otherwise use this account's app password."""
     client = Client()
 
     if os.path.exists(SESSION_FILE):
         try:
             with open(SESSION_FILE, "r", encoding="utf-8") as session_file:
                 session_string = session_file.read().strip()
-
             if session_string:
                 print("🔑 Resuming saved Bluesky session...")
                 client.login(session_string=session_string)
@@ -366,12 +420,15 @@ def get_authenticated_client():
                     session_file.write(client.export_session_string())
                 return client
         except Exception as exc:
-            print(f"⚠️ Saved session could not be resumed; logging in fresh: {exc}")
+            print(
+                "⚠️ Saved session could not be resumed; "
+                f"logging in fresh: {exc}"
+            )
 
     if not APP_PASSWORD:
         raise RuntimeError(
-            "Bluesky app password is missing. Set BLUESKY_APP_PASSWORD "
-            "or BSKY_PASSWORD in the workflow environment."
+            "Bluesky app password is missing. Set the ABframes repository "
+            "secret BLUESKY_APP_PASSWORD."
         )
 
     print("🔐 Performing fresh login with Bluesky App Password...")
@@ -383,27 +440,35 @@ def get_authenticated_client():
 
 def make_post_text(episode, frame_index, total_frames):
     episode_code = f"S{episode['season']:02d}E{episode['episode']:02d}"
-    title_line = episode["title"]
     return (
         "🎲 Random Frame\n"
         f"{SERIES_TITLE}\n"
-        f"{episode_code} — {title_line}\n"
+        f"{episode_code} — {episode['title']}\n"
         f"Frame {frame_index + 1:,} of {total_frames:,}"
     )
 
 
 def main():
-    print(f"🚀 Random Frame execution started at {datetime.now().strftime('%H:%M:%S')}")
+    print(
+        "🚀 Astroblast Random Frame execution started at "
+        f"{datetime.now().strftime('%H:%M:%S')}"
+    )
 
     if not APP_PASSWORD and not os.path.exists(SESSION_FILE):
         raise RuntimeError(
-            "Bluesky app password is not configured. Set BLUESKY_APP_PASSWORD "
-            "or BSKY_PASSWORD."
+            "Bluesky app password is not configured. Add the secret "
+            "BLUESKY_APP_PASSWORD to the ABframes repository."
         )
 
-    print("🌐 Discovering episodes from Internet Archive...")
+    print("🌐 Discovering Astroblast episodes from Internet Archive...")
     episodes = fetch_episode_catalog()
-    print(f"📚 Episode library ready: {len(episodes)} MP4 episode(s).")
+    print(f"📚 Episode library ready: {len(episodes)} MPEG4 episode(s).")
+
+    if len(episodes) != 52:
+        print(
+            f"⚠️ Expected 52 MPEG4 episodes, but discovered {len(episodes)}. "
+            "The current Archive listing may have changed."
+        )
 
     history = load_history()
     recent_keys = {
@@ -412,10 +477,14 @@ def main():
         if isinstance(item, dict) and isinstance(item.get("key"), str)
     }
 
-    # Each episode has the same chance of being selected, regardless of duration.
+    # Every available episode has an equal chance of being selected.
     episode = secrets.choice(episodes)
-    cap = None
+    print(
+        f"🎬 Selected episode: S{episode['season']:02d}E{episode['episode']:02d} "
+        f"— {episode['title']}"
+    )
 
+    cap = None
     try:
         cap, total_frames = open_random_episode(episode)
         frame_index, selection_key = choose_random_frame(
@@ -423,7 +492,10 @@ def main():
             total_frames,
             recent_keys,
         )
-        print(f"🎲 Random frame selected: {frame_index + 1:,} / {total_frames:,}")
+        print(
+            f"🎲 Random frame selected: {frame_index + 1:,} / "
+            f"{total_frames:,}"
+        )
 
         frame = extract_frame(cap, frame_index)
         frame = crop_frame_to_aspect_ratio(frame)
@@ -441,7 +513,7 @@ def main():
                     text=post_text,
                     image=image_data,
                     image_alt=(
-                        f"{SERIES_TITLE}, season {episode['season']}, "
+                        f"Astroblast!, season {episode['season']}, "
                         f"episode {episode['episode']}, frame {frame_index + 1:,}"
                     ),
                 )
@@ -466,11 +538,13 @@ def main():
         if not posted:
             raise RuntimeError("Bluesky post did not complete successfully.")
 
+        # Only record a frame after Bluesky confirms the post succeeded.
         history.append(
             {
                 "key": selection_key,
                 "season": episode["season"],
                 "episode": episode["episode"],
+                "title": episode["title"],
                 "filename": episode["filename"],
                 "frame_index": frame_index,
                 "posted_at": datetime.now(timezone.utc).isoformat(),
