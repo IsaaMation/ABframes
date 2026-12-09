@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T14:08:28.078689+00:00",
+  "updated_at": "2026-12-09T14:38:25.801496+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -73,6 +73,15 @@
       "filename": "Astroblast! S2E10 Just Peachy.mp4",
       "frame_index": 12290,
       "posted_at": "2026-12-09T14:08:28.078672+00:00"
+    },
+    {
+      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::9905",
+      "season": 2,
+      "episode": 3,
+      "title": "Who Let the Stuffie Out",
+      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
+      "frame_index": 9905,
+      "posted_at": "2026-12-09T14:38:25.801483+00:00"
     }
   ]
 }
