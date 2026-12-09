@@ -1,0 +1,91 @@
+name: Run Frame Bot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Prevent overlapping runs
+concurrency:
+  group: frame-bot-runner
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python Libraries
+        run: |
+          python -m pip install --upgrade pip
+          pip install opencv-python-headless atproto
+
+      - name: Run Random Frame Bot
+        continue-on-error: false
+        env:
+          BSKY_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: python bot.py
+
+      - name: Commit and Push Random Frame History
+        run: |
+          git config --global user.name "GitHub Action Bot"
+          git config --global user.email "actions@github.com"
+
+          if [ -f random_frame_history.json ]; then
+            git add random_frame_history.json
+          fi
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Save random frame posting history"
+
+            PUSH_SUCCESS=false
+
+            for attempt in 1 2 3 4 5; do
+              echo "Git push attempt $attempt of 5..."
+
+              if ! git fetch origin main; then
+                echo "Git fetch failed. Will retry."
+
+              elif ! git rebase FETCH_HEAD; then
+                echo "Rebase failed. Stopping."
+                git rebase --abort || true
+                exit 1
+
+              elif git push origin HEAD:main; then
+                echo "Random frame history successfully pushed!"
+                PUSH_SUCCESS=true
+                break
+
+              else
+                echo "Git push failed. Will retry."
+              fi
+
+              if [ "$attempt" -lt 5 ]; then
+                WAIT_TIME=$((attempt * 15))
+                echo "Waiting $WAIT_TIME seconds before retry..."
+                sleep "$WAIT_TIME"
+              fi
+            done
+
+            if [ "$PUSH_SUCCESS" != "true" ]; then
+              echo "::error::Failed to push random frame history."
+              exit 1
+            fi
+
+          else
+            echo "No new random frame history to commit."
+          fi
+
+          echo "Workflow completed. GitHub scheduler will start the next cycle."
