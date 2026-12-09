@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T23:08:23.950358+00:00",
+  "updated_at": "2026-12-09T23:38:26.137418+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -235,6 +235,15 @@
       "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
       "frame_index": 5656,
       "posted_at": "2026-12-09T23:08:23.950346+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::16564",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 16564,
+      "posted_at": "2026-12-09T23:38:26.137402+00:00"
     }
   ]
 }
