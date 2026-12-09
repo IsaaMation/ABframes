@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T16:08:30.608225+00:00",
+  "updated_at": "2026-12-09T16:38:25.290816+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -109,6 +109,15 @@
       "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
       "frame_index": 7243,
       "posted_at": "2026-12-09T16:08:30.608211+00:00"
+    },
+    {
+      "key": "Astroblast! S1E22 Beck and Call.mp4::17948",
+      "season": 1,
+      "episode": 22,
+      "title": "Beck and Call",
+      "filename": "Astroblast! S1E22 Beck and Call.mp4",
+      "frame_index": 17948,
+      "posted_at": "2026-12-09T16:38:25.290801+00:00"
     }
   ]
 }
