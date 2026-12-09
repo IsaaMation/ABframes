@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T18:38:27.750086+00:00",
+  "updated_at": "2026-12-09T19:08:31.121189+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -154,6 +154,15 @@
       "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
       "frame_index": 17147,
       "posted_at": "2026-12-09T18:38:27.750073+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::19542",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 19542,
+      "posted_at": "2026-12-09T19:08:31.121177+00:00"
     }
   ]
 }
