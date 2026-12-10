@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T15:38:27.096935+00:00",
+  "updated_at": "2026-12-10T16:08:28.525852+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -532,6 +532,15 @@
       "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
       "frame_index": 19254,
       "posted_at": "2026-12-10T15:38:27.096918+00:00"
+    },
+    {
+      "key": "Astroblast! S1E10 Building the Perfect Present.mp4::4592",
+      "season": 1,
+      "episode": 10,
+      "title": "Building the Perfect Present",
+      "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
+      "frame_index": 4592,
+      "posted_at": "2026-12-10T16:08:28.525840+00:00"
     }
   ]
 }
