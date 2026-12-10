@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T20:08:26.009551+00:00",
+  "updated_at": "2026-12-10T20:38:23.726997+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -613,6 +613,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 3659,
       "posted_at": "2026-12-10T20:08:26.009538+00:00"
+    },
+    {
+      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::1826",
+      "season": 1,
+      "episode": 15,
+      "title": "Sputnik the Spoiler",
+      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
+      "frame_index": 1826,
+      "posted_at": "2026-12-10T20:38:23.726983+00:00"
     }
   ]
 }
