@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T08:38:23.689235+00:00",
+  "updated_at": "2026-12-10T09:09:15.878025+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -406,6 +406,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 12505,
       "posted_at": "2026-12-10T08:38:23.689221+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::20422",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 20422,
+      "posted_at": "2026-12-10T09:09:15.878011+00:00"
     }
   ]
 }
