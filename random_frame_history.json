@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T21:38:27.868580+00:00",
+  "updated_at": "2026-12-10T22:08:25.688224+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -640,6 +640,15 @@
       "filename": "Astroblast! S2E04 Lights Out.mp4",
       "frame_index": 15648,
       "posted_at": "2026-12-10T21:38:27.868563+00:00"
+    },
+    {
+      "key": "Astroblast! S1E26 A Star is Born.mp4::13623",
+      "season": 1,
+      "episode": 26,
+      "title": "A Star is Born",
+      "filename": "Astroblast! S1E26 A Star is Born.mp4",
+      "frame_index": 13623,
+      "posted_at": "2026-12-10T22:08:25.688211+00:00"
     }
   ]
 }
