@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T16:08:28.525852+00:00",
+  "updated_at": "2026-12-10T16:38:27.721475+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -541,6 +541,15 @@
       "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
       "frame_index": 4592,
       "posted_at": "2026-12-10T16:08:28.525840+00:00"
+    },
+    {
+      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::11803",
+      "season": 1,
+      "episode": 23,
+      "title": "Sputnik Takes Charge",
+      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
+      "frame_index": 11803,
+      "posted_at": "2026-12-10T16:38:27.721460+00:00"
     }
   ]
 }
