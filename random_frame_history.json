@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T13:08:26.390497+00:00",
+  "updated_at": "2026-12-10T13:38:23.610255+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -487,6 +487,15 @@
       "filename": "Astroblast! S1E25 Comet's Gift.mp4",
       "frame_index": 14795,
       "posted_at": "2026-12-10T13:08:26.390484+00:00"
+    },
+    {
+      "key": "Astroblast! S2E11 Hole in One.mp4::5803",
+      "season": 2,
+      "episode": 11,
+      "title": "Hole in One",
+      "filename": "Astroblast! S2E11 Hole in One.mp4",
+      "frame_index": 5803,
+      "posted_at": "2026-12-10T13:38:23.610242+00:00"
     }
   ]
 }
