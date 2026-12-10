@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T11:08:33.638933+00:00",
+  "updated_at": "2026-12-10T11:38:23.807962+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -451,6 +451,15 @@
       "filename": "Astroblast! S1E26 A Star is Born.mp4",
       "frame_index": 10384,
       "posted_at": "2026-12-10T11:08:33.638923+00:00"
+    },
+    {
+      "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::5759",
+      "season": 2,
+      "episode": 6,
+      "title": "Surfin' Space Safari",
+      "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
+      "frame_index": 5759,
+      "posted_at": "2026-12-10T11:38:23.807949+00:00"
     }
   ]
 }
