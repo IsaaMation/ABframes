@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T12:08:26.090455+00:00",
+  "updated_at": "2026-12-10T12:38:25.272486+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -469,6 +469,15 @@
       "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
       "frame_index": 13280,
       "posted_at": "2026-12-10T12:08:26.090442+00:00"
+    },
+    {
+      "key": "Astroblast! S2E19 I Feel Fine.mp4::6019",
+      "season": 2,
+      "episode": 19,
+      "title": "I Feel Fine",
+      "filename": "Astroblast! S2E19 I Feel Fine.mp4",
+      "frame_index": 6019,
+      "posted_at": "2026-12-10T12:38:25.272475+00:00"
     }
   ]
 }
