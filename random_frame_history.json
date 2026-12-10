@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T03:38:31.968804+00:00",
+  "updated_at": "2026-12-10T04:08:26.227672+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -316,6 +316,15 @@
       "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
       "frame_index": 18308,
       "posted_at": "2026-12-10T03:38:31.968787+00:00"
+    },
+    {
+      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::13053",
+      "season": 2,
+      "episode": 25,
+      "title": "Bop Til You Drop",
+      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
+      "frame_index": 13053,
+      "posted_at": "2026-12-10T04:08:26.227659+00:00"
     }
   ]
 }
