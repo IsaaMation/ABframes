@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T22:38:27.017727+00:00",
+  "updated_at": "2026-12-10T23:08:25.239621+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -658,6 +658,15 @@
       "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
       "frame_index": 394,
       "posted_at": "2026-12-10T22:38:27.017715+00:00"
+    },
+    {
+      "key": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4::5943",
+      "season": 2,
+      "episode": 13,
+      "title": "Something Borrowed, Someone Blue",
+      "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
+      "frame_index": 5943,
+      "posted_at": "2026-12-10T23:08:25.239607+00:00"
     }
   ]
 }
