@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T20:38:23.726997+00:00",
+  "updated_at": "2026-12-10T21:08:48.838601+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -622,6 +622,15 @@
       "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
       "frame_index": 1826,
       "posted_at": "2026-12-10T20:38:23.726983+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::13975",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 13975,
+      "posted_at": "2026-12-10T21:08:48.838589+00:00"
     }
   ]
 }
