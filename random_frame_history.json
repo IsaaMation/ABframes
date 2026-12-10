@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T22:08:25.688224+00:00",
+  "updated_at": "2026-12-10T22:38:27.017727+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -649,6 +649,15 @@
       "filename": "Astroblast! S1E26 A Star is Born.mp4",
       "frame_index": 13623,
       "posted_at": "2026-12-10T22:08:25.688211+00:00"
+    },
+    {
+      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::394",
+      "season": 1,
+      "episode": 1,
+      "title": "Spic 'n' Span",
+      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
+      "frame_index": 394,
+      "posted_at": "2026-12-10T22:38:27.017715+00:00"
     }
   ]
 }
