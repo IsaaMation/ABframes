@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T15:08:28.822985+00:00",
+  "updated_at": "2026-12-10T15:38:27.096935+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -523,6 +523,15 @@
       "filename": "Astroblast! S1E12 Don't Touch!.mp4",
       "frame_index": 4413,
       "posted_at": "2026-12-10T15:08:28.822972+00:00"
+    },
+    {
+      "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::19254",
+      "season": 2,
+      "episode": 7,
+      "title": "I Love a Parade…Sometimes",
+      "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
+      "frame_index": 19254,
+      "posted_at": "2026-12-10T15:38:27.096918+00:00"
     }
   ]
 }
