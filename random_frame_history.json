@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T00:38:21.298727+00:00",
+  "updated_at": "2026-12-10T01:08:29.078097+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -262,6 +262,15 @@
       "filename": "Astroblast! S2E14 Be Mine.mp4",
       "frame_index": 12506,
       "posted_at": "2026-12-10T00:38:21.298715+00:00"
+    },
+    {
+      "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::8624",
+      "season": 2,
+      "episode": 17,
+      "title": "Who's Afraid of the Big Bad Alligator",
+      "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
+      "frame_index": 8624,
+      "posted_at": "2026-12-10T01:08:29.078084+00:00"
     }
   ]
 }
