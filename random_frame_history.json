@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T19:08:30.142967+00:00",
+  "updated_at": "2026-12-10T19:38:29.214545+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -595,6 +595,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 11262,
       "posted_at": "2026-12-10T19:08:30.142955+00:00"
+    },
+    {
+      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::19451",
+      "season": 2,
+      "episode": 8,
+      "title": "Radar Sleeps Over",
+      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
+      "frame_index": 19451,
+      "posted_at": "2026-12-10T19:38:29.214533+00:00"
     }
   ]
 }
