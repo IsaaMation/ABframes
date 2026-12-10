@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T07:08:27.622312+00:00",
+  "updated_at": "2026-12-10T07:38:28.376846+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -379,6 +379,15 @@
       "filename": "Astroblast! S1E26 A Star is Born.mp4",
       "frame_index": 16132,
       "posted_at": "2026-12-10T07:08:27.622300+00:00"
+    },
+    {
+      "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::9457",
+      "season": 2,
+      "episode": 2,
+      "title": "How Do You Get to Carnegie Nebula Practice, Practice, Practice",
+      "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
+      "frame_index": 9457,
+      "posted_at": "2026-12-10T07:38:28.376833+00:00"
     }
   ]
 }
