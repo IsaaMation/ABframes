@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T02:38:25.524527+00:00",
+  "updated_at": "2026-12-10T03:08:29.379751+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -298,6 +298,15 @@
       "filename": "Astroblast! S1E22 Beck and Call.mp4",
       "frame_index": 5981,
       "posted_at": "2026-12-10T02:38:25.524501+00:00"
+    },
+    {
+      "key": "Astroblast! S2E19 I Feel Fine.mp4::674",
+      "season": 2,
+      "episode": 19,
+      "title": "I Feel Fine",
+      "filename": "Astroblast! S2E19 I Feel Fine.mp4",
+      "frame_index": 674,
+      "posted_at": "2026-12-10T03:08:29.379738+00:00"
     }
   ]
 }
