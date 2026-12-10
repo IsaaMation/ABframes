@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T04:38:25.625188+00:00",
+  "updated_at": "2026-12-10T05:08:25.482586+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -334,6 +334,15 @@
       "filename": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4",
       "frame_index": 12406,
       "posted_at": "2026-12-10T04:38:25.625175+00:00"
+    },
+    {
+      "key": "Astroblast! S2E22 A Gift From Halley.mp4::13965",
+      "season": 2,
+      "episode": 22,
+      "title": "A Gift From Halley",
+      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
+      "frame_index": 13965,
+      "posted_at": "2026-12-10T05:08:25.482573+00:00"
     }
   ]
 }
