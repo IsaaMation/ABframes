@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T10:08:29.181381+00:00",
+  "updated_at": "2026-12-10T10:38:24.131530+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -433,6 +433,15 @@
       "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
       "frame_index": 18294,
       "posted_at": "2026-12-10T10:08:29.181368+00:00"
+    },
+    {
+      "key": "Astroblast! S1E09 Twice the Talent.mp4::9573",
+      "season": 1,
+      "episode": 9,
+      "title": "Twice the Talent",
+      "filename": "Astroblast! S1E09 Twice the Talent.mp4",
+      "frame_index": 9573,
+      "posted_at": "2026-12-10T10:38:24.131515+00:00"
     }
   ]
 }
