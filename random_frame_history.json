@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T05:08:28.023330+00:00",
+  "updated_at": "2026-12-11T05:38:26.071818+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -775,6 +775,15 @@
       "filename": "Astroblast! S1E25 Comet's Gift.mp4",
       "frame_index": 13705,
       "posted_at": "2026-12-11T05:08:28.023317+00:00"
+    },
+    {
+      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::2021",
+      "season": 2,
+      "episode": 25,
+      "title": "Bop Til You Drop",
+      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
+      "frame_index": 2021,
+      "posted_at": "2026-12-11T05:38:26.071805+00:00"
     }
   ]
 }
