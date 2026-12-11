@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T23:08:25.307723+00:00",
+  "updated_at": "2026-12-11T23:38:23.303030+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1099,6 +1099,15 @@
       "filename": "Astroblast! S1E17 Billy Starrider.mp4",
       "frame_index": 11524,
       "posted_at": "2026-12-11T23:08:25.307710+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::4726",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 4726,
+      "posted_at": "2026-12-11T23:38:23.303017+00:00"
     }
   ]
 }
