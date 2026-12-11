@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T05:38:26.071818+00:00",
+  "updated_at": "2026-12-11T06:08:27.601862+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -784,6 +784,15 @@
       "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
       "frame_index": 2021,
       "posted_at": "2026-12-11T05:38:26.071805+00:00"
+    },
+    {
+      "key": "Astroblast! S2E09 Stop Booging Me.mp4::1113",
+      "season": 2,
+      "episode": 9,
+      "title": "Stop Booging Me",
+      "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
+      "frame_index": 1113,
+      "posted_at": "2026-12-11T06:08:27.601849+00:00"
     }
   ]
 }
