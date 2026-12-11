@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T00:38:21.958727+00:00",
+  "updated_at": "2026-12-11T01:08:38.044659+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -694,6 +694,15 @@
       "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
       "frame_index": 3270,
       "posted_at": "2026-12-11T00:38:21.958713+00:00"
+    },
+    {
+      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::15145",
+      "season": 2,
+      "episode": 1,
+      "title": "A Bird in the Hand",
+      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
+      "frame_index": 15145,
+      "posted_at": "2026-12-11T01:08:38.044645+00:00"
     }
   ]
 }
