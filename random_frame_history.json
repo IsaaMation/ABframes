@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T11:38:24.368916+00:00",
+  "updated_at": "2026-12-11T12:08:29.328394+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -892,6 +892,15 @@
       "filename": "Astroblast! S2E19 I Feel Fine.mp4",
       "frame_index": 7675,
       "posted_at": "2026-12-11T11:38:24.368906+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::666",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 666,
+      "posted_at": "2026-12-11T12:08:29.328381+00:00"
     }
   ]
 }
