@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T01:08:38.044659+00:00",
+  "updated_at": "2026-12-11T01:38:25.580181+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -703,6 +703,15 @@
       "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
       "frame_index": 15145,
       "posted_at": "2026-12-11T01:08:38.044645+00:00"
+    },
+    {
+      "key": "Astroblast! S1E26 A Star is Born.mp4::19175",
+      "season": 1,
+      "episode": 26,
+      "title": "A Star is Born",
+      "filename": "Astroblast! S1E26 A Star is Born.mp4",
+      "frame_index": 19175,
+      "posted_at": "2026-12-11T01:38:25.580167+00:00"
     }
   ]
 }
