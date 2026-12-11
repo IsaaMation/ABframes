@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T23:38:27.918691+00:00",
+  "updated_at": "2026-12-11T00:08:34.173876+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -676,6 +676,15 @@
       "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
       "frame_index": 7178,
       "posted_at": "2026-12-10T23:38:27.918679+00:00"
+    },
+    {
+      "key": "Astroblast! S2E05 Shape Up.mp4::11250",
+      "season": 2,
+      "episode": 5,
+      "title": "Shape Up",
+      "filename": "Astroblast! S2E05 Shape Up.mp4",
+      "frame_index": 11250,
+      "posted_at": "2026-12-11T00:08:34.173861+00:00"
     }
   ]
 }
