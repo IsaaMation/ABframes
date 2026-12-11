@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T13:08:26.897232+00:00",
+  "updated_at": "2026-12-11T13:38:26.123691+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -919,6 +919,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 8153,
       "posted_at": "2026-12-11T13:08:26.897219+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::2633",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 2633,
+      "posted_at": "2026-12-11T13:38:26.123676+00:00"
     }
   ]
 }
