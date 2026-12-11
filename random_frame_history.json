@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T08:38:27.811036+00:00",
+  "updated_at": "2026-12-11T09:08:21.762266+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -838,6 +838,15 @@
       "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
       "frame_index": 21279,
       "posted_at": "2026-12-11T08:38:27.811023+00:00"
+    },
+    {
+      "key": "Astroblast! S2E19 I Feel Fine.mp4::19524",
+      "season": 2,
+      "episode": 19,
+      "title": "I Feel Fine",
+      "filename": "Astroblast! S2E19 I Feel Fine.mp4",
+      "frame_index": 19524,
+      "posted_at": "2026-12-11T09:08:21.762251+00:00"
     }
   ]
 }
