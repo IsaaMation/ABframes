@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T21:08:30.565805+00:00",
+  "updated_at": "2026-12-11T21:38:32.580468+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1063,6 +1063,15 @@
       "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
       "frame_index": 20790,
       "posted_at": "2026-12-11T21:08:30.565792+00:00"
+    },
+    {
+      "key": "Astroblast! S1E12 Don't Touch!.mp4::10653",
+      "season": 1,
+      "episode": 12,
+      "title": "Don't Touch!",
+      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
+      "frame_index": 10653,
+      "posted_at": "2026-12-11T21:38:32.580455+00:00"
     }
   ]
 }
