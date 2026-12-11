@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T03:08:36.551087+00:00",
+  "updated_at": "2026-12-11T03:38:27.208292+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -739,6 +739,15 @@
       "filename": "Astroblast! S1E12 Don't Touch!.mp4",
       "frame_index": 20849,
       "posted_at": "2026-12-11T03:08:36.551073+00:00"
+    },
+    {
+      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::19885",
+      "season": 2,
+      "episode": 8,
+      "title": "Radar Sleeps Over",
+      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
+      "frame_index": 19885,
+      "posted_at": "2026-12-11T03:38:27.208278+00:00"
     }
   ]
 }
