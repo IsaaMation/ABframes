@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T19:08:29.762707+00:00",
+  "updated_at": "2026-12-12T19:38:27.366233+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1459,6 +1459,15 @@
       "filename": "Astroblast! S2E26 Kapowsers!.mp4",
       "frame_index": 11016,
       "posted_at": "2026-12-12T19:08:29.762693+00:00"
+    },
+    {
+      "key": "Astroblast! S1E18 Sore Loser.mp4::2146",
+      "season": 1,
+      "episode": 18,
+      "title": "Sore Loser",
+      "filename": "Astroblast! S1E18 Sore Loser.mp4",
+      "frame_index": 2146,
+      "posted_at": "2026-12-12T19:38:27.366220+00:00"
     }
   ]
 }
