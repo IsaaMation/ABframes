@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T12:08:29.650616+00:00",
+  "updated_at": "2026-12-12T12:38:23.527207+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1333,6 +1333,15 @@
       "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
       "frame_index": 9449,
       "posted_at": "2026-12-12T12:08:29.650604+00:00"
+    },
+    {
+      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::9924",
+      "season": 1,
+      "episode": 23,
+      "title": "Sputnik Takes Charge",
+      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
+      "frame_index": 9924,
+      "posted_at": "2026-12-12T12:38:23.527195+00:00"
     }
   ]
 }
