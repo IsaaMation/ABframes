@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T21:08:24.470246+00:00",
+  "updated_at": "2026-12-12T21:38:24.152435+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1495,6 +1495,15 @@
       "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
       "frame_index": 5782,
       "posted_at": "2026-12-12T21:08:24.470231+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::12445",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 12445,
+      "posted_at": "2026-12-12T21:38:24.152423+00:00"
     }
   ]
 }
