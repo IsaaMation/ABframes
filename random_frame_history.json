@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T06:38:24.786706+00:00",
+  "updated_at": "2026-12-12T07:08:20.476802+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1234,6 +1234,15 @@
       "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
       "frame_index": 17184,
       "posted_at": "2026-12-12T06:38:24.786693+00:00"
+    },
+    {
+      "key": "Astroblast! S2E04 Lights Out.mp4::7846",
+      "season": 2,
+      "episode": 4,
+      "title": "Lights Out",
+      "filename": "Astroblast! S2E04 Lights Out.mp4",
+      "frame_index": 7846,
+      "posted_at": "2026-12-12T07:08:20.476793+00:00"
     }
   ]
 }
