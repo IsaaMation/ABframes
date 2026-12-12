@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T16:38:26.535909+00:00",
+  "updated_at": "2026-12-12T17:08:30.997444+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1414,6 +1414,15 @@
       "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
       "frame_index": 8207,
       "posted_at": "2026-12-12T16:38:26.535894+00:00"
+    },
+    {
+      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::19899",
+      "season": 1,
+      "episode": 1,
+      "title": "Spic 'n' Span",
+      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
+      "frame_index": 19899,
+      "posted_at": "2026-12-12T17:08:30.997430+00:00"
     }
   ]
 }
