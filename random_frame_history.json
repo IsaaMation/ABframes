@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T18:38:26.167347+00:00",
+  "updated_at": "2026-12-12T19:08:29.762707+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1450,6 +1450,15 @@
       "filename": "Astroblast! S1E22 Beck and Call.mp4",
       "frame_index": 15924,
       "posted_at": "2026-12-12T18:38:26.167333+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::11016",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 11016,
+      "posted_at": "2026-12-12T19:08:29.762693+00:00"
     }
   ]
 }
