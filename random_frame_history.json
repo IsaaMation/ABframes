@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T05:08:28.800898+00:00",
+  "updated_at": "2026-12-12T05:38:25.355587+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1207,6 +1207,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 5601,
       "posted_at": "2026-12-12T05:08:28.800884+00:00"
+    },
+    {
+      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::385",
+      "season": 1,
+      "episode": 23,
+      "title": "Sputnik Takes Charge",
+      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
+      "frame_index": 385,
+      "posted_at": "2026-12-12T05:38:25.355574+00:00"
     }
   ]
 }
