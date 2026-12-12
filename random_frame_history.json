@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T11:08:24.936229+00:00",
+  "updated_at": "2026-12-12T11:38:27.718959+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1315,6 +1315,15 @@
       "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
       "frame_index": 7931,
       "posted_at": "2026-12-12T11:08:24.936216+00:00"
+    },
+    {
+      "key": "Astroblast! S1E21 What a Mess!.mp4::939",
+      "season": 1,
+      "episode": 21,
+      "title": "What a Mess!",
+      "filename": "Astroblast! S1E21 What a Mess!.mp4",
+      "frame_index": 939,
+      "posted_at": "2026-12-12T11:38:27.718946+00:00"
     }
   ]
 }
