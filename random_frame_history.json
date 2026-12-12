@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T20:08:28.539225+00:00",
+  "updated_at": "2026-12-12T20:38:29.938699+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1477,6 +1477,15 @@
       "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
       "frame_index": 4487,
       "posted_at": "2026-12-12T20:08:28.539212+00:00"
+    },
+    {
+      "key": "Astroblast! S2E05 Shape Up.mp4::8738",
+      "season": 2,
+      "episode": 5,
+      "title": "Shape Up",
+      "filename": "Astroblast! S2E05 Shape Up.mp4",
+      "frame_index": 8738,
+      "posted_at": "2026-12-12T20:38:29.938685+00:00"
     }
   ]
 }
