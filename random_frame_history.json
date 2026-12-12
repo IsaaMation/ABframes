@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T03:38:21.262913+00:00",
+  "updated_at": "2026-12-12T04:08:28.371783+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1180,6 +1180,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 6341,
       "posted_at": "2026-12-12T03:38:21.262902+00:00"
+    },
+    {
+      "key": "Astroblast! S2E21 Radar for a Day.mp4::18838",
+      "season": 2,
+      "episode": 21,
+      "title": "Radar for a Day",
+      "filename": "Astroblast! S2E21 Radar for a Day.mp4",
+      "frame_index": 18838,
+      "posted_at": "2026-12-12T04:08:28.371769+00:00"
     }
   ]
 }
