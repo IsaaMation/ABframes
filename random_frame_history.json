@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T05:08:21.525498+00:00",
+  "updated_at": "2026-12-13T05:38:28.064393+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1639,6 +1639,15 @@
       "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
       "frame_index": 6909,
       "posted_at": "2026-12-13T05:08:21.525484+00:00"
+    },
+    {
+      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::10214",
+      "season": 1,
+      "episode": 14,
+      "title": "Halley's Wannabe",
+      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
+      "frame_index": 10214,
+      "posted_at": "2026-12-13T05:38:28.064380+00:00"
     }
   ]
 }
