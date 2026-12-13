@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T03:08:22.674945+00:00",
+  "updated_at": "2026-12-13T03:38:23.148857+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1603,6 +1603,15 @@
       "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
       "frame_index": 6919,
       "posted_at": "2026-12-13T03:08:22.674929+00:00"
+    },
+    {
+      "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::3684",
+      "season": 2,
+      "episode": 6,
+      "title": "Surfin' Space Safari",
+      "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
+      "frame_index": 3684,
+      "posted_at": "2026-12-13T03:38:23.148842+00:00"
     }
   ]
 }
