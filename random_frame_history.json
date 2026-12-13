@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T15:08:29.666876+00:00",
+  "updated_at": "2026-12-13T15:38:38.079091+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1819,6 +1819,15 @@
       "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
       "frame_index": 4064,
       "posted_at": "2026-12-13T15:08:29.666863+00:00"
+    },
+    {
+      "key": "Astroblast! S2E21 Radar for a Day.mp4::17674",
+      "season": 2,
+      "episode": 21,
+      "title": "Radar for a Day",
+      "filename": "Astroblast! S2E21 Radar for a Day.mp4",
+      "frame_index": 17674,
+      "posted_at": "2026-12-13T15:38:38.079078+00:00"
     }
   ]
 }
