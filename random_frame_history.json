@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T17:08:24.964046+00:00",
+  "updated_at": "2026-12-13T17:38:22.694110+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1855,6 +1855,15 @@
       "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
       "frame_index": 13687,
       "posted_at": "2026-12-13T17:08:24.964033+00:00"
+    },
+    {
+      "key": "Astroblast! S1E25 Comet's Gift.mp4::4135",
+      "season": 1,
+      "episode": 25,
+      "title": "Comet's Gift",
+      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
+      "frame_index": 4135,
+      "posted_at": "2026-12-13T17:38:22.694099+00:00"
     }
   ]
 }
