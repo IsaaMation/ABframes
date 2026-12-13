@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T11:38:24.835339+00:00",
+  "updated_at": "2026-12-13T12:08:24.030590+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1756,6 +1756,15 @@
       "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
       "frame_index": 18623,
       "posted_at": "2026-12-13T11:38:24.835326+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::12837",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 12837,
+      "posted_at": "2026-12-13T12:08:24.030578+00:00"
     }
   ]
 }
