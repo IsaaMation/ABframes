@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T19:38:26.214235+00:00",
+  "updated_at": "2026-12-13T20:08:24.851329+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1900,6 +1900,15 @@
       "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
       "frame_index": 13049,
       "posted_at": "2026-12-13T19:38:26.214222+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::16793",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 16793,
+      "posted_at": "2026-12-13T20:08:24.851313+00:00"
     }
   ]
 }
