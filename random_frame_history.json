@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T09:08:25.304451+00:00",
+  "updated_at": "2026-12-13T09:38:26.320948+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1711,6 +1711,15 @@
       "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
       "frame_index": 4494,
       "posted_at": "2026-12-13T09:08:25.304436+00:00"
+    },
+    {
+      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::16431",
+      "season": 1,
+      "episode": 15,
+      "title": "Sputnik the Spoiler",
+      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
+      "frame_index": 16431,
+      "posted_at": "2026-12-13T09:38:26.320935+00:00"
     }
   ]
 }
