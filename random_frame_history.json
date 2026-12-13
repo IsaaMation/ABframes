@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T05:38:28.064393+00:00",
+  "updated_at": "2026-12-13T06:08:25.778695+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1648,6 +1648,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 10214,
       "posted_at": "2026-12-13T05:38:28.064380+00:00"
+    },
+    {
+      "key": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4::10004",
+      "season": 2,
+      "episode": 13,
+      "title": "Something Borrowed, Someone Blue",
+      "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
+      "frame_index": 10004,
+      "posted_at": "2026-12-13T06:08:25.778682+00:00"
     }
   ]
 }
