@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T04:38:23.445007+00:00",
+  "updated_at": "2026-12-13T05:08:21.525498+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1630,6 +1630,15 @@
       "filename": "Astroblast! S2E20 Shoes Blues.mp4",
       "frame_index": 8118,
       "posted_at": "2026-12-13T04:38:23.444994+00:00"
+    },
+    {
+      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::6909",
+      "season": 2,
+      "episode": 24,
+      "title": "Puzzle Hunt",
+      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
+      "frame_index": 6909,
+      "posted_at": "2026-12-13T05:08:21.525484+00:00"
     }
   ]
 }
