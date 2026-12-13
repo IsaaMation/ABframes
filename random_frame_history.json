@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T22:38:27.847596+00:00",
+  "updated_at": "2026-12-13T23:08:23.428930+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1954,6 +1954,15 @@
       "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
       "frame_index": 19416,
       "posted_at": "2026-12-13T22:38:27.847583+00:00"
+    },
+    {
+      "key": "Astroblast! S1E05 Bend It Like Radar.mp4::12555",
+      "season": 1,
+      "episode": 5,
+      "title": "Bend It Like Radar",
+      "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
+      "frame_index": 12555,
+      "posted_at": "2026-12-13T23:08:23.428917+00:00"
     }
   ]
 }
