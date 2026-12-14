@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T21:38:23.536016+00:00",
+  "updated_at": "2026-12-14T22:08:32.379714+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E12 Don't Touch!.mp4::17272",
-      "season": 1,
-      "episode": 12,
-      "title": "Don't Touch!",
-      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
-      "frame_index": 17272,
-      "posted_at": "2026-12-09T17:08:25.396926+00:00"
-    },
     {
       "key": "Astroblast! S1E13 Are You My Piffin.mp4::18429",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 10360,
       "posted_at": "2026-12-14T21:38:23.536003+00:00"
+    },
+    {
+      "key": "Astroblast! S1E18 Sore Loser.mp4::13525",
+      "season": 1,
+      "episode": 18,
+      "title": "Sore Loser",
+      "filename": "Astroblast! S1E18 Sore Loser.mp4",
+      "frame_index": 13525,
+      "posted_at": "2026-12-14T22:08:32.379699+00:00"
     }
   ]
 }
