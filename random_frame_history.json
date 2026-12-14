@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T16:38:27.231744+00:00",
+  "updated_at": "2026-12-14T17:08:28.020832+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::4291",
-      "season": 1,
-      "episode": 19,
-      "title": "Halley Goes Solo",
-      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
-      "frame_index": 4291,
-      "posted_at": "2026-12-09T12:08:27.215298+00:00"
-    },
     {
       "key": "Astroblast! S1E03 Take Off!.mp4::12183",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
       "frame_index": 18335,
       "posted_at": "2026-12-14T16:38:27.231732+00:00"
+    },
+    {
+      "key": "Astroblast! S1E07 I'll Save You!.mp4::13422",
+      "season": 1,
+      "episode": 7,
+      "title": "I'll Save You!",
+      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
+      "frame_index": 13422,
+      "posted_at": "2026-12-14T17:08:28.020816+00:00"
     }
   ]
 }
