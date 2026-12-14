@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T22:38:27.330334+00:00",
+  "updated_at": "2026-12-14T23:08:24.649857+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::95",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 95,
-      "posted_at": "2026-12-09T18:08:26.215970+00:00"
-    },
     {
       "key": "Astroblast! S2E01 A Bird in the Hand.mp4::17147",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E06 Lost and Found.mp4",
       "frame_index": 4486,
       "posted_at": "2026-12-14T22:38:27.330321+00:00"
+    },
+    {
+      "key": "Astroblast! S1E18 Sore Loser.mp4::12344",
+      "season": 1,
+      "episode": 18,
+      "title": "Sore Loser",
+      "filename": "Astroblast! S1E18 Sore Loser.mp4",
+      "frame_index": 12344,
+      "posted_at": "2026-12-14T23:08:24.649846+00:00"
     }
   ]
 }
