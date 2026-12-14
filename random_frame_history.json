@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T20:38:30.372943+00:00",
+  "updated_at": "2026-12-14T21:08:29.209771+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E08 Growin' Crazy.mp4::7243",
-      "season": 1,
-      "episode": 8,
-      "title": "Growin' Crazy",
-      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
-      "frame_index": 7243,
-      "posted_at": "2026-12-09T16:08:30.608211+00:00"
-    },
     {
       "key": "Astroblast! S1E22 Beck and Call.mp4::17948",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 9740,
       "posted_at": "2026-12-14T20:38:30.372929+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::18559",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 18559,
+      "posted_at": "2026-12-14T21:08:29.209757+00:00"
     }
   ]
 }
