@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T07:08:27.388251+00:00",
+  "updated_at": "2026-12-14T07:38:24.781302+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -2107,6 +2107,15 @@
       "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
       "frame_index": 16632,
       "posted_at": "2026-12-14T07:08:27.388239+00:00"
+    },
+    {
+      "key": "Astroblast! S1E12 Don't Touch!.mp4::6488",
+      "season": 1,
+      "episode": 12,
+      "title": "Don't Touch!",
+      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
+      "frame_index": 6488,
+      "posted_at": "2026-12-14T07:38:24.781290+00:00"
     }
   ]
 }
