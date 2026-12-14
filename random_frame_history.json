@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T09:08:26.411914+00:00",
+  "updated_at": "2026-12-14T09:38:22.695914+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -2143,6 +2143,15 @@
       "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
       "frame_index": 1803,
       "posted_at": "2026-12-14T09:08:26.411900+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::14717",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 14717,
+      "posted_at": "2026-12-14T09:38:22.695899+00:00"
     }
   ]
 }
