@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T10:08:30.841530+00:00",
+  "updated_at": "2026-12-14T10:38:23.201065+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -2161,6 +2161,15 @@
       "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
       "frame_index": 16605,
       "posted_at": "2026-12-14T10:08:30.841516+00:00"
+    },
+    {
+      "key": "Astroblast! S1E25 Comet's Gift.mp4::3430",
+      "season": 1,
+      "episode": 25,
+      "title": "Comet's Gift",
+      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
+      "frame_index": 3430,
+      "posted_at": "2026-12-14T10:38:23.201053+00:00"
     }
   ]
 }
