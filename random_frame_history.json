@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:38:25.908933+00:00",
+  "updated_at": "2026-12-14T15:08:27.921205+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -2242,6 +2242,15 @@
       "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
       "frame_index": 20319,
       "posted_at": "2026-12-14T14:38:25.908923+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::14355",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 14355,
+      "posted_at": "2026-12-14T15:08:27.921183+00:00"
     }
   ]
 }
