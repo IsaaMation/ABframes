@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:38:25.778834+00:00",
+  "updated_at": "2026-12-14T14:08:24.477549+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -2224,6 +2224,15 @@
       "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
       "frame_index": 18325,
       "posted_at": "2026-12-14T13:38:25.778822+00:00"
+    },
+    {
+      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::5330",
+      "season": 1,
+      "episode": 15,
+      "title": "Sputnik the Spoiler",
+      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
+      "frame_index": 5330,
+      "posted_at": "2026-12-14T14:08:24.477536+00:00"
     }
   ]
 }
