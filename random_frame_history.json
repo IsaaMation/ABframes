@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T08:38:21.334107+00:00",
+  "updated_at": "2026-12-14T09:08:26.411914+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -2134,6 +2134,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 21502,
       "posted_at": "2026-12-14T08:38:21.334093+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::1803",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 1803,
+      "posted_at": "2026-12-14T09:08:26.411900+00:00"
     }
   ]
 }
