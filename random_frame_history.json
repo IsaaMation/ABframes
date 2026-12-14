@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T20:08:32.048866+00:00",
+  "updated_at": "2026-12-14T20:38:30.372943+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::8004",
-      "season": 2,
-      "episode": 18,
-      "title": "Sing Along to the Bouncing Monkey",
-      "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
-      "frame_index": 8004,
-      "posted_at": "2026-12-09T15:38:35.242163+00:00"
-    },
     {
       "key": "Astroblast! S1E08 Growin' Crazy.mp4::7243",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E26 A Star is Born.mp4",
       "frame_index": 17853,
       "posted_at": "2026-12-14T20:08:32.048847+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::9740",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 9740,
+      "posted_at": "2026-12-14T20:38:30.372929+00:00"
     }
   ]
 }
