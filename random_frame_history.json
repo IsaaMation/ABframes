@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T23:08:24.649857+00:00",
+  "updated_at": "2026-12-14T23:38:29.044035+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::17147",
-      "season": 2,
-      "episode": 1,
-      "title": "A Bird in the Hand",
-      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
-      "frame_index": 17147,
-      "posted_at": "2026-12-09T18:38:27.750073+00:00"
-    },
     {
       "key": "Astroblast! S2E26 Kapowsers!.mp4::19542",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E18 Sore Loser.mp4",
       "frame_index": 12344,
       "posted_at": "2026-12-14T23:08:24.649846+00:00"
+    },
+    {
+      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::20123",
+      "season": 1,
+      "episode": 15,
+      "title": "Sputnik the Spoiler",
+      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
+      "frame_index": 20123,
+      "posted_at": "2026-12-14T23:38:29.044022+00:00"
     }
   ]
 }
