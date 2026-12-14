@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T00:08:25.296590+00:00",
+  "updated_at": "2026-12-14T00:38:32.597228+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -1981,6 +1981,15 @@
       "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
       "frame_index": 17234,
       "posted_at": "2026-12-14T00:08:25.296575+00:00"
+    },
+    {
+      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::19809",
+      "season": 2,
+      "episode": 1,
+      "title": "A Bird in the Hand",
+      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
+      "frame_index": 19809,
+      "posted_at": "2026-12-14T00:38:32.597214+00:00"
     }
   ]
 }
