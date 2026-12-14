@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T21:08:29.209771+00:00",
+  "updated_at": "2026-12-14T21:38:23.536016+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E22 Beck and Call.mp4::17948",
-      "season": 1,
-      "episode": 22,
-      "title": "Beck and Call",
-      "filename": "Astroblast! S1E22 Beck and Call.mp4",
-      "frame_index": 17948,
-      "posted_at": "2026-12-09T16:38:25.290801+00:00"
-    },
     {
       "key": "Astroblast! S1E12 Don't Touch!.mp4::17272",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E26 Kapowsers!.mp4",
       "frame_index": 18559,
       "posted_at": "2026-12-14T21:08:29.209757+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::10360",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 10360,
+      "posted_at": "2026-12-14T21:38:23.536003+00:00"
     }
   ]
 }
