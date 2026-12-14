@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T09:38:22.695914+00:00",
+  "updated_at": "2026-12-14T10:08:30.841530+00:00",
   "recent": [
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7285",
@@ -2152,6 +2152,15 @@
       "filename": "Astroblast! S2E10 Just Peachy.mp4",
       "frame_index": 14717,
       "posted_at": "2026-12-14T09:38:22.695899+00:00"
+    },
+    {
+      "key": "Astroblast! S1E11 Glippi's Visit.mp4::16605",
+      "season": 1,
+      "episode": 11,
+      "title": "Glippi's Visit",
+      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
+      "frame_index": 16605,
+      "posted_at": "2026-12-14T10:08:30.841516+00:00"
     }
   ]
 }
