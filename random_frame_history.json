@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T12:38:28.895598+00:00",
+  "updated_at": "2026-12-15T13:08:35.160631+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E17 Billy Starrider.mp4::17751",
-      "season": 1,
-      "episode": 17,
-      "title": "Billy Starrider",
-      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
-      "frame_index": 17751,
-      "posted_at": "2026-12-10T08:08:26.054573+00:00"
-    },
     {
       "key": "Astroblast! S1E14 Halley's Wannabe.mp4::12505",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
       "frame_index": 15440,
       "posted_at": "2026-12-15T12:38:28.895583+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::21611",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 21611,
+      "posted_at": "2026-12-15T13:08:35.160615+00:00"
     }
   ]
 }
