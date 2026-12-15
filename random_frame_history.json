@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T18:08:21.653602+00:00",
+  "updated_at": "2026-12-15T18:38:24.803857+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E11 Hole in One.mp4::5803",
-      "season": 2,
-      "episode": 11,
-      "title": "Hole in One",
-      "filename": "Astroblast! S2E11 Hole in One.mp4",
-      "frame_index": 5803,
-      "posted_at": "2026-12-10T13:38:23.610242+00:00"
-    },
     {
       "key": "Astroblast! S2E05 Shape Up.mp4::11746",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E04 Oh, Brother….mp4",
       "frame_index": 16316,
       "posted_at": "2026-12-15T18:08:21.653589+00:00"
+    },
+    {
+      "key": "Astroblast! S1E08 Growin' Crazy.mp4::18441",
+      "season": 1,
+      "episode": 8,
+      "title": "Growin' Crazy",
+      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
+      "frame_index": 18441,
+      "posted_at": "2026-12-15T18:38:24.803845+00:00"
     }
   ]
 }
