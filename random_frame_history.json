@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T14:38:26.528581+00:00",
+  "updated_at": "2026-12-15T15:08:27.389968+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E16 Three's a Crowd.mp4::18294",
-      "season": 2,
-      "episode": 16,
-      "title": "Three's a Crowd",
-      "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
-      "frame_index": 18294,
-      "posted_at": "2026-12-10T10:08:29.181368+00:00"
-    },
     {
       "key": "Astroblast! S1E09 Twice the Talent.mp4::9573",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 14535,
       "posted_at": "2026-12-15T14:38:26.528569+00:00"
+    },
+    {
+      "key": "Astroblast! S2E12 Treasure Hunt.mp4::6501",
+      "season": 2,
+      "episode": 12,
+      "title": "Treasure Hunt",
+      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
+      "frame_index": 6501,
+      "posted_at": "2026-12-15T15:08:27.389953+00:00"
     }
   ]
 }
