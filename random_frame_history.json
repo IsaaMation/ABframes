@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:08:30.916797+00:00",
+  "updated_at": "2026-12-15T21:38:32.285820+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::11803",
-      "season": 1,
-      "episode": 23,
-      "title": "Sputnik Takes Charge",
-      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
-      "frame_index": 11803,
-      "posted_at": "2026-12-10T16:38:27.721460+00:00"
-    },
     {
       "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::4796",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
       "frame_index": 19332,
       "posted_at": "2026-12-15T21:08:30.916784+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::21055",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 21055,
+      "posted_at": "2026-12-15T21:38:32.285806+00:00"
     }
   ]
 }
