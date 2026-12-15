@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T18:38:24.803857+00:00",
+  "updated_at": "2026-12-15T19:08:31.273937+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E05 Shape Up.mp4::11746",
-      "season": 2,
-      "episode": 5,
-      "title": "Shape Up",
-      "filename": "Astroblast! S2E05 Shape Up.mp4",
-      "frame_index": 11746,
-      "posted_at": "2026-12-10T14:08:34.552828+00:00"
-    },
     {
       "key": "Astroblast! S1E13 Are You My Piffin.mp4::17170",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
       "frame_index": 18441,
       "posted_at": "2026-12-15T18:38:24.803845+00:00"
+    },
+    {
+      "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::19725",
+      "season": 2,
+      "episode": 18,
+      "title": "Sing Along to the Bouncing Monkey",
+      "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
+      "frame_index": 19725,
+      "posted_at": "2026-12-15T19:08:31.273923+00:00"
     }
   ]
 }
