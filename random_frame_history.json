@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T20:39:05.950816+00:00",
+  "updated_at": "2026-12-15T21:08:30.916797+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E10 Building the Perfect Present.mp4::4592",
-      "season": 1,
-      "episode": 10,
-      "title": "Building the Perfect Present",
-      "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
-      "frame_index": 4592,
-      "posted_at": "2026-12-10T16:08:28.525840+00:00"
-    },
     {
       "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::11803",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
       "frame_index": 11262,
       "posted_at": "2026-12-15T20:39:05.950802+00:00"
+    },
+    {
+      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::19332",
+      "season": 1,
+      "episode": 19,
+      "title": "Halley Goes Solo",
+      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
+      "frame_index": 19332,
+      "posted_at": "2026-12-15T21:08:30.916784+00:00"
     }
   ]
 }
