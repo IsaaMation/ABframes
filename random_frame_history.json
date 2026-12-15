@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T00:38:24.657899+00:00",
+  "updated_at": "2026-12-15T01:08:26.898635+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E03 Take Off!.mp4::19040",
-      "season": 1,
-      "episode": 3,
-      "title": "Take Off!",
-      "filename": "Astroblast! S1E03 Take Off!.mp4",
-      "frame_index": 19040,
-      "posted_at": "2026-12-09T20:08:27.739832+00:00"
-    },
     {
       "key": "Astroblast! S2E05 Shape Up.mp4::15407",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
       "frame_index": 1341,
       "posted_at": "2026-12-15T00:38:24.657888+00:00"
+    },
+    {
+      "key": "Astroblast! S1E18 Sore Loser.mp4::14433",
+      "season": 1,
+      "episode": 18,
+      "title": "Sore Loser",
+      "filename": "Astroblast! S1E18 Sore Loser.mp4",
+      "frame_index": 14433,
+      "posted_at": "2026-12-15T01:08:26.898621+00:00"
     }
   ]
 }
