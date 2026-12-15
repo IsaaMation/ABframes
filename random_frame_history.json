@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T04:38:31.177054+00:00",
+  "updated_at": "2026-12-15T05:08:25.181996+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E06 Lost and Found.mp4::1953",
-      "season": 1,
-      "episode": 6,
-      "title": "Lost and Found",
-      "filename": "Astroblast! S1E06 Lost and Found.mp4",
-      "frame_index": 1953,
-      "posted_at": "2026-12-10T00:08:26.213076+00:00"
-    },
     {
       "key": "Astroblast! S2E14 Be Mine.mp4::12506",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
       "frame_index": 5295,
       "posted_at": "2026-12-15T04:38:31.177041+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::8240",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 8240,
+      "posted_at": "2026-12-15T05:08:25.181981+00:00"
     }
   ]
 }
