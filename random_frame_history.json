@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:08:34.965415+00:00",
+  "updated_at": "2026-12-15T23:38:24.379386+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E09 Twice the Talent.mp4::20683",
-      "season": 1,
-      "episode": 9,
-      "title": "Twice the Talent",
-      "filename": "Astroblast! S1E09 Twice the Talent.mp4",
-      "frame_index": 20683,
-      "posted_at": "2026-12-10T18:38:27.574833+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::11262",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 2483,
       "posted_at": "2026-12-15T23:08:34.965400+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::1138",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 1138,
+      "posted_at": "2026-12-15T23:38:24.379357+00:00"
     }
   ]
 }
