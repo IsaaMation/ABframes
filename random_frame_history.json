@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T16:08:51.791968+00:00",
+  "updated_at": "2026-12-15T16:38:24.426846+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::5759",
-      "season": 2,
-      "episode": 6,
-      "title": "Surfin' Space Safari",
-      "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
-      "frame_index": 5759,
-      "posted_at": "2026-12-10T11:38:23.807949+00:00"
-    },
     {
       "key": "Astroblast! S1E19 Halley Goes Solo.mp4::13280",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E06 Lost and Found.mp4",
       "frame_index": 9174,
       "posted_at": "2026-12-15T16:08:51.791955+00:00"
+    },
+    {
+      "key": "Astroblast! S1E26 A Star is Born.mp4::14441",
+      "season": 1,
+      "episode": 26,
+      "title": "A Star is Born",
+      "filename": "Astroblast! S1E26 A Star is Born.mp4",
+      "frame_index": 14441,
+      "posted_at": "2026-12-15T16:38:24.426834+00:00"
     }
   ]
 }
