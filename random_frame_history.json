@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:08:36.266611+00:00",
+  "updated_at": "2026-12-16T18:38:22.534774+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E20 Shoes Blues.mp4::2633",
-      "season": 2,
-      "episode": 20,
-      "title": "Shoes Blues",
-      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
-      "frame_index": 2633,
-      "posted_at": "2026-12-11T13:38:26.123676+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::11594",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E14 Be Mine.mp4",
       "frame_index": 10699,
       "posted_at": "2026-12-16T18:08:36.266598+00:00"
+    },
+    {
+      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::10594",
+      "season": 1,
+      "episode": 19,
+      "title": "Halley Goes Solo",
+      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
+      "frame_index": 10594,
+      "posted_at": "2026-12-16T18:38:22.534762+00:00"
     }
   ]
 }
