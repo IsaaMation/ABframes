@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:38:50.840725+00:00",
+  "updated_at": "2026-12-16T01:08:24.541212+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::3659",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 3659,
-      "posted_at": "2026-12-10T20:08:26.009538+00:00"
-    },
     {
       "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::1826",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
       "frame_index": 15142,
       "posted_at": "2026-12-16T00:38:50.840713+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::8194",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 8194,
+      "posted_at": "2026-12-16T01:08:24.541200+00:00"
     }
   ]
 }
