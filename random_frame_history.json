@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T10:08:35.560067+00:00",
+  "updated_at": "2026-12-16T10:38:33.211154+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::2021",
-      "season": 2,
-      "episode": 25,
-      "title": "Bop Til You Drop",
-      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
-      "frame_index": 2021,
-      "posted_at": "2026-12-11T05:38:26.071805+00:00"
-    },
     {
       "key": "Astroblast! S2E09 Stop Booging Me.mp4::1113",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 6024,
       "posted_at": "2026-12-16T10:08:35.560055+00:00"
+    },
+    {
+      "key": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4::20089",
+      "season": 1,
+      "episode": 16,
+      "title": "Don’t Fear the Surfboard",
+      "filename": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4",
+      "frame_index": 20089,
+      "posted_at": "2026-12-16T10:38:33.211139+00:00"
     }
   ]
 }
