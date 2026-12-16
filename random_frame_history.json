@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T08:38:26.001422+00:00",
+  "updated_at": "2026-12-16T09:08:25.859004+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E26 A Star is Born.mp4::5102",
-      "season": 1,
-      "episode": 26,
-      "title": "A Star is Born",
-      "filename": "Astroblast! S1E26 A Star is Born.mp4",
-      "frame_index": 5102,
-      "posted_at": "2026-12-11T04:08:28.155199+00:00"
-    },
     {
       "key": "Astroblast! S2E05 Shape Up.mp4::5374",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E18 Sore Loser.mp4",
       "frame_index": 3270,
       "posted_at": "2026-12-16T08:38:26.001408+00:00"
+    },
+    {
+      "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::14039",
+      "season": 2,
+      "episode": 18,
+      "title": "Sing Along to the Bouncing Monkey",
+      "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
+      "frame_index": 14039,
+      "posted_at": "2026-12-16T09:08:25.858991+00:00"
     }
   ]
 }
