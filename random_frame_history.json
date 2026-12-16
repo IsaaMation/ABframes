@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T21:38:21.709464+00:00",
+  "updated_at": "2026-12-16T22:08:27.604815+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E17 Billy Starrider.mp4::3604",
-      "season": 1,
-      "episode": 17,
-      "title": "Billy Starrider",
-      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
-      "frame_index": 3604,
-      "posted_at": "2026-12-11T16:08:28.525128+00:00"
-    },
     {
       "key": "Astroblast! S2E25 Bop Til You Drop.mp4::13632",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
       "frame_index": 1810,
       "posted_at": "2026-12-16T21:38:21.709453+00:00"
+    },
+    {
+      "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::13825",
+      "season": 2,
+      "episode": 6,
+      "title": "Surfin' Space Safari",
+      "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
+      "frame_index": 13825,
+      "posted_at": "2026-12-16T22:08:27.604801+00:00"
     }
   ]
 }
