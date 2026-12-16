@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T20:38:23.269702+00:00",
+  "updated_at": "2026-12-16T21:08:25.817878+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::2664",
-      "season": 1,
-      "episode": 1,
-      "title": "Spic 'n' Span",
-      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
-      "frame_index": 2664,
-      "posted_at": "2026-12-11T15:08:24.602690+00:00"
-    },
     {
       "key": "Astroblast! S1E11 Glippi's Visit.mp4::9433",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 8162,
       "posted_at": "2026-12-16T20:38:23.269689+00:00"
+    },
+    {
+      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::10983",
+      "season": 2,
+      "episode": 8,
+      "title": "Radar Sleeps Over",
+      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
+      "frame_index": 10983,
+      "posted_at": "2026-12-16T21:08:25.817865+00:00"
     }
   ]
 }
