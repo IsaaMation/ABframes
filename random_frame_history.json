@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T16:38:27.702141+00:00",
+  "updated_at": "2026-12-16T17:08:33.261590+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E20 Shoes Blues.mp4::666",
-      "season": 2,
-      "episode": 20,
-      "title": "Shoes Blues",
-      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
-      "frame_index": 666,
-      "posted_at": "2026-12-11T12:08:29.328381+00:00"
-    },
     {
       "key": "Astroblast! S1E07 I'll Save You!.mp4::19310",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 14422,
       "posted_at": "2026-12-16T16:38:27.702127+00:00"
+    },
+    {
+      "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::21117",
+      "season": 2,
+      "episode": 18,
+      "title": "Sing Along to the Bouncing Monkey",
+      "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
+      "frame_index": 21117,
+      "posted_at": "2026-12-16T17:08:33.261577+00:00"
     }
   ]
 }
