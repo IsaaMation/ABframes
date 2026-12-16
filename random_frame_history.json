@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T09:38:32.979013+00:00",
+  "updated_at": "2026-12-16T10:08:35.560067+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E25 Comet's Gift.mp4::13705",
-      "season": 1,
-      "episode": 25,
-      "title": "Comet's Gift",
-      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
-      "frame_index": 13705,
-      "posted_at": "2026-12-11T05:08:28.023317+00:00"
-    },
     {
       "key": "Astroblast! S2E25 Bop Til You Drop.mp4::2021",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
       "frame_index": 14248,
       "posted_at": "2026-12-16T09:38:32.978998+00:00"
+    },
+    {
+      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::6024",
+      "season": 1,
+      "episode": 14,
+      "title": "Halley's Wannabe",
+      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
+      "frame_index": 6024,
+      "posted_at": "2026-12-16T10:08:35.560055+00:00"
     }
   ]
 }
