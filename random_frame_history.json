@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T08:08:27.991824+00:00",
+  "updated_at": "2026-12-16T08:38:26.001422+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::19885",
-      "season": 2,
-      "episode": 8,
-      "title": "Radar Sleeps Over",
-      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
-      "frame_index": 19885,
-      "posted_at": "2026-12-11T03:38:27.208278+00:00"
-    },
     {
       "key": "Astroblast! S1E26 A Star is Born.mp4::5102",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 21763,
       "posted_at": "2026-12-16T08:08:27.991812+00:00"
+    },
+    {
+      "key": "Astroblast! S1E18 Sore Loser.mp4::3270",
+      "season": 1,
+      "episode": 18,
+      "title": "Sore Loser",
+      "filename": "Astroblast! S1E18 Sore Loser.mp4",
+      "frame_index": 3270,
+      "posted_at": "2026-12-16T08:38:26.001408+00:00"
     }
   ]
 }
