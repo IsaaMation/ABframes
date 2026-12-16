@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T13:08:59.473404+00:00",
+  "updated_at": "2026-12-16T13:38:32.252277+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::21279",
-      "season": 1,
-      "episode": 15,
-      "title": "Sputnik the Spoiler",
-      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
-      "frame_index": 21279,
-      "posted_at": "2026-12-11T08:38:27.811023+00:00"
-    },
     {
       "key": "Astroblast! S2E19 I Feel Fine.mp4::19524",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E13 Are You My Piffin.mp4",
       "frame_index": 9857,
       "posted_at": "2026-12-16T13:08:59.473385+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::13221",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 13221,
+      "posted_at": "2026-12-16T13:38:32.252264+00:00"
     }
   ]
 }
