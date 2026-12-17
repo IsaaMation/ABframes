@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T15:08:25.945966+00:00",
+  "updated_at": "2026-12-17T15:38:27.656399+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E10 Building the Perfect Present.mp4::15646",
-      "season": 1,
-      "episode": 10,
-      "title": "Building the Perfect Present",
-      "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
-      "frame_index": 15646,
-      "posted_at": "2026-12-12T09:39:30.888976+00:00"
-    },
     {
       "key": "Astroblast! S2E22 A Gift From Halley.mp4::15798",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
       "frame_index": 629,
       "posted_at": "2026-12-17T15:08:25.945952+00:00"
+    },
+    {
+      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::16511",
+      "season": 2,
+      "episode": 24,
+      "title": "Puzzle Hunt",
+      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
+      "frame_index": 16511,
+      "posted_at": "2026-12-17T15:38:27.656385+00:00"
     }
   ]
 }
