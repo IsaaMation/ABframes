@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T01:38:26.481748+00:00",
+  "updated_at": "2026-12-17T02:08:49.013491+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E10 Building the Perfect Present.mp4::6096",
-      "season": 1,
-      "episode": 10,
-      "title": "Building the Perfect Present",
-      "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
-      "frame_index": 6096,
-      "posted_at": "2026-12-11T20:08:41.248280+00:00"
-    },
     {
       "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::15087",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E20 Shoes Blues.mp4",
       "frame_index": 17357,
       "posted_at": "2026-12-17T01:38:26.481736+00:00"
+    },
+    {
+      "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::1236",
+      "season": 2,
+      "episode": 2,
+      "title": "How Do You Get to Carnegie Nebula Practice, Practice, Practice",
+      "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
+      "frame_index": 1236,
+      "posted_at": "2026-12-17T02:08:49.013474+00:00"
     }
   ]
 }
