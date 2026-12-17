@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T05:38:28.245020+00:00",
+  "updated_at": "2026-12-17T06:08:47.064638+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::496",
-      "season": 2,
-      "episode": 7,
-      "title": "I Love a Parade…Sometimes",
-      "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
-      "frame_index": 496,
-      "posted_at": "2026-12-12T00:08:29.888202+00:00"
-    },
     {
       "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::8795",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 6705,
       "posted_at": "2026-12-17T05:38:28.245007+00:00"
+    },
+    {
+      "key": "Astroblast! S2E23 Best Guests.mp4::15615",
+      "season": 2,
+      "episode": 23,
+      "title": "Best Guests",
+      "filename": "Astroblast! S2E23 Best Guests.mp4",
+      "frame_index": 15615,
+      "posted_at": "2026-12-17T06:08:47.064622+00:00"
     }
   ]
 }
