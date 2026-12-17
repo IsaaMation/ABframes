@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T00:38:26.528930+00:00",
+  "updated_at": "2026-12-17T01:08:26.075771+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E08 Growin' Crazy.mp4::3043",
-      "season": 1,
-      "episode": 8,
-      "title": "Growin' Crazy",
-      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
-      "frame_index": 3043,
-      "posted_at": "2026-12-11T19:08:29.034342+00:00"
-    },
     {
       "key": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4::13002",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 21147,
       "posted_at": "2026-12-17T00:38:26.528914+00:00"
+    },
+    {
+      "key": "Astroblast! S2E09 Stop Booging Me.mp4::9213",
+      "season": 2,
+      "episode": 9,
+      "title": "Stop Booging Me",
+      "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
+      "frame_index": 9213,
+      "posted_at": "2026-12-17T01:08:26.075757+00:00"
     }
   ]
 }
