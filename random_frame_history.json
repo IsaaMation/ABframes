@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:08:27.563935+00:00",
+  "updated_at": "2026-12-17T03:38:30.023814+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E12 Don't Touch!.mp4::10653",
-      "season": 1,
-      "episode": 12,
-      "title": "Don't Touch!",
-      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
-      "frame_index": 10653,
-      "posted_at": "2026-12-11T21:38:32.580455+00:00"
-    },
     {
       "key": "Astroblast! S2E24 Puzzle Hunt.mp4::9728",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
       "frame_index": 20009,
       "posted_at": "2026-12-17T03:08:27.563922+00:00"
+    },
+    {
+      "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::1367",
+      "season": 2,
+      "episode": 17,
+      "title": "Who's Afraid of the Big Bad Alligator",
+      "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
+      "frame_index": 1367,
+      "posted_at": "2026-12-17T03:38:30.023802+00:00"
     }
   ]
 }
