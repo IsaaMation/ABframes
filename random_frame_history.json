@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:08:36.611689+00:00",
+  "updated_at": "2026-12-17T22:38:39.334689+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E16 Three's a Crowd.mp4::8207",
-      "season": 2,
-      "episode": 16,
-      "title": "Three's a Crowd",
-      "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
-      "frame_index": 8207,
-      "posted_at": "2026-12-12T16:38:26.535894+00:00"
-    },
     {
       "key": "Astroblast! S1E01 Spic 'n' Span.mp4::19899",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 10076,
       "posted_at": "2026-12-17T22:08:36.611676+00:00"
+    },
+    {
+      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::20918",
+      "season": 2,
+      "episode": 25,
+      "title": "Bop Til You Drop",
+      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
+      "frame_index": 20918,
+      "posted_at": "2026-12-17T22:38:39.334677+00:00"
     }
   ]
 }
