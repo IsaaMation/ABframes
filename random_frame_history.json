@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:08:31.374310+00:00",
+  "updated_at": "2026-12-17T16:38:25.054727+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::4840",
-      "season": 2,
-      "episode": 24,
-      "title": "Puzzle Hunt",
-      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
-      "frame_index": 4840,
-      "posted_at": "2026-12-12T10:38:28.473257+00:00"
-    },
     {
       "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::7931",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 14229,
       "posted_at": "2026-12-17T16:08:31.374296+00:00"
+    },
+    {
+      "key": "Astroblast! S1E26 A Star is Born.mp4::17915",
+      "season": 1,
+      "episode": 26,
+      "title": "A Star is Born",
+      "filename": "Astroblast! S1E26 A Star is Born.mp4",
+      "frame_index": 17915,
+      "posted_at": "2026-12-17T16:38:25.054713+00:00"
     }
   ]
 }
