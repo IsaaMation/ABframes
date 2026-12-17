@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T13:38:34.892356+00:00",
+  "updated_at": "2026-12-17T14:08:25.543591+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E17 Billy Starrider.mp4::1708",
-      "season": 1,
-      "episode": 17,
-      "title": "Billy Starrider",
-      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
-      "frame_index": 1708,
-      "posted_at": "2026-12-12T08:08:26.601604+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::12359",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 3659,
       "posted_at": "2026-12-17T13:38:34.892342+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::12458",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 12458,
+      "posted_at": "2026-12-17T14:08:25.543577+00:00"
     }
   ]
 }
