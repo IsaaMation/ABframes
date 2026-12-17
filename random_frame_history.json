@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:08:26.587026+00:00",
+  "updated_at": "2026-12-17T04:38:24.756272+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E23 Best Guests.mp4::1565",
-      "season": 2,
-      "episode": 23,
-      "title": "Best Guests",
-      "filename": "Astroblast! S2E23 Best Guests.mp4",
-      "frame_index": 1565,
-      "posted_at": "2026-12-11T22:38:23.883344+00:00"
-    },
     {
       "key": "Astroblast! S1E17 Billy Starrider.mp4::11524",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
       "frame_index": 15513,
       "posted_at": "2026-12-17T04:08:26.587012+00:00"
+    },
+    {
+      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::2462",
+      "season": 2,
+      "episode": 3,
+      "title": "Who Let the Stuffie Out",
+      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
+      "frame_index": 2462,
+      "posted_at": "2026-12-17T04:38:24.756262+00:00"
     }
   ]
 }
