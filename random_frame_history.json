@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:08:30.725745+00:00",
+  "updated_at": "2026-12-17T19:38:28.738996+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E11 Glippi's Visit.mp4::18288",
-      "season": 1,
-      "episode": 11,
-      "title": "Glippi's Visit",
-      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
-      "frame_index": 18288,
-      "posted_at": "2026-12-12T13:38:24.011694+00:00"
-    },
     {
       "key": "Astroblast! S2E04 Lights Out.mp4::21682",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E22 Beck and Call.mp4",
       "frame_index": 16247,
       "posted_at": "2026-12-17T19:08:30.725730+00:00"
+    },
+    {
+      "key": "Astroblast! S1E06 Lost and Found.mp4::16868",
+      "season": 1,
+      "episode": 6,
+      "title": "Lost and Found",
+      "filename": "Astroblast! S1E06 Lost and Found.mp4",
+      "frame_index": 16868,
+      "posted_at": "2026-12-17T19:38:28.738984+00:00"
     }
   ]
 }
