@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T17:08:25.549305+00:00",
+  "updated_at": "2026-12-17T17:38:23.890737+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E21 What a Mess!.mp4::939",
-      "season": 1,
-      "episode": 21,
-      "title": "What a Mess!",
-      "filename": "Astroblast! S1E21 What a Mess!.mp4",
-      "frame_index": 939,
-      "posted_at": "2026-12-12T11:38:27.718946+00:00"
-    },
     {
       "key": "Astroblast! S1E01 Spic 'n' Span.mp4::9449",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E26 Kapowsers!.mp4",
       "frame_index": 12152,
       "posted_at": "2026-12-17T17:08:25.549293+00:00"
+    },
+    {
+      "key": "Astroblast! S2E22 A Gift From Halley.mp4::8528",
+      "season": 2,
+      "episode": 22,
+      "title": "A Gift From Halley",
+      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
+      "frame_index": 8528,
+      "posted_at": "2026-12-17T17:38:23.890723+00:00"
     }
   ]
 }
