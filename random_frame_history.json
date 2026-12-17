@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T01:08:26.075771+00:00",
+  "updated_at": "2026-12-17T01:38:26.481748+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4::13002",
-      "season": 1,
-      "episode": 16,
-      "title": "Don’t Fear the Surfboard",
-      "filename": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4",
-      "frame_index": 13002,
-      "posted_at": "2026-12-11T19:38:26.153062+00:00"
-    },
     {
       "key": "Astroblast! S1E10 Building the Perfect Present.mp4::6096",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
       "frame_index": 9213,
       "posted_at": "2026-12-17T01:08:26.075757+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::17357",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 17357,
+      "posted_at": "2026-12-17T01:38:26.481736+00:00"
     }
   ]
 }
