@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T09:38:31.008559+00:00",
+  "updated_at": "2026-12-17T10:08:28.613690+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E21 Radar for a Day.mp4::18838",
-      "season": 2,
-      "episode": 21,
-      "title": "Radar for a Day",
-      "filename": "Astroblast! S2E21 Radar for a Day.mp4",
-      "frame_index": 18838,
-      "posted_at": "2026-12-12T04:08:28.371769+00:00"
-    },
     {
       "key": "Astroblast! S2E05 Shape Up.mp4::3193",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E13 Are You My Piffin.mp4",
       "frame_index": 6131,
       "posted_at": "2026-12-17T09:38:31.008543+00:00"
+    },
+    {
+      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::14914",
+      "season": 1,
+      "episode": 15,
+      "title": "Sputnik the Spoiler",
+      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
+      "frame_index": 14914,
+      "posted_at": "2026-12-17T10:08:28.613676+00:00"
     }
   ]
 }
