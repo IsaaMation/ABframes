@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T18:08:26.169020+00:00",
+  "updated_at": "2026-12-17T18:38:31.675969+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::9924",
-      "season": 1,
-      "episode": 23,
-      "title": "Sputnik Takes Charge",
-      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
-      "frame_index": 9924,
-      "posted_at": "2026-12-12T12:38:23.527195+00:00"
-    },
     {
       "key": "Astroblast! S1E07 I'll Save You!.mp4::6555",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
       "frame_index": 17590,
       "posted_at": "2026-12-17T18:08:26.169007+00:00"
+    },
+    {
+      "key": "Astroblast! S1E05 Bend It Like Radar.mp4::13936",
+      "season": 1,
+      "episode": 5,
+      "title": "Bend It Like Radar",
+      "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
+      "frame_index": 13936,
+      "posted_at": "2026-12-17T18:38:31.675955+00:00"
     }
   ]
 }
