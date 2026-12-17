@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T23:08:27.985924+00:00",
+  "updated_at": "2026-12-17T23:38:23.855355+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::17496",
-      "season": 1,
-      "episode": 14,
-      "title": "Halley's Wannabe",
-      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
-      "frame_index": 17496,
-      "posted_at": "2026-12-12T17:38:29.912959+00:00"
-    },
     {
       "key": "Astroblast! S2E01 A Bird in the Hand.mp4::20998",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E17 Billy Starrider.mp4",
       "frame_index": 17121,
       "posted_at": "2026-12-17T23:08:27.985912+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::7368",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 7368,
+      "posted_at": "2026-12-17T23:38:23.855329+00:00"
     }
   ]
 }
