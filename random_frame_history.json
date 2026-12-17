@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T02:38:25.436227+00:00",
+  "updated_at": "2026-12-17T03:08:27.563935+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::20790",
-      "season": 1,
-      "episode": 15,
-      "title": "Sputnik the Spoiler",
-      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
-      "frame_index": 20790,
-      "posted_at": "2026-12-11T21:08:30.565792+00:00"
-    },
     {
       "key": "Astroblast! S1E12 Don't Touch!.mp4::10653",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
       "frame_index": 17431,
       "posted_at": "2026-12-17T02:38:25.436213+00:00"
+    },
+    {
+      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::20009",
+      "season": 2,
+      "episode": 25,
+      "title": "Bop Til You Drop",
+      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
+      "frame_index": 20009,
+      "posted_at": "2026-12-17T03:08:27.563922+00:00"
     }
   ]
 }
