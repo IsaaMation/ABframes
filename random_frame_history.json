@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T00:38:27.349139+00:00",
+  "updated_at": "2026-12-18T01:08:31.954607+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E26 Kapowsers!.mp4::11016",
-      "season": 2,
-      "episode": 26,
-      "title": "Kapowsers!",
-      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
-      "frame_index": 11016,
-      "posted_at": "2026-12-12T19:08:29.762693+00:00"
-    },
     {
       "key": "Astroblast! S1E18 Sore Loser.mp4::2146",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E05 Shape Up.mp4",
       "frame_index": 18625,
       "posted_at": "2026-12-18T00:38:27.349130+00:00"
+    },
+    {
+      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::100",
+      "season": 2,
+      "episode": 25,
+      "title": "Bop Til You Drop",
+      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
+      "frame_index": 100,
+      "posted_at": "2026-12-18T01:08:31.954594+00:00"
     }
   ]
 }
