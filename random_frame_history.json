@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:08:29.576080+00:00",
+  "updated_at": "2026-12-18T08:38:29.411028+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4::7137",
-      "season": 1,
-      "episode": 16,
-      "title": "Don’t Fear the Surfboard",
-      "filename": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4",
-      "frame_index": 7137,
-      "posted_at": "2026-12-13T02:38:27.270083+00:00"
-    },
     {
       "key": "Astroblast! S2E16 Three's a Crowd.mp4::6919",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E07 I'll Save You!.mp4",
       "frame_index": 2911,
       "posted_at": "2026-12-18T08:08:29.576065+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::9481",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 9481,
+      "posted_at": "2026-12-18T08:38:29.411016+00:00"
     }
   ]
 }
