@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:38:35.430573+00:00",
+  "updated_at": "2026-12-18T04:08:28.162009+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E10 Just Peachy.mp4::21844",
-      "season": 2,
-      "episode": 10,
-      "title": "Just Peachy",
-      "filename": "Astroblast! S2E10 Just Peachy.mp4",
-      "frame_index": 21844,
-      "posted_at": "2026-12-12T22:08:27.181070+00:00"
-    },
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::8819",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
       "frame_index": 2034,
       "posted_at": "2026-12-18T03:38:35.430560+00:00"
+    },
+    {
+      "key": "Astroblast! S1E08 Growin' Crazy.mp4::12234",
+      "season": 1,
+      "episode": 8,
+      "title": "Growin' Crazy",
+      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
+      "frame_index": 12234,
+      "posted_at": "2026-12-18T04:08:28.161996+00:00"
     }
   ]
 }
