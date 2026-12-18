@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T04:38:30.803138+00:00",
+  "updated_at": "2026-12-18T05:08:29.386515+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E12 Don't Touch!.mp4::10831",
-      "season": 1,
-      "episode": 12,
-      "title": "Don't Touch!",
-      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
-      "frame_index": 10831,
-      "posted_at": "2026-12-12T23:08:28.598842+00:00"
-    },
     {
       "key": "Astroblast! S1E22 Beck and Call.mp4::20726",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E26 A Star is Born.mp4",
       "frame_index": 6916,
       "posted_at": "2026-12-18T04:38:30.803124+00:00"
+    },
+    {
+      "key": "Astroblast! S2E05 Shape Up.mp4::8631",
+      "season": 2,
+      "episode": 5,
+      "title": "Shape Up",
+      "filename": "Astroblast! S2E05 Shape Up.mp4",
+      "frame_index": 8631,
+      "posted_at": "2026-12-18T05:08:29.386502+00:00"
     }
   ]
 }
