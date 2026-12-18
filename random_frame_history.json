@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T05:08:29.386515+00:00",
+  "updated_at": "2026-12-18T05:38:34.053974+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E22 Beck and Call.mp4::20726",
-      "season": 1,
-      "episode": 22,
-      "title": "Beck and Call",
-      "filename": "Astroblast! S1E22 Beck and Call.mp4",
-      "frame_index": 20726,
-      "posted_at": "2026-12-12T23:38:54.267174+00:00"
-    },
     {
       "key": "Astroblast! S2E24 Puzzle Hunt.mp4::11115",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E05 Shape Up.mp4",
       "frame_index": 8631,
       "posted_at": "2026-12-18T05:08:29.386502+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::2168",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 2168,
+      "posted_at": "2026-12-18T05:38:34.053960+00:00"
     }
   ]
 }
