@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T00:08:29.032538+00:00",
+  "updated_at": "2026-12-18T00:38:27.349139+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E22 Beck and Call.mp4::15924",
-      "season": 1,
-      "episode": 22,
-      "title": "Beck and Call",
-      "filename": "Astroblast! S1E22 Beck and Call.mp4",
-      "frame_index": 15924,
-      "posted_at": "2026-12-12T18:38:26.167333+00:00"
-    },
     {
       "key": "Astroblast! S2E26 Kapowsers!.mp4::11016",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 17387,
       "posted_at": "2026-12-18T00:08:29.032525+00:00"
+    },
+    {
+      "key": "Astroblast! S2E05 Shape Up.mp4::18625",
+      "season": 2,
+      "episode": 5,
+      "title": "Shape Up",
+      "filename": "Astroblast! S2E05 Shape Up.mp4",
+      "frame_index": 18625,
+      "posted_at": "2026-12-18T00:38:27.349130+00:00"
     }
   ]
 }
