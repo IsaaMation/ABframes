@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T12:38:27.595445+00:00",
+  "updated_at": "2026-12-18T13:08:29.394706+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::17225",
-      "season": 2,
-      "episode": 18,
-      "title": "Sing Along to the Bouncing Monkey",
-      "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
-      "frame_index": 17225,
-      "posted_at": "2026-12-13T07:08:24.490838+00:00"
-    },
     {
       "key": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4::12340",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
       "frame_index": 7586,
       "posted_at": "2026-12-18T12:38:27.595426+00:00"
+    },
+    {
+      "key": "Astroblast! S1E22 Beck and Call.mp4::16959",
+      "season": 1,
+      "episode": 22,
+      "title": "Beck and Call",
+      "filename": "Astroblast! S1E22 Beck and Call.mp4",
+      "frame_index": 16959,
+      "posted_at": "2026-12-18T13:08:29.394692+00:00"
     }
   ]
 }
