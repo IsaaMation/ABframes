@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T12:08:30.459487+00:00",
+  "updated_at": "2026-12-18T12:38:27.595445+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E17 Billy Starrider.mp4::3875",
-      "season": 1,
-      "episode": 17,
-      "title": "Billy Starrider",
-      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
-      "frame_index": 3875,
-      "posted_at": "2026-12-13T06:38:27.812446+00:00"
-    },
     {
       "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::17225",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
       "frame_index": 21889,
       "posted_at": "2026-12-18T12:08:30.459474+00:00"
+    },
+    {
+      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::7586",
+      "season": 2,
+      "episode": 3,
+      "title": "Who Let the Stuffie Out",
+      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
+      "frame_index": 7586,
+      "posted_at": "2026-12-18T12:38:27.595426+00:00"
     }
   ]
 }
