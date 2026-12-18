@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:08:34.234597+00:00",
+  "updated_at": "2026-12-18T21:38:34.664662+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::4064",
-      "season": 1,
-      "episode": 19,
-      "title": "Halley Goes Solo",
-      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
-      "frame_index": 4064,
-      "posted_at": "2026-12-13T15:08:29.666863+00:00"
-    },
     {
       "key": "Astroblast! S2E21 Radar for a Day.mp4::17674",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
       "frame_index": 6885,
       "posted_at": "2026-12-18T21:08:34.234579+00:00"
+    },
+    {
+      "key": "Astroblast! S2E23 Best Guests.mp4::18915",
+      "season": 2,
+      "episode": 23,
+      "title": "Best Guests",
+      "filename": "Astroblast! S2E23 Best Guests.mp4",
+      "frame_index": 18915,
+      "posted_at": "2026-12-18T21:38:34.664650+00:00"
     }
   ]
 }
