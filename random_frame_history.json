@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T09:38:43.587839+00:00",
+  "updated_at": "2026-12-18T10:08:32.732632+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E11 Hole in One.mp4::20534",
-      "season": 2,
-      "episode": 11,
-      "title": "Hole in One",
-      "filename": "Astroblast! S2E11 Hole in One.mp4",
-      "frame_index": 20534,
-      "posted_at": "2026-12-13T04:08:23.385525+00:00"
-    },
     {
       "key": "Astroblast! S2E20 Shoes Blues.mp4::8118",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
       "frame_index": 21567,
       "posted_at": "2026-12-18T09:38:43.587824+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::138",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 138,
+      "posted_at": "2026-12-18T10:08:32.732620+00:00"
     }
   ]
 }
