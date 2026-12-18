@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:08:30.264162+00:00",
+  "updated_at": "2026-12-18T15:38:42.054666+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::16431",
-      "season": 1,
-      "episode": 15,
-      "title": "Sputnik the Spoiler",
-      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
-      "frame_index": 16431,
-      "posted_at": "2026-12-13T09:38:26.320935+00:00"
-    },
     {
       "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::11040",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E26 A Star is Born.mp4",
       "frame_index": 7835,
       "posted_at": "2026-12-18T15:08:30.264148+00:00"
+    },
+    {
+      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::392",
+      "season": 2,
+      "episode": 3,
+      "title": "Who Let the Stuffie Out",
+      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
+      "frame_index": 392,
+      "posted_at": "2026-12-18T15:38:42.054653+00:00"
     }
   ]
 }
