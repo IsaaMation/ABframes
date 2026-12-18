@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:08:32.816666+00:00",
+  "updated_at": "2026-12-18T11:38:23.817632+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::10214",
-      "season": 1,
-      "episode": 14,
-      "title": "Halley's Wannabe",
-      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
-      "frame_index": 10214,
-      "posted_at": "2026-12-13T05:38:28.064380+00:00"
-    },
     {
       "key": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4::10004",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E12 Don't Touch!.mp4",
       "frame_index": 11546,
       "posted_at": "2026-12-18T11:08:32.816653+00:00"
+    },
+    {
+      "key": "Astroblast! S1E26 A Star is Born.mp4::15184",
+      "season": 1,
+      "episode": 26,
+      "title": "A Star is Born",
+      "filename": "Astroblast! S1E26 A Star is Born.mp4",
+      "frame_index": 15184,
+      "posted_at": "2026-12-18T11:38:23.817619+00:00"
     }
   ]
 }
