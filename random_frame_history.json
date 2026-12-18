@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:08:34.472054+00:00",
+  "updated_at": "2026-12-18T02:38:25.285736+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E05 Shape Up.mp4::8738",
-      "season": 2,
-      "episode": 5,
-      "title": "Shape Up",
-      "filename": "Astroblast! S2E05 Shape Up.mp4",
-      "frame_index": 8738,
-      "posted_at": "2026-12-12T20:38:29.938685+00:00"
-    },
     {
       "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::5782",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E22 Beck and Call.mp4",
       "frame_index": 713,
       "posted_at": "2026-12-18T02:08:34.472040+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::12248",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 12248,
+      "posted_at": "2026-12-18T02:38:25.285721+00:00"
     }
   ]
 }
