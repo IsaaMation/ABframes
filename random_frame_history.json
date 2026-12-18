@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T05:38:34.053974+00:00",
+  "updated_at": "2026-12-18T06:08:30.334145+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::11115",
-      "season": 2,
-      "episode": 24,
-      "title": "Puzzle Hunt",
-      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
-      "frame_index": 11115,
-      "posted_at": "2026-12-13T00:08:25.615513+00:00"
-    },
     {
       "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::891",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 2168,
       "posted_at": "2026-12-18T05:38:34.053960+00:00"
+    },
+    {
+      "key": "Astroblast! S2E21 Radar for a Day.mp4::15263",
+      "season": 2,
+      "episode": 21,
+      "title": "Radar for a Day",
+      "filename": "Astroblast! S2E21 Radar for a Day.mp4",
+      "frame_index": 15263,
+      "posted_at": "2026-12-18T06:08:30.334131+00:00"
     }
   ]
 }
