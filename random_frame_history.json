@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:08:47.419840+00:00",
+  "updated_at": "2026-12-18T03:38:35.430573+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E20 Z-Max Mania.mp4::12445",
-      "season": 1,
-      "episode": 20,
-      "title": "Z-Max Mania",
-      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
-      "frame_index": 12445,
-      "posted_at": "2026-12-12T21:38:24.152423+00:00"
-    },
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::21844",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 21737,
       "posted_at": "2026-12-18T03:08:47.419826+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::2034",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 2034,
+      "posted_at": "2026-12-18T03:38:35.430560+00:00"
     }
   ]
 }
