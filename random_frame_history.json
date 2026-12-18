@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T22:38:23.895767+00:00",
+  "updated_at": "2026-12-18T23:08:24.714087+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E07 I'll Save You!.mp4::21349",
-      "season": 1,
-      "episode": 7,
-      "title": "I'll Save You!",
-      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
-      "frame_index": 21349,
-      "posted_at": "2026-12-13T16:38:26.811486+00:00"
-    },
     {
       "key": "Astroblast! S2E09 Stop Booging Me.mp4::13687",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E13 Are You My Piffin.mp4",
       "frame_index": 6669,
       "posted_at": "2026-12-18T22:38:23.895754+00:00"
+    },
+    {
+      "key": "Astroblast! S2E05 Shape Up.mp4::16293",
+      "season": 2,
+      "episode": 5,
+      "title": "Shape Up",
+      "filename": "Astroblast! S2E05 Shape Up.mp4",
+      "frame_index": 16293,
+      "posted_at": "2026-12-18T23:08:24.714073+00:00"
     }
   ]
 }
