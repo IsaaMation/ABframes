@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:38:38.555071+00:00",
+  "updated_at": "2026-12-19T20:08:35.898821+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::18325",
-      "season": 2,
-      "episode": 3,
-      "title": "Who Let the Stuffie Out",
-      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
-      "frame_index": 18325,
-      "posted_at": "2026-12-14T13:38:25.778822+00:00"
-    },
     {
       "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::5330",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
       "frame_index": 14257,
       "posted_at": "2026-12-19T19:38:38.555059+00:00"
+    },
+    {
+      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::10795",
+      "season": 1,
+      "episode": 19,
+      "title": "Halley Goes Solo",
+      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
+      "frame_index": 10795,
+      "posted_at": "2026-12-19T20:08:35.898806+00:00"
     }
   ]
 }
