@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T11:08:34.390626+00:00",
+  "updated_at": "2026-12-19T11:38:29.761647+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::20974",
-      "season": 1,
-      "episode": 19,
-      "title": "Halley Goes Solo",
-      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
-      "frame_index": 20974,
-      "posted_at": "2026-12-14T05:08:24.050343+00:00"
-    },
     {
       "key": "Astroblast! S1E19 Halley Goes Solo.mp4::17977",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
       "frame_index": 2668,
       "posted_at": "2026-12-19T11:08:34.390612+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::17695",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 17695,
+      "posted_at": "2026-12-19T11:38:29.761635+00:00"
     }
   ]
 }
