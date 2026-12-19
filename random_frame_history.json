@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T17:08:27.334748+00:00",
+  "updated_at": "2026-12-19T17:38:38.744578+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E06 Lost and Found.mp4::1448",
-      "season": 1,
-      "episode": 6,
-      "title": "Lost and Found",
-      "filename": "Astroblast! S1E06 Lost and Found.mp4",
-      "frame_index": 1448,
-      "posted_at": "2026-12-14T11:08:24.501016+00:00"
-    },
     {
       "key": "Astroblast! S2E14 Be Mine.mp4::10651",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
       "frame_index": 16150,
       "posted_at": "2026-12-19T17:08:27.334734+00:00"
+    },
+    {
+      "key": "Astroblast! S1E22 Beck and Call.mp4::17852",
+      "season": 1,
+      "episode": 22,
+      "title": "Beck and Call",
+      "filename": "Astroblast! S1E22 Beck and Call.mp4",
+      "frame_index": 17852,
+      "posted_at": "2026-12-19T17:38:38.744565+00:00"
     }
   ]
 }
