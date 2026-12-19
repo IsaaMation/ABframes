@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T21:08:42.973139+00:00",
+  "updated_at": "2026-12-19T21:38:28.755788+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E03 Take Off!.mp4::14355",
-      "season": 1,
-      "episode": 3,
-      "title": "Take Off!",
-      "filename": "Astroblast! S1E03 Take Off!.mp4",
-      "frame_index": 14355,
-      "posted_at": "2026-12-14T15:08:27.921183+00:00"
-    },
     {
       "key": "Astroblast! S1E10 Building the Perfect Present.mp4::12317",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
       "frame_index": 17193,
       "posted_at": "2026-12-19T21:08:42.973115+00:00"
+    },
+    {
+      "key": "Astroblast! S1E25 Comet's Gift.mp4::13646",
+      "season": 1,
+      "episode": 25,
+      "title": "Comet's Gift",
+      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
+      "frame_index": 13646,
+      "posted_at": "2026-12-19T21:38:28.755775+00:00"
     }
   ]
 }
