@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T15:08:31.110863+00:00",
+  "updated_at": "2026-12-19T15:38:33.394609+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E20 Z-Max Mania.mp4::1803",
-      "season": 1,
-      "episode": 20,
-      "title": "Z-Max Mania",
-      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
-      "frame_index": 1803,
-      "posted_at": "2026-12-14T09:08:26.411900+00:00"
-    },
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::14717",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 7361,
       "posted_at": "2026-12-19T15:08:31.110851+00:00"
+    },
+    {
+      "key": "Astroblast! S1E21 What a Mess!.mp4::14563",
+      "season": 1,
+      "episode": 21,
+      "title": "What a Mess!",
+      "filename": "Astroblast! S1E21 What a Mess!.mp4",
+      "frame_index": 14563,
+      "posted_at": "2026-12-19T15:38:33.394595+00:00"
     }
   ]
 }
