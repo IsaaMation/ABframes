@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T10:38:31.897611+00:00",
+  "updated_at": "2026-12-19T11:08:34.390626+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E22 A Gift From Halley.mp4::21137",
-      "season": 2,
-      "episode": 22,
-      "title": "A Gift From Halley",
-      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
-      "frame_index": 21137,
-      "posted_at": "2026-12-14T04:38:26.196161+00:00"
-    },
     {
       "key": "Astroblast! S1E19 Halley Goes Solo.mp4::20974",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E21 Radar for a Day.mp4",
       "frame_index": 13291,
       "posted_at": "2026-12-19T10:38:31.897596+00:00"
+    },
+    {
+      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::2668",
+      "season": 1,
+      "episode": 15,
+      "title": "Sputnik the Spoiler",
+      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
+      "frame_index": 2668,
+      "posted_at": "2026-12-19T11:08:34.390612+00:00"
     }
   ]
 }
