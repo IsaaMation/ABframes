@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:08:33.089152+00:00",
+  "updated_at": "2026-12-19T18:38:42.805591+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::11462",
-      "season": 1,
-      "episode": 23,
-      "title": "Sputnik Takes Charge",
-      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
-      "frame_index": 11462,
-      "posted_at": "2026-12-14T12:08:33.663843+00:00"
-    },
     {
       "key": "Astroblast! S1E17 Billy Starrider.mp4::15121",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E10 Just Peachy.mp4",
       "frame_index": 16949,
       "posted_at": "2026-12-19T18:08:33.089138+00:00"
+    },
+    {
+      "key": "Astroblast! S1E11 Glippi's Visit.mp4::3992",
+      "season": 1,
+      "episode": 11,
+      "title": "Glippi's Visit",
+      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
+      "frame_index": 3992,
+      "posted_at": "2026-12-19T18:38:42.805578+00:00"
     }
   ]
 }
