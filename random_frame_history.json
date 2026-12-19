@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:08:30.656538+00:00",
+  "updated_at": "2026-12-19T06:38:29.631333+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::17234",
-      "season": 2,
-      "episode": 24,
-      "title": "Puzzle Hunt",
-      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
-      "frame_index": 17234,
-      "posted_at": "2026-12-14T00:08:25.296575+00:00"
-    },
     {
       "key": "Astroblast! S2E01 A Bird in the Hand.mp4::19809",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
       "frame_index": 15768,
       "posted_at": "2026-12-19T06:08:30.656526+00:00"
+    },
+    {
+      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::3308",
+      "season": 2,
+      "episode": 25,
+      "title": "Bop Til You Drop",
+      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
+      "frame_index": 3308,
+      "posted_at": "2026-12-19T06:38:29.631323+00:00"
     }
   ]
 }
