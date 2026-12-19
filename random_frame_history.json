@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T12:08:27.185463+00:00",
+  "updated_at": "2026-12-19T12:38:29.313062+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E21 What a Mess!.mp4::6129",
-      "season": 1,
-      "episode": 21,
-      "title": "What a Mess!",
-      "filename": "Astroblast! S1E21 What a Mess!.mp4",
-      "frame_index": 6129,
-      "posted_at": "2026-12-14T06:08:32.230801+00:00"
-    },
     {
       "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::1792",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
       "frame_index": 17200,
       "posted_at": "2026-12-19T12:08:27.185449+00:00"
+    },
+    {
+      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::1306",
+      "season": 2,
+      "episode": 3,
+      "title": "Who Let the Stuffie Out",
+      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
+      "frame_index": 1306,
+      "posted_at": "2026-12-19T12:38:29.313046+00:00"
     }
   ]
 }
