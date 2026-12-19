@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T11:38:29.761647+00:00",
+  "updated_at": "2026-12-19T12:08:27.185463+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::17977",
-      "season": 1,
-      "episode": 19,
-      "title": "Halley Goes Solo",
-      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
-      "frame_index": 17977,
-      "posted_at": "2026-12-14T05:38:23.738869+00:00"
-    },
     {
       "key": "Astroblast! S1E21 What a Mess!.mp4::6129",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E20 Shoes Blues.mp4",
       "frame_index": 17695,
       "posted_at": "2026-12-19T11:38:29.761635+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::17200",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 17200,
+      "posted_at": "2026-12-19T12:08:27.185449+00:00"
     }
   ]
 }
