@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:38:29.616801+00:00",
+  "updated_at": "2026-12-19T05:08:28.541203+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::19416",
-      "season": 1,
-      "episode": 1,
-      "title": "Spic 'n' Span",
-      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
-      "frame_index": 19416,
-      "posted_at": "2026-12-13T22:38:27.847583+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::12555",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 3841,
       "posted_at": "2026-12-19T04:38:29.616787+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::10765",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 10765,
+      "posted_at": "2026-12-19T05:08:28.541190+00:00"
     }
   ]
 }
