@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:08:35.719113+00:00",
+  "updated_at": "2026-12-20T12:38:26.322346+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E22 A Gift From Halley.mp4::17880",
-      "season": 2,
-      "episode": 22,
-      "title": "A Gift From Halley",
-      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
-      "frame_index": 17880,
-      "posted_at": "2026-12-15T06:08:26.757631+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::7485",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
       "frame_index": 5336,
       "posted_at": "2026-12-20T12:08:35.719099+00:00"
+    },
+    {
+      "key": "Astroblast! S2E09 Stop Booging Me.mp4::5281",
+      "season": 2,
+      "episode": 9,
+      "title": "Stop Booging Me",
+      "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
+      "frame_index": 5281,
+      "posted_at": "2026-12-20T12:38:26.322332+00:00"
     }
   ]
 }
