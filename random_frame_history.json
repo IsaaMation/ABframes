@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:38:32.005004+00:00",
+  "updated_at": "2026-12-20T09:08:32.013692+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E11 Glippi's Visit.mp4::8178",
-      "season": 1,
-      "episode": 11,
-      "title": "Glippi's Visit",
-      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
-      "frame_index": 8178,
-      "posted_at": "2026-12-15T02:38:26.365870+00:00"
-    },
     {
       "key": "Astroblast! S1E21 What a Mess!.mp4::16513",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E18 Sore Loser.mp4",
       "frame_index": 6346,
       "posted_at": "2026-12-20T08:38:32.004989+00:00"
+    },
+    {
+      "key": "Astroblast! S2E22 A Gift From Halley.mp4::17659",
+      "season": 2,
+      "episode": 22,
+      "title": "A Gift From Halley",
+      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
+      "frame_index": 17659,
+      "posted_at": "2026-12-20T09:08:32.013679+00:00"
     }
   ]
 }
