@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:38:32.192836+00:00",
+  "updated_at": "2026-12-20T21:08:26.425349+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::14535",
-      "season": 1,
-      "episode": 14,
-      "title": "Halley's Wannabe",
-      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
-      "frame_index": 14535,
-      "posted_at": "2026-12-15T14:38:26.528569+00:00"
-    },
     {
       "key": "Astroblast! S2E12 Treasure Hunt.mp4::6501",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
       "frame_index": 16637,
       "posted_at": "2026-12-20T20:38:32.192821+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::18236",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 18236,
+      "posted_at": "2026-12-20T21:08:26.425334+00:00"
     }
   ]
 }
