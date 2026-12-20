@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:08:30.317888+00:00",
+  "updated_at": "2026-12-20T02:38:43.232402+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E26 A Star is Born.mp4::17853",
-      "season": 1,
-      "episode": 26,
-      "title": "A Star is Born",
-      "filename": "Astroblast! S1E26 A Star is Born.mp4",
-      "frame_index": 17853,
-      "posted_at": "2026-12-14T20:08:32.048847+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::9740",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
       "frame_index": 11091,
       "posted_at": "2026-12-20T02:08:30.317875+00:00"
+    },
+    {
+      "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::13843",
+      "season": 2,
+      "episode": 17,
+      "title": "Who's Afraid of the Big Bad Alligator",
+      "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
+      "frame_index": 13843,
+      "posted_at": "2026-12-20T02:38:43.232389+00:00"
     }
   ]
 }
