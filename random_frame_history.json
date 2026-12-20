@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:38:37.708727+00:00",
+  "updated_at": "2026-12-20T23:08:33.037212+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E26 A Star is Born.mp4::14441",
-      "season": 1,
-      "episode": 26,
-      "title": "A Star is Born",
-      "filename": "Astroblast! S1E26 A Star is Born.mp4",
-      "frame_index": 14441,
-      "posted_at": "2026-12-15T16:38:24.426834+00:00"
-    },
     {
       "key": "Astroblast! S1E01 Spic 'n' Span.mp4::8046",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E26 Kapowsers!.mp4",
       "frame_index": 18458,
       "posted_at": "2026-12-20T22:38:37.708714+00:00"
+    },
+    {
+      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::12683",
+      "season": 2,
+      "episode": 3,
+      "title": "Who Let the Stuffie Out",
+      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
+      "frame_index": 12683,
+      "posted_at": "2026-12-20T23:08:33.037198+00:00"
     }
   ]
 }
