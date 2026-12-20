@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T18:38:29.107614+00:00",
+  "updated_at": "2026-12-20T19:08:26.983921+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E20 Z-Max Mania.mp4::15440",
-      "season": 1,
-      "episode": 20,
-      "title": "Z-Max Mania",
-      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
-      "frame_index": 15440,
-      "posted_at": "2026-12-15T12:38:28.895583+00:00"
-    },
     {
       "key": "Astroblast! S1E20 Z-Max Mania.mp4::21611",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
       "frame_index": 14187,
       "posted_at": "2026-12-20T18:38:29.107597+00:00"
+    },
+    {
+      "key": "Astroblast! S1E22 Beck and Call.mp4::16867",
+      "season": 1,
+      "episode": 22,
+      "title": "Beck and Call",
+      "filename": "Astroblast! S1E22 Beck and Call.mp4",
+      "frame_index": 16867,
+      "posted_at": "2026-12-20T19:08:26.983909+00:00"
     }
   ]
 }
