@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:38:27.713336+00:00",
+  "updated_at": "2026-12-20T15:08:31.291140+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::8170",
-      "season": 2,
-      "episode": 1,
-      "title": "A Bird in the Hand",
-      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
-      "frame_index": 8170,
-      "posted_at": "2026-12-15T08:38:26.114884+00:00"
-    },
     {
       "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::10207",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
       "frame_index": 1984,
       "posted_at": "2026-12-20T14:38:27.713324+00:00"
+    },
+    {
+      "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::892",
+      "season": 2,
+      "episode": 17,
+      "title": "Who's Afraid of the Big Bad Alligator",
+      "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
+      "frame_index": 892,
+      "posted_at": "2026-12-20T15:08:31.291127+00:00"
     }
   ]
 }
