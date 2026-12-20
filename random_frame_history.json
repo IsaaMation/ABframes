@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:08:40.789650+00:00",
+  "updated_at": "2026-12-20T04:38:29.975077+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E18 Sore Loser.mp4::13525",
-      "season": 1,
-      "episode": 18,
-      "title": "Sore Loser",
-      "filename": "Astroblast! S1E18 Sore Loser.mp4",
-      "frame_index": 13525,
-      "posted_at": "2026-12-14T22:08:32.379699+00:00"
-    },
     {
       "key": "Astroblast! S1E06 Lost and Found.mp4::4486",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
       "frame_index": 10950,
       "posted_at": "2026-12-20T04:08:40.789642+00:00"
+    },
+    {
+      "key": "Astroblast! S2E19 I Feel Fine.mp4::15077",
+      "season": 2,
+      "episode": 19,
+      "title": "I Feel Fine",
+      "filename": "Astroblast! S2E19 I Feel Fine.mp4",
+      "frame_index": 15077,
+      "posted_at": "2026-12-20T04:38:29.975063+00:00"
     }
   ]
 }
