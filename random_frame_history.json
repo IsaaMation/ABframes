@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:38:30.984342+00:00",
+  "updated_at": "2026-12-20T11:08:27.179684+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::5295",
-      "season": 2,
-      "episode": 7,
-      "title": "I Love a Parade…Sometimes",
-      "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
-      "frame_index": 5295,
-      "posted_at": "2026-12-15T04:38:31.177041+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::8240",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E26 Kapowsers!.mp4",
       "frame_index": 799,
       "posted_at": "2026-12-20T10:38:30.984327+00:00"
+    },
+    {
+      "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::803",
+      "season": 2,
+      "episode": 17,
+      "title": "Who's Afraid of the Big Bad Alligator",
+      "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
+      "frame_index": 803,
+      "posted_at": "2026-12-20T11:08:27.179671+00:00"
     }
   ]
 }
