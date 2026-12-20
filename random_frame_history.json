@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T03:38:30.382651+00:00",
+  "updated_at": "2026-12-20T04:08:40.789650+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::10360",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 10360,
-      "posted_at": "2026-12-14T21:38:23.536003+00:00"
-    },
     {
       "key": "Astroblast! S1E18 Sore Loser.mp4::13525",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E25 Comet's Gift.mp4",
       "frame_index": 15057,
       "posted_at": "2026-12-20T03:38:30.382635+00:00"
+    },
+    {
+      "key": "Astroblast! S2E16 Three's a Crowd.mp4::10950",
+      "season": 2,
+      "episode": 16,
+      "title": "Three's a Crowd",
+      "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
+      "frame_index": 10950,
+      "posted_at": "2026-12-20T04:08:40.789642+00:00"
     }
   ]
 }
