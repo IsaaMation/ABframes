@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T23:08:33.037212+00:00",
+  "updated_at": "2026-12-20T23:38:27.520796+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::8046",
-      "season": 1,
-      "episode": 1,
-      "title": "Spic 'n' Span",
-      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
-      "frame_index": 8046,
-      "posted_at": "2026-12-15T17:08:23.028424+00:00"
-    },
     {
       "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::1483",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
       "frame_index": 12683,
       "posted_at": "2026-12-20T23:08:33.037198+00:00"
+    },
+    {
+      "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::493",
+      "season": 2,
+      "episode": 2,
+      "title": "How Do You Get to Carnegie Nebula Practice, Practice, Practice",
+      "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
+      "frame_index": 493,
+      "posted_at": "2026-12-20T23:38:27.520784+00:00"
     }
   ]
 }
