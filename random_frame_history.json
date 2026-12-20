@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:08:29.913205+00:00",
+  "updated_at": "2026-12-20T22:38:37.708727+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E06 Lost and Found.mp4::9174",
-      "season": 1,
-      "episode": 6,
-      "title": "Lost and Found",
-      "filename": "Astroblast! S1E06 Lost and Found.mp4",
-      "frame_index": 9174,
-      "posted_at": "2026-12-15T16:08:51.791955+00:00"
-    },
     {
       "key": "Astroblast! S1E26 A Star is Born.mp4::14441",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E23 Best Guests.mp4",
       "frame_index": 19282,
       "posted_at": "2026-12-20T22:08:29.913192+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::18458",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 18458,
+      "posted_at": "2026-12-20T22:38:37.708714+00:00"
     }
   ]
 }
