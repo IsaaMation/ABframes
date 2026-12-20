@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T07:08:28.205391+00:00",
+  "updated_at": "2026-12-20T07:38:24.173606+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E18 Sore Loser.mp4::14433",
-      "season": 1,
-      "episode": 18,
-      "title": "Sore Loser",
-      "filename": "Astroblast! S1E18 Sore Loser.mp4",
-      "frame_index": 14433,
-      "posted_at": "2026-12-15T01:08:26.898621+00:00"
-    },
     {
       "key": "Astroblast! S2E14 Be Mine.mp4::18539",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E19 I Feel Fine.mp4",
       "frame_index": 13104,
       "posted_at": "2026-12-20T07:08:28.205378+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::9864",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 9864,
+      "posted_at": "2026-12-20T07:38:24.173591+00:00"
     }
   ]
 }
