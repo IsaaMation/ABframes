@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T09:38:27.128230+00:00",
+  "updated_at": "2026-12-20T10:08:28.533514+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E05 Shape Up.mp4::130",
-      "season": 2,
-      "episode": 5,
-      "title": "Shape Up",
-      "filename": "Astroblast! S2E05 Shape Up.mp4",
-      "frame_index": 130,
-      "posted_at": "2026-12-15T03:38:26.001979+00:00"
-    },
     {
       "key": "Astroblast! S2E04 Lights Out.mp4::11148",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E26 A Star is Born.mp4",
       "frame_index": 18590,
       "posted_at": "2026-12-20T09:38:27.128217+00:00"
+    },
+    {
+      "key": "Astroblast! S1E05 Bend It Like Radar.mp4::10455",
+      "season": 1,
+      "episode": 5,
+      "title": "Bend It Like Radar",
+      "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
+      "frame_index": 10455,
+      "posted_at": "2026-12-20T10:08:28.533499+00:00"
     }
   ]
 }
