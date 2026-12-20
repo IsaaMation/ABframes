@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T13:38:40.186044+00:00",
+  "updated_at": "2026-12-20T14:08:29.305751+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E11 Glippi's Visit.mp4::7847",
-      "season": 1,
-      "episode": 11,
-      "title": "Glippi's Visit",
-      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
-      "frame_index": 7847,
-      "posted_at": "2026-12-15T07:38:25.138097+00:00"
-    },
     {
       "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::18792",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
       "frame_index": 20928,
       "posted_at": "2026-12-20T13:38:40.186031+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::20900",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 20900,
+      "posted_at": "2026-12-20T14:08:29.305739+00:00"
     }
   ]
 }
