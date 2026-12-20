@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T21:38:30.134055+00:00",
+  "updated_at": "2026-12-20T22:08:29.913205+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4::14908",
-      "season": 2,
-      "episode": 15,
-      "title": "GamGam Knows Best (aka The GamGam Games)",
-      "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
-      "frame_index": 14908,
-      "posted_at": "2026-12-15T15:38:34.060535+00:00"
-    },
     {
       "key": "Astroblast! S1E06 Lost and Found.mp4::9174",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
       "frame_index": 16004,
       "posted_at": "2026-12-20T21:38:30.134042+00:00"
+    },
+    {
+      "key": "Astroblast! S2E23 Best Guests.mp4::19282",
+      "season": 2,
+      "episode": 23,
+      "title": "Best Guests",
+      "filename": "Astroblast! S2E23 Best Guests.mp4",
+      "frame_index": 19282,
+      "posted_at": "2026-12-20T22:08:29.913192+00:00"
     }
   ]
 }
