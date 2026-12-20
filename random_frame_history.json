@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:08:32.655763+00:00",
+  "updated_at": "2026-12-20T08:38:32.005004+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E17 Billy Starrider.mp4::13093",
-      "season": 1,
-      "episode": 17,
-      "title": "Billy Starrider",
-      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
-      "frame_index": 13093,
-      "posted_at": "2026-12-15T02:08:23.538233+00:00"
-    },
     {
       "key": "Astroblast! S1E11 Glippi's Visit.mp4::8178",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E05 Shape Up.mp4",
       "frame_index": 14455,
       "posted_at": "2026-12-20T08:08:32.655749+00:00"
+    },
+    {
+      "key": "Astroblast! S1E18 Sore Loser.mp4::6346",
+      "season": 1,
+      "episode": 18,
+      "title": "Sore Loser",
+      "filename": "Astroblast! S1E18 Sore Loser.mp4",
+      "frame_index": 6346,
+      "posted_at": "2026-12-20T08:38:32.004989+00:00"
     }
   ]
 }
