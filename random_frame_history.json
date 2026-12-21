@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:39:28.729076+00:00",
+  "updated_at": "2026-12-21T03:08:31.438487+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E12 Treasure Hunt.mp4::11262",
-      "season": 2,
-      "episode": 12,
-      "title": "Treasure Hunt",
-      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
-      "frame_index": 11262,
-      "posted_at": "2026-12-15T20:39:05.950802+00:00"
-    },
     {
       "key": "Astroblast! S1E19 Halley Goes Solo.mp4::19332",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E05 Shape Up.mp4",
       "frame_index": 21273,
       "posted_at": "2026-12-21T02:39:28.729064+00:00"
+    },
+    {
+      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::19566",
+      "season": 1,
+      "episode": 1,
+      "title": "Spic 'n' Span",
+      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
+      "frame_index": 19566,
+      "posted_at": "2026-12-21T03:08:31.438475+00:00"
     }
   ]
 }
