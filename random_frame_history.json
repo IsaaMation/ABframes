@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T22:08:40.057262+00:00",
+  "updated_at": "2026-12-21T22:38:27.665765+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E21 Radar for a Day.mp4::5392",
-      "season": 2,
-      "episode": 21,
-      "title": "Radar for a Day",
-      "filename": "Astroblast! S2E21 Radar for a Day.mp4",
-      "frame_index": 5392,
-      "posted_at": "2026-12-16T16:08:33.058744+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::14422",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
       "frame_index": 6717,
       "posted_at": "2026-12-21T22:08:40.057246+00:00"
+    },
+    {
+      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::16670",
+      "season": 2,
+      "episode": 24,
+      "title": "Puzzle Hunt",
+      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
+      "frame_index": 16670,
+      "posted_at": "2026-12-21T22:38:27.665752+00:00"
     }
   ]
 }
