@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T07:38:34.393549+00:00",
+  "updated_at": "2026-12-21T08:08:35.285549+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::14504",
-      "season": 1,
-      "episode": 19,
-      "title": "Halley Goes Solo",
-      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
-      "frame_index": 14504,
-      "posted_at": "2026-12-16T01:38:24.131082+00:00"
-    },
     {
       "key": "Astroblast! S2E20 Shoes Blues.mp4::13632",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E05 Shape Up.mp4",
       "frame_index": 19560,
       "posted_at": "2026-12-21T07:38:34.393536+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::17563",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 17563,
+      "posted_at": "2026-12-21T08:08:35.285534+00:00"
     }
   ]
 }
