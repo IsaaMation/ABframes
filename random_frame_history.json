@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:39:06.597768+00:00",
+  "updated_at": "2026-12-21T14:09:06.854207+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E07 I'll Save You!.mp4::17494",
-      "season": 1,
-      "episode": 7,
-      "title": "I'll Save You!",
-      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
-      "frame_index": 17494,
-      "posted_at": "2026-12-16T07:38:26.066833+00:00"
-    },
     {
       "key": "Astroblast! S1E03 Take Off!.mp4::21763",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E11 Hole in One.mp4",
       "frame_index": 6061,
       "posted_at": "2026-12-21T13:39:06.597753+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::8637",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 8637,
+      "posted_at": "2026-12-21T14:09:06.854193+00:00"
     }
   ]
 }
