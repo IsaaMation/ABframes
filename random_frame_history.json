@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:38:44.102822+00:00",
+  "updated_at": "2026-12-21T15:08:57.086945+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E18 Sore Loser.mp4::3270",
-      "season": 1,
-      "episode": 18,
-      "title": "Sore Loser",
-      "filename": "Astroblast! S1E18 Sore Loser.mp4",
-      "frame_index": 3270,
-      "posted_at": "2026-12-16T08:38:26.001408+00:00"
-    },
     {
       "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::14039",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
       "frame_index": 16703,
       "posted_at": "2026-12-21T14:38:44.102809+00:00"
+    },
+    {
+      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::9097",
+      "season": 2,
+      "episode": 25,
+      "title": "Bop Til You Drop",
+      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
+      "frame_index": 9097,
+      "posted_at": "2026-12-21T15:08:57.086932+00:00"
     }
   ]
 }
