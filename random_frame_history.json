@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T21:39:07.280420+00:00",
+  "updated_at": "2026-12-21T22:08:40.057262+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E07 I'll Save You!.mp4::10176",
-      "season": 1,
-      "episode": 7,
-      "title": "I'll Save You!",
-      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
-      "frame_index": 10176,
-      "posted_at": "2026-12-16T15:38:24.974224+00:00"
-    },
     {
       "key": "Astroblast! S2E21 Radar for a Day.mp4::5392",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 9975,
       "posted_at": "2026-12-21T21:39:07.280406+00:00"
+    },
+    {
+      "key": "Astroblast! S2E12 Treasure Hunt.mp4::6717",
+      "season": 2,
+      "episode": 12,
+      "title": "Treasure Hunt",
+      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
+      "frame_index": 6717,
+      "posted_at": "2026-12-21T22:08:40.057246+00:00"
     }
   ]
 }
