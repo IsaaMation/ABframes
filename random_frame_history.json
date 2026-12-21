@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T12:08:40.851654+00:00",
+  "updated_at": "2026-12-21T12:39:02.291138+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::9737",
-      "season": 2,
-      "episode": 1,
-      "title": "A Bird in the Hand",
-      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
-      "frame_index": 9737,
-      "posted_at": "2026-12-16T06:08:29.590781+00:00"
-    },
     {
       "key": "Astroblast! S2E26 Kapowsers!.mp4::105",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
       "frame_index": 15476,
       "posted_at": "2026-12-21T12:08:40.851640+00:00"
+    },
+    {
+      "key": "Astroblast! S1E10 Building the Perfect Present.mp4::19899",
+      "season": 1,
+      "episode": 10,
+      "title": "Building the Perfect Present",
+      "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
+      "frame_index": 19899,
+      "posted_at": "2026-12-21T12:39:02.291124+00:00"
     }
   ]
 }
