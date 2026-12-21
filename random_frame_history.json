@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:09:06.854207+00:00",
+  "updated_at": "2026-12-21T14:38:44.102822+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E03 Take Off!.mp4::21763",
-      "season": 1,
-      "episode": 3,
-      "title": "Take Off!",
-      "filename": "Astroblast! S1E03 Take Off!.mp4",
-      "frame_index": 21763,
-      "posted_at": "2026-12-16T08:08:27.991812+00:00"
-    },
     {
       "key": "Astroblast! S1E18 Sore Loser.mp4::3270",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 8637,
       "posted_at": "2026-12-21T14:09:06.854193+00:00"
+    },
+    {
+      "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::16703",
+      "season": 2,
+      "episode": 18,
+      "title": "Sing Along to the Bouncing Monkey",
+      "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
+      "frame_index": 16703,
+      "posted_at": "2026-12-21T14:38:44.102809+00:00"
     }
   ]
 }
