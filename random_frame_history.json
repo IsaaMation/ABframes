@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T21:08:45.625357+00:00",
+  "updated_at": "2026-12-21T21:39:07.280420+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E17 Billy Starrider.mp4::3047",
-      "season": 1,
-      "episode": 17,
-      "title": "Billy Starrider",
-      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
-      "frame_index": 3047,
-      "posted_at": "2026-12-16T15:08:29.899918+00:00"
-    },
     {
       "key": "Astroblast! S1E07 I'll Save You!.mp4::10176",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E22 Beck and Call.mp4",
       "frame_index": 10052,
       "posted_at": "2026-12-21T21:08:45.625336+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::9975",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 9975,
+      "posted_at": "2026-12-21T21:39:07.280406+00:00"
     }
   ]
 }
