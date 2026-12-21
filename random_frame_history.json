@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T01:38:28.128600+00:00",
+  "updated_at": "2026-12-21T02:08:52.526473+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::4659",
-      "season": 1,
-      "episode": 23,
-      "title": "Sputnik Takes Charge",
-      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
-      "frame_index": 4659,
-      "posted_at": "2026-12-15T19:38:31.476553+00:00"
-    },
     {
       "key": "Astroblast! S1E10 Building the Perfect Present.mp4::1241",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E12 Don't Touch!.mp4",
       "frame_index": 12289,
       "posted_at": "2026-12-21T01:38:28.128587+00:00"
+    },
+    {
+      "key": "Astroblast! S1E25 Comet's Gift.mp4::934",
+      "season": 1,
+      "episode": 25,
+      "title": "Comet's Gift",
+      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
+      "frame_index": 934,
+      "posted_at": "2026-12-21T02:08:52.526454+00:00"
     }
   ]
 }
