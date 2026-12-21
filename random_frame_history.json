@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:38:28.876302+00:00",
+  "updated_at": "2026-12-21T05:08:28.594268+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E11 Glippi's Visit.mp4::1830",
-      "season": 1,
-      "episode": 11,
-      "title": "Glippi's Visit",
-      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
-      "frame_index": 1830,
-      "posted_at": "2026-12-15T22:38:25.532165+00:00"
-    },
     {
       "key": "Astroblast! S1E03 Take Off!.mp4::2483",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E11 Hole in One.mp4",
       "frame_index": 6500,
       "posted_at": "2026-12-21T04:38:28.876289+00:00"
+    },
+    {
+      "key": "Astroblast! S1E12 Don't Touch!.mp4::4585",
+      "season": 1,
+      "episode": 12,
+      "title": "Don't Touch!",
+      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
+      "frame_index": 4585,
+      "posted_at": "2026-12-21T05:08:28.594253+00:00"
     }
   ]
 }
