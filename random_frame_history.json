@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:20:43.946434+00:00",
+  "updated_at": "2026-12-21T04:38:28.876302+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E09 Twice the Talent.mp4::8021",
-      "season": 1,
-      "episode": 9,
-      "title": "Twice the Talent",
-      "filename": "Astroblast! S1E09 Twice the Talent.mp4",
-      "frame_index": 8021,
-      "posted_at": "2026-12-15T22:08:30.078987+00:00"
-    },
     {
       "key": "Astroblast! S1E11 Glippi's Visit.mp4::1830",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4",
       "frame_index": 9821,
       "posted_at": "2026-12-21T04:20:43.946419+00:00"
+    },
+    {
+      "key": "Astroblast! S2E11 Hole in One.mp4::6500",
+      "season": 2,
+      "episode": 11,
+      "title": "Hole in One",
+      "filename": "Astroblast! S2E11 Hole in One.mp4",
+      "frame_index": 6500,
+      "posted_at": "2026-12-21T04:38:28.876289+00:00"
     }
   ]
 }
