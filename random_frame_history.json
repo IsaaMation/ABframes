@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T23:08:30.949181+00:00",
+  "updated_at": "2026-12-22T23:38:26.302719+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E10 Building the Perfect Present.mp4::17590",
-      "season": 1,
-      "episode": 10,
-      "title": "Building the Perfect Present",
-      "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
-      "frame_index": 17590,
-      "posted_at": "2026-12-17T18:08:26.169007+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::13936",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
       "frame_index": 11220,
       "posted_at": "2026-12-22T23:08:30.949168+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::9206",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 9206,
+      "posted_at": "2026-12-22T23:38:26.302706+00:00"
     }
   ]
 }
