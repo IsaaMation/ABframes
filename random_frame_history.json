@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T07:38:29.307675+00:00",
+  "updated_at": "2026-12-22T08:08:32.430020+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::17431",
-      "season": 1,
-      "episode": 19,
-      "title": "Halley Goes Solo",
-      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
-      "frame_index": 17431,
-      "posted_at": "2026-12-17T02:38:25.436213+00:00"
-    },
     {
       "key": "Astroblast! S2E25 Bop Til You Drop.mp4::20009",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E23 Best Guests.mp4",
       "frame_index": 16267,
       "posted_at": "2026-12-22T07:38:29.307660+00:00"
+    },
+    {
+      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::5335",
+      "season": 1,
+      "episode": 1,
+      "title": "Spic 'n' Span",
+      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
+      "frame_index": 5335,
+      "posted_at": "2026-12-22T08:08:32.430005+00:00"
     }
   ]
 }
