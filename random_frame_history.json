@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T02:38:42.951237+00:00",
+  "updated_at": "2026-12-22T03:08:30.046035+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::1810",
-      "season": 2,
-      "episode": 1,
-      "title": "A Bird in the Hand",
-      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
-      "frame_index": 1810,
-      "posted_at": "2026-12-16T21:38:21.709453+00:00"
-    },
     {
       "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::13825",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E22 Beck and Call.mp4",
       "frame_index": 11476,
       "posted_at": "2026-12-22T02:38:42.951221+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::10043",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 10043,
+      "posted_at": "2026-12-22T03:08:30.046020+00:00"
     }
   ]
 }
