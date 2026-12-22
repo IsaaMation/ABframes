@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T12:38:36.030677+00:00",
+  "updated_at": "2026-12-22T13:08:26.815873+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E19 I Feel Fine.mp4::10203",
-      "season": 2,
-      "episode": 19,
-      "title": "I Feel Fine",
-      "filename": "Astroblast! S2E19 I Feel Fine.mp4",
-      "frame_index": 10203,
-      "posted_at": "2026-12-17T07:38:46.428799+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::14191",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E09 Twice the Talent.mp4",
       "frame_index": 19862,
       "posted_at": "2026-12-22T12:38:36.030662+00:00"
+    },
+    {
+      "key": "Astroblast! S1E08 Growin' Crazy.mp4::1142",
+      "season": 1,
+      "episode": 8,
+      "title": "Growin' Crazy",
+      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
+      "frame_index": 1142,
+      "posted_at": "2026-12-22T13:08:26.815861+00:00"
     }
   ]
 }
