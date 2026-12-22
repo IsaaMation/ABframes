@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T21:38:31.614045+00:00",
+  "updated_at": "2026-12-22T22:08:31.016980+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E26 A Star is Born.mp4::17915",
-      "season": 1,
-      "episode": 26,
-      "title": "A Star is Born",
-      "filename": "Astroblast! S1E26 A Star is Born.mp4",
-      "frame_index": 17915,
-      "posted_at": "2026-12-17T16:38:25.054713+00:00"
-    },
     {
       "key": "Astroblast! S2E26 Kapowsers!.mp4::12152",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E18 Sore Loser.mp4",
       "frame_index": 18363,
       "posted_at": "2026-12-22T21:38:31.614033+00:00"
+    },
+    {
+      "key": "Astroblast! S2E11 Hole in One.mp4::8452",
+      "season": 2,
+      "episode": 11,
+      "title": "Hole in One",
+      "filename": "Astroblast! S2E11 Hole in One.mp4",
+      "frame_index": 8452,
+      "posted_at": "2026-12-22T22:08:31.016966+00:00"
     }
   ]
 }
