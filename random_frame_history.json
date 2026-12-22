@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T18:08:31.424677+00:00",
+  "updated_at": "2026-12-22T18:38:29.629303+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E11 Glippi's Visit.mp4::15311",
-      "season": 1,
-      "episode": 11,
-      "title": "Glippi's Visit",
-      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
-      "frame_index": 15311,
-      "posted_at": "2026-12-17T13:08:23.412305+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::3659",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
       "frame_index": 7405,
       "posted_at": "2026-12-22T18:08:31.424663+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::9700",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 9700,
+      "posted_at": "2026-12-22T18:38:29.629291+00:00"
     }
   ]
 }
