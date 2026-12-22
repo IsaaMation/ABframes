@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T03:08:30.046035+00:00",
+  "updated_at": "2026-12-22T03:38:48.448432+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::13825",
-      "season": 2,
-      "episode": 6,
-      "title": "Surfin' Space Safari",
-      "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
-      "frame_index": 13825,
-      "posted_at": "2026-12-16T22:08:27.604801+00:00"
-    },
     {
       "key": "Astroblast! S2E19 I Feel Fine.mp4::13449",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
       "frame_index": 10043,
       "posted_at": "2026-12-22T03:08:30.046020+00:00"
+    },
+    {
+      "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::20679",
+      "season": 2,
+      "episode": 7,
+      "title": "I Love a Parade…Sometimes",
+      "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
+      "frame_index": 20679,
+      "posted_at": "2026-12-22T03:38:48.448419+00:00"
     }
   ]
 }
