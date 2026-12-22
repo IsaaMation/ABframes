@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T06:08:30.866128+00:00",
+  "updated_at": "2026-12-22T06:38:28.081536+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E09 Stop Booging Me.mp4::9213",
-      "season": 2,
-      "episode": 9,
-      "title": "Stop Booging Me",
-      "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
-      "frame_index": 9213,
-      "posted_at": "2026-12-17T01:08:26.075757+00:00"
-    },
     {
       "key": "Astroblast! S2E20 Shoes Blues.mp4::17357",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E04 Lights Out.mp4",
       "frame_index": 9924,
       "posted_at": "2026-12-22T06:08:30.866111+00:00"
+    },
+    {
+      "key": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4::9764",
+      "season": 2,
+      "episode": 15,
+      "title": "GamGam Knows Best (aka The GamGam Games)",
+      "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
+      "frame_index": 9764,
+      "posted_at": "2026-12-22T06:38:28.081523+00:00"
     }
   ]
 }
