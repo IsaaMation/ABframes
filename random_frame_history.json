@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T20:08:34.107859+00:00",
+  "updated_at": "2026-12-22T20:38:29.431068+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E08 Growin' Crazy.mp4::629",
-      "season": 1,
-      "episode": 8,
-      "title": "Growin' Crazy",
-      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
-      "frame_index": 629,
-      "posted_at": "2026-12-17T15:08:25.945952+00:00"
-    },
     {
       "key": "Astroblast! S2E24 Puzzle Hunt.mp4::16511",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 5755,
       "posted_at": "2026-12-22T20:08:34.107846+00:00"
+    },
+    {
+      "key": "Astroblast! S1E05 Bend It Like Radar.mp4::16953",
+      "season": 1,
+      "episode": 5,
+      "title": "Bend It Like Radar",
+      "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
+      "frame_index": 16953,
+      "posted_at": "2026-12-22T20:38:29.431056+00:00"
     }
   ]
 }
