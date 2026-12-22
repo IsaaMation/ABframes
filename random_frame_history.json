@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T04:38:27.355965+00:00",
+  "updated_at": "2026-12-22T05:08:31.455609+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E11 Glippi's Visit.mp4::17259",
-      "season": 1,
-      "episode": 11,
-      "title": "Glippi's Visit",
-      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
-      "frame_index": 17259,
-      "posted_at": "2026-12-16T23:38:24.615164+00:00"
-    },
     {
       "key": "Astroblast! S1E04 Oh, Brother….mp4::5264",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E17 Billy Starrider.mp4",
       "frame_index": 19418,
       "posted_at": "2026-12-22T04:38:27.355951+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::1944",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 1944,
+      "posted_at": "2026-12-22T05:08:31.455594+00:00"
     }
   ]
 }
