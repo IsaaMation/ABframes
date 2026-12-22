@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T10:08:29.344248+00:00",
+  "updated_at": "2026-12-22T10:38:27.709455+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::15848",
-      "season": 1,
-      "episode": 23,
-      "title": "Sputnik Takes Charge",
-      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
-      "frame_index": 15848,
-      "posted_at": "2026-12-17T05:08:30.105123+00:00"
-    },
     {
       "key": "Astroblast! S1E03 Take Off!.mp4::6705",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
       "frame_index": 7653,
       "posted_at": "2026-12-22T10:08:29.344235+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::16359",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 16359,
+      "posted_at": "2026-12-22T10:38:27.709442+00:00"
     }
   ]
 }
