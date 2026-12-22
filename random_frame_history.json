@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T22:38:33.713051+00:00",
+  "updated_at": "2026-12-22T23:08:30.949181+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E22 A Gift From Halley.mp4::8528",
-      "season": 2,
-      "episode": 22,
-      "title": "A Gift From Halley",
-      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
-      "frame_index": 8528,
-      "posted_at": "2026-12-17T17:38:23.890723+00:00"
-    },
     {
       "key": "Astroblast! S1E10 Building the Perfect Present.mp4::17590",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E13 Are You My Piffin.mp4",
       "frame_index": 2747,
       "posted_at": "2026-12-22T22:38:33.713039+00:00"
+    },
+    {
+      "key": "Astroblast! S1E11 Glippi's Visit.mp4::11220",
+      "season": 1,
+      "episode": 11,
+      "title": "Glippi's Visit",
+      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
+      "frame_index": 11220,
+      "posted_at": "2026-12-22T23:08:30.949168+00:00"
     }
   ]
 }
