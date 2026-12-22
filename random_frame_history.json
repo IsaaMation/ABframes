@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T01:08:55.523030+00:00",
+  "updated_at": "2026-12-22T01:38:31.760620+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E12 Treasure Hunt.mp4::20035",
-      "season": 2,
-      "episode": 12,
-      "title": "Treasure Hunt",
-      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
-      "frame_index": 20035,
-      "posted_at": "2026-12-16T20:08:26.985573+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::8162",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
       "frame_index": 20634,
       "posted_at": "2026-12-22T01:08:55.523016+00:00"
+    },
+    {
+      "key": "Astroblast! S1E26 A Star is Born.mp4::12006",
+      "season": 1,
+      "episode": 26,
+      "title": "A Star is Born",
+      "filename": "Astroblast! S1E26 A Star is Born.mp4",
+      "frame_index": 12006,
+      "posted_at": "2026-12-22T01:38:31.760605+00:00"
     }
   ]
 }
