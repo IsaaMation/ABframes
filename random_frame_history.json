@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T16:08:33.648718+00:00",
+  "updated_at": "2026-12-22T16:38:26.593426+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E11 Glippi's Visit.mp4::20428",
-      "season": 1,
-      "episode": 11,
-      "title": "Glippi's Visit",
-      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
-      "frame_index": 20428,
-      "posted_at": "2026-12-17T11:08:33.711081+00:00"
-    },
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::5178",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
       "frame_index": 14570,
       "posted_at": "2026-12-22T16:08:33.648705+00:00"
+    },
+    {
+      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::1912",
+      "season": 1,
+      "episode": 14,
+      "title": "Halley's Wannabe",
+      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
+      "frame_index": 1912,
+      "posted_at": "2026-12-22T16:38:26.593413+00:00"
     }
   ]
 }
