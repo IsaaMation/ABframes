@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T06:38:28.081536+00:00",
+  "updated_at": "2026-12-22T07:08:47.439396+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E20 Shoes Blues.mp4::17357",
-      "season": 2,
-      "episode": 20,
-      "title": "Shoes Blues",
-      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
-      "frame_index": 17357,
-      "posted_at": "2026-12-17T01:38:26.481736+00:00"
-    },
     {
       "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::1236",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
       "frame_index": 9764,
       "posted_at": "2026-12-22T06:38:28.081523+00:00"
+    },
+    {
+      "key": "Astroblast! S1E17 Billy Starrider.mp4::11324",
+      "season": 1,
+      "episode": 17,
+      "title": "Billy Starrider",
+      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
+      "frame_index": 11324,
+      "posted_at": "2026-12-22T07:08:47.439381+00:00"
     }
   ]
 }
