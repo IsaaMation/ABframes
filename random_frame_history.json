@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T11:38:31.809444+00:00",
+  "updated_at": "2026-12-22T12:08:28.172827+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E22 A Gift From Halley.mp4::8618",
-      "season": 2,
-      "episode": 22,
-      "title": "A Gift From Halley",
-      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
-      "frame_index": 8618,
-      "posted_at": "2026-12-17T06:38:22.146900+00:00"
-    },
     {
       "key": "Astroblast! S1E04 Oh, Brother….mp4::19092",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 13904,
       "posted_at": "2026-12-22T11:38:31.809431+00:00"
+    },
+    {
+      "key": "Astroblast! S1E06 Lost and Found.mp4::19659",
+      "season": 1,
+      "episode": 6,
+      "title": "Lost and Found",
+      "filename": "Astroblast! S1E06 Lost and Found.mp4",
+      "frame_index": 19659,
+      "posted_at": "2026-12-22T12:08:28.172811+00:00"
     }
   ]
 }
