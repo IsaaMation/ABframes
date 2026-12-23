@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T03:08:41.953763+00:00",
+  "updated_at": "2026-12-23T03:38:27.327703+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E05 Bend It Like Radar.mp4::10076",
-      "season": 1,
-      "episode": 5,
-      "title": "Bend It Like Radar",
-      "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
-      "frame_index": 10076,
-      "posted_at": "2026-12-17T22:08:36.611676+00:00"
-    },
     {
       "key": "Astroblast! S2E25 Bop Til You Drop.mp4::20918",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E21 What a Mess!.mp4",
       "frame_index": 2929,
       "posted_at": "2026-12-23T03:08:41.953749+00:00"
+    },
+    {
+      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::6326",
+      "season": 1,
+      "episode": 23,
+      "title": "Sputnik Takes Charge",
+      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
+      "frame_index": 6326,
+      "posted_at": "2026-12-23T03:38:27.327692+00:00"
     }
   ]
 }
