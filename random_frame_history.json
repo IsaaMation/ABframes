@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T22:08:32.913355+00:00",
+  "updated_at": "2026-12-23T22:38:31.294164+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::6873",
-      "season": 2,
-      "episode": 8,
-      "title": "Radar Sleeps Over",
-      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
-      "frame_index": 6873,
-      "posted_at": "2026-12-18T17:08:28.958892+00:00"
-    },
     {
       "key": "Astroblast! S1E18 Sore Loser.mp4::6927",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 10547,
       "posted_at": "2026-12-23T22:08:32.913341+00:00"
+    },
+    {
+      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::5996",
+      "season": 1,
+      "episode": 19,
+      "title": "Halley Goes Solo",
+      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
+      "frame_index": 5996,
+      "posted_at": "2026-12-23T22:38:31.294150+00:00"
     }
   ]
 }
