@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T12:38:48.733213+00:00",
+  "updated_at": "2026-12-23T13:08:28.234965+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E10 Just Peachy.mp4::21002",
-      "season": 2,
-      "episode": 10,
-      "title": "Just Peachy",
-      "filename": "Astroblast! S2E10 Just Peachy.mp4",
-      "frame_index": 21002,
-      "posted_at": "2026-12-18T07:38:31.638701+00:00"
-    },
     {
       "key": "Astroblast! S1E07 I'll Save You!.mp4::2911",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
       "frame_index": 9020,
       "posted_at": "2026-12-23T12:38:48.733199+00:00"
+    },
+    {
+      "key": "Astroblast! S1E12 Don't Touch!.mp4::364",
+      "season": 1,
+      "episode": 12,
+      "title": "Don't Touch!",
+      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
+      "frame_index": 364,
+      "posted_at": "2026-12-23T13:08:28.234950+00:00"
     }
   ]
 }
