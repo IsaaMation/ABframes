@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:08:46.878775+00:00",
+  "updated_at": "2026-12-23T09:38:29.946822+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E08 Growin' Crazy.mp4::12234",
-      "season": 1,
-      "episode": 8,
-      "title": "Growin' Crazy",
-      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
-      "frame_index": 12234,
-      "posted_at": "2026-12-18T04:08:28.161996+00:00"
-    },
     {
       "key": "Astroblast! S1E26 A Star is Born.mp4::6916",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
       "frame_index": 16012,
       "posted_at": "2026-12-23T09:08:46.878761+00:00"
+    },
+    {
+      "key": "Astroblast! S1E22 Beck and Call.mp4::20458",
+      "season": 1,
+      "episode": 22,
+      "title": "Beck and Call",
+      "filename": "Astroblast! S1E22 Beck and Call.mp4",
+      "frame_index": 20458,
+      "posted_at": "2026-12-23T09:38:29.946809+00:00"
     }
   ]
 }
