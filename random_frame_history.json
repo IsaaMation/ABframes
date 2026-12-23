@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T15:38:41.021405+00:00",
+  "updated_at": "2026-12-23T16:08:44.202937+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E17 Billy Starrider.mp4::9389",
-      "season": 1,
-      "episode": 17,
-      "title": "Billy Starrider",
-      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
-      "frame_index": 9389,
-      "posted_at": "2026-12-18T10:38:34.100864+00:00"
-    },
     {
       "key": "Astroblast! S1E12 Don't Touch!.mp4::11546",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
       "frame_index": 6339,
       "posted_at": "2026-12-23T15:38:41.021392+00:00"
+    },
+    {
+      "key": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4::18116",
+      "season": 2,
+      "episode": 15,
+      "title": "GamGam Knows Best (aka The GamGam Games)",
+      "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
+      "frame_index": 18116,
+      "posted_at": "2026-12-23T16:08:44.202922+00:00"
     }
   ]
 }
