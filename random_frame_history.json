@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T08:38:42.491357+00:00",
+  "updated_at": "2026-12-23T09:08:46.878775+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E02 Smoothie Operator.mp4::2034",
-      "season": 1,
-      "episode": 2,
-      "title": "Smoothie Operator",
-      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
-      "frame_index": 2034,
-      "posted_at": "2026-12-18T03:38:35.430560+00:00"
-    },
     {
       "key": "Astroblast! S1E08 Growin' Crazy.mp4::12234",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
       "frame_index": 4906,
       "posted_at": "2026-12-23T08:38:42.491343+00:00"
+    },
+    {
+      "key": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4::16012",
+      "season": 2,
+      "episode": 15,
+      "title": "GamGam Knows Best (aka The GamGam Games)",
+      "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
+      "frame_index": 16012,
+      "posted_at": "2026-12-23T09:08:46.878761+00:00"
     }
   ]
 }
