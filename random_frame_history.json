@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T23:38:26.302719+00:00",
+  "updated_at": "2026-12-23T00:08:38.931850+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E05 Bend It Like Radar.mp4::13936",
-      "season": 1,
-      "episode": 5,
-      "title": "Bend It Like Radar",
-      "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
-      "frame_index": 13936,
-      "posted_at": "2026-12-17T18:38:31.675955+00:00"
-    },
     {
       "key": "Astroblast! S1E22 Beck and Call.mp4::16247",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
       "frame_index": 9206,
       "posted_at": "2026-12-22T23:38:26.302706+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::21571",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 21571,
+      "posted_at": "2026-12-23T00:08:38.931837+00:00"
     }
   ]
 }
