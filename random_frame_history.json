@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T07:38:44.661173+00:00",
+  "updated_at": "2026-12-23T08:08:29.399119+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E20 Shoes Blues.mp4::12248",
-      "season": 2,
-      "episode": 20,
-      "title": "Shoes Blues",
-      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
-      "frame_index": 12248,
-      "posted_at": "2026-12-18T02:38:25.285721+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::21737",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 20089,
       "posted_at": "2026-12-23T07:38:44.661159+00:00"
+    },
+    {
+      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::4365",
+      "season": 1,
+      "episode": 14,
+      "title": "Halley's Wannabe",
+      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
+      "frame_index": 4365,
+      "posted_at": "2026-12-23T08:08:29.399091+00:00"
     }
   ]
 }
