@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T00:38:32.650095+00:00",
+  "updated_at": "2026-12-23T01:08:33.371292+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E06 Lost and Found.mp4::16868",
-      "season": 1,
-      "episode": 6,
-      "title": "Lost and Found",
-      "filename": "Astroblast! S1E06 Lost and Found.mp4",
-      "frame_index": 16868,
-      "posted_at": "2026-12-17T19:38:28.738984+00:00"
-    },
     {
       "key": "Astroblast! S2E05 Shape Up.mp4::20328",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
       "frame_index": 7903,
       "posted_at": "2026-12-23T00:38:32.650082+00:00"
+    },
+    {
+      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::15774",
+      "season": 2,
+      "episode": 1,
+      "title": "A Bird in the Hand",
+      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
+      "frame_index": 15774,
+      "posted_at": "2026-12-23T01:08:33.371278+00:00"
     }
   ]
 }
