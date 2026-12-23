@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T17:08:30.238685+00:00",
+  "updated_at": "2026-12-23T17:38:37.175747+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::21889",
-      "season": 1,
-      "episode": 1,
-      "title": "Spic 'n' Span",
-      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
-      "frame_index": 21889,
-      "posted_at": "2026-12-18T12:08:30.459474+00:00"
-    },
     {
       "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::7586",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
       "frame_index": 3610,
       "posted_at": "2026-12-23T17:08:30.238670+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::20159",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 20159,
+      "posted_at": "2026-12-23T17:38:37.175734+00:00"
     }
   ]
 }
