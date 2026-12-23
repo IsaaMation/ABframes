@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T03:38:27.327703+00:00",
+  "updated_at": "2026-12-23T04:08:34.123895+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::20918",
-      "season": 2,
-      "episode": 25,
-      "title": "Bop Til You Drop",
-      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
-      "frame_index": 20918,
-      "posted_at": "2026-12-17T22:38:39.334677+00:00"
-    },
     {
       "key": "Astroblast! S1E17 Billy Starrider.mp4::17121",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
       "frame_index": 6326,
       "posted_at": "2026-12-23T03:38:27.327692+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::9580",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 9580,
+      "posted_at": "2026-12-23T04:08:34.123877+00:00"
     }
   ]
 }
