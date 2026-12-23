@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T01:38:27.986707+00:00",
+  "updated_at": "2026-12-23T02:08:31.381992+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E06 Lost and Found.mp4::10903",
-      "season": 1,
-      "episode": 6,
-      "title": "Lost and Found",
-      "filename": "Astroblast! S1E06 Lost and Found.mp4",
-      "frame_index": 10903,
-      "posted_at": "2026-12-17T20:38:46.947532+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::2930",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
       "frame_index": 11958,
       "posted_at": "2026-12-23T01:38:27.986695+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::5534",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 5534,
+      "posted_at": "2026-12-23T02:08:31.381978+00:00"
     }
   ]
 }
