@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T20:08:44.774244+00:00",
+  "updated_at": "2026-12-23T20:38:28.695692+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E26 A Star is Born.mp4::7835",
-      "season": 1,
-      "episode": 26,
-      "title": "A Star is Born",
-      "filename": "Astroblast! S1E26 A Star is Born.mp4",
-      "frame_index": 7835,
-      "posted_at": "2026-12-18T15:08:30.264148+00:00"
-    },
     {
       "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::392",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
       "frame_index": 14740,
       "posted_at": "2026-12-23T20:08:44.774234+00:00"
+    },
+    {
+      "key": "Astroblast! S2E23 Best Guests.mp4::17890",
+      "season": 2,
+      "episode": 23,
+      "title": "Best Guests",
+      "filename": "Astroblast! S2E23 Best Guests.mp4",
+      "frame_index": 17890,
+      "posted_at": "2026-12-23T20:38:28.695677+00:00"
     }
   ]
 }
