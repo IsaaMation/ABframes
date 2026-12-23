@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T13:38:25.983394+00:00",
+  "updated_at": "2026-12-23T14:08:25.537139+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E10 Just Peachy.mp4::9481",
-      "season": 2,
-      "episode": 10,
-      "title": "Just Peachy",
-      "filename": "Astroblast! S2E10 Just Peachy.mp4",
-      "frame_index": 9481,
-      "posted_at": "2026-12-18T08:38:29.411016+00:00"
-    },
     {
       "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::20890",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
       "frame_index": 15887,
       "posted_at": "2026-12-23T13:38:25.983382+00:00"
+    },
+    {
+      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::5435",
+      "season": 2,
+      "episode": 1,
+      "title": "A Bird in the Hand",
+      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
+      "frame_index": 5435,
+      "posted_at": "2026-12-23T14:08:25.537123+00:00"
     }
   ]
 }
