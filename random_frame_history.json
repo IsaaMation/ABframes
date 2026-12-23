@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T19:38:28.498574+00:00",
+  "updated_at": "2026-12-23T20:08:44.774244+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E08 Growin' Crazy.mp4::21020",
-      "season": 1,
-      "episode": 8,
-      "title": "Growin' Crazy",
-      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
-      "frame_index": 21020,
-      "posted_at": "2026-12-18T14:38:34.892159+00:00"
-    },
     {
       "key": "Astroblast! S1E26 A Star is Born.mp4::7835",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E20 Shoes Blues.mp4",
       "frame_index": 2712,
       "posted_at": "2026-12-23T19:38:28.498560+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::14740",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 14740,
+      "posted_at": "2026-12-23T20:08:44.774234+00:00"
     }
   ]
 }
