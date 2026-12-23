@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T13:08:28.234965+00:00",
+  "updated_at": "2026-12-23T13:38:25.983394+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E07 I'll Save You!.mp4::2911",
-      "season": 1,
-      "episode": 7,
-      "title": "I'll Save You!",
-      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
-      "frame_index": 2911,
-      "posted_at": "2026-12-18T08:08:29.576065+00:00"
-    },
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::9481",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E12 Don't Touch!.mp4",
       "frame_index": 364,
       "posted_at": "2026-12-23T13:08:28.234950+00:00"
+    },
+    {
+      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::15887",
+      "season": 2,
+      "episode": 1,
+      "title": "A Bird in the Hand",
+      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
+      "frame_index": 15887,
+      "posted_at": "2026-12-23T13:38:25.983382+00:00"
     }
   ]
 }
