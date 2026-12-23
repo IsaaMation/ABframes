@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T07:08:29.963481+00:00",
+  "updated_at": "2026-12-23T07:38:44.661173+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E22 Beck and Call.mp4::713",
-      "season": 1,
-      "episode": 22,
-      "title": "Beck and Call",
-      "filename": "Astroblast! S1E22 Beck and Call.mp4",
-      "frame_index": 713,
-      "posted_at": "2026-12-18T02:08:34.472040+00:00"
-    },
     {
       "key": "Astroblast! S2E20 Shoes Blues.mp4::12248",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E07 I'll Save You!.mp4",
       "frame_index": 19073,
       "posted_at": "2026-12-23T07:08:29.963468+00:00"
+    },
+    {
+      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::20089",
+      "season": 1,
+      "episode": 14,
+      "title": "Halley's Wannabe",
+      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
+      "frame_index": 20089,
+      "posted_at": "2026-12-23T07:38:44.661159+00:00"
     }
   ]
 }
