@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T11:08:27.829126+00:00",
+  "updated_at": "2026-12-23T11:38:27.010922+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E21 Radar for a Day.mp4::15263",
-      "season": 2,
-      "episode": 21,
-      "title": "Radar for a Day",
-      "filename": "Astroblast! S2E21 Radar for a Day.mp4",
-      "frame_index": 15263,
-      "posted_at": "2026-12-18T06:08:30.334131+00:00"
-    },
     {
       "key": "Astroblast! S1E04 Oh, Brother….mp4::12462",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
       "frame_index": 14248,
       "posted_at": "2026-12-23T11:08:27.829113+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::18190",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 18190,
+      "posted_at": "2026-12-23T11:38:27.010908+00:00"
     }
   ]
 }
