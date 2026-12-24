@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T23:08:28.676906+00:00",
+  "updated_at": "2026-12-24T23:38:26.195523+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E11 Glippi's Visit.mp4::3992",
-      "season": 1,
-      "episode": 11,
-      "title": "Glippi's Visit",
-      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
-      "frame_index": 3992,
-      "posted_at": "2026-12-19T18:38:42.805578+00:00"
-    },
     {
       "key": "Astroblast! S2E20 Shoes Blues.mp4::15936",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
       "frame_index": 17530,
       "posted_at": "2026-12-24T23:08:28.676893+00:00"
+    },
+    {
+      "key": "Astroblast! S2E05 Shape Up.mp4::13163",
+      "season": 2,
+      "episode": 5,
+      "title": "Shape Up",
+      "filename": "Astroblast! S2E05 Shape Up.mp4",
+      "frame_index": 13163,
+      "posted_at": "2026-12-24T23:38:26.195515+00:00"
     }
   ]
 }
