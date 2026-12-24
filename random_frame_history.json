@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T04:08:29.995873+00:00",
+  "updated_at": "2026-12-24T04:38:30.649746+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E10 Just Peachy.mp4::308",
-      "season": 2,
-      "episode": 10,
-      "title": "Just Peachy",
-      "filename": "Astroblast! S2E10 Just Peachy.mp4",
-      "frame_index": 308,
-      "posted_at": "2026-12-18T23:38:26.639134+00:00"
-    },
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::7860",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E26 A Star is Born.mp4",
       "frame_index": 5296,
       "posted_at": "2026-12-24T04:08:29.995858+00:00"
+    },
+    {
+      "key": "Astroblast! S2E22 A Gift From Halley.mp4::5557",
+      "season": 2,
+      "episode": 22,
+      "title": "A Gift From Halley",
+      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
+      "frame_index": 5557,
+      "posted_at": "2026-12-24T04:38:30.649733+00:00"
     }
   ]
 }
