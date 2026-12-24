@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T21:38:33.003128+00:00",
+  "updated_at": "2026-12-24T22:08:28.029277+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::16150",
-      "season": 2,
-      "episode": 8,
-      "title": "Radar Sleeps Over",
-      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
-      "frame_index": 16150,
-      "posted_at": "2026-12-19T17:08:27.334734+00:00"
-    },
     {
       "key": "Astroblast! S1E22 Beck and Call.mp4::17852",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 8002,
       "posted_at": "2026-12-24T21:38:33.003115+00:00"
+    },
+    {
+      "key": "Astroblast! S2E05 Shape Up.mp4::428",
+      "season": 2,
+      "episode": 5,
+      "title": "Shape Up",
+      "filename": "Astroblast! S2E05 Shape Up.mp4",
+      "frame_index": 428,
+      "posted_at": "2026-12-24T22:08:28.029265+00:00"
     }
   ]
 }
