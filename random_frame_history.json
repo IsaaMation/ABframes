@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T01:08:32.756791+00:00",
+  "updated_at": "2026-12-24T01:38:42.686715+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E14 Be Mine.mp4::1528",
-      "season": 2,
-      "episode": 14,
-      "title": "Be Mine",
-      "filename": "Astroblast! S2E14 Be Mine.mp4",
-      "frame_index": 1528,
-      "posted_at": "2026-12-18T20:38:31.797180+00:00"
-    },
     {
       "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::6885",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
       "frame_index": 21438,
       "posted_at": "2026-12-24T01:08:32.756775+00:00"
+    },
+    {
+      "key": "Astroblast! S1E18 Sore Loser.mp4::1545",
+      "season": 1,
+      "episode": 18,
+      "title": "Sore Loser",
+      "filename": "Astroblast! S1E18 Sore Loser.mp4",
+      "frame_index": 1545,
+      "posted_at": "2026-12-24T01:38:42.686701+00:00"
     }
   ]
 }
