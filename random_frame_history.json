@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T16:08:54.748279+00:00",
+  "updated_at": "2026-12-24T16:38:35.831535+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E20 Shoes Blues.mp4::17695",
-      "season": 2,
-      "episode": 20,
-      "title": "Shoes Blues",
-      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
-      "frame_index": 17695,
-      "posted_at": "2026-12-19T11:38:29.761635+00:00"
-    },
     {
       "key": "Astroblast! S1E20 Z-Max Mania.mp4::17200",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E10 Just Peachy.mp4",
       "frame_index": 11509,
       "posted_at": "2026-12-24T16:08:54.748265+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::13309",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 13309,
+      "posted_at": "2026-12-24T16:38:35.831520+00:00"
     }
   ]
 }
