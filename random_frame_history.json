@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T05:38:33.598816+00:00",
+  "updated_at": "2026-12-24T06:08:31.557926+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4::6348",
-      "season": 2,
-      "episode": 15,
-      "title": "GamGam Knows Best (aka The GamGam Games)",
-      "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
-      "frame_index": 6348,
-      "posted_at": "2026-12-19T01:08:32.681471+00:00"
-    },
     {
       "key": "Astroblast! S2E14 Be Mine.mp4::2936",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E20 Shoes Blues.mp4",
       "frame_index": 3086,
       "posted_at": "2026-12-24T05:38:33.598802+00:00"
+    },
+    {
+      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::11453",
+      "season": 1,
+      "episode": 15,
+      "title": "Sputnik the Spoiler",
+      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
+      "frame_index": 11453,
+      "posted_at": "2026-12-24T06:08:31.557914+00:00"
     }
   ]
 }
