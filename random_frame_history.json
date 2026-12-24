@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T02:08:31.714201+00:00",
+  "updated_at": "2026-12-24T02:38:39.833665+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E23 Best Guests.mp4::18915",
-      "season": 2,
-      "episode": 23,
-      "title": "Best Guests",
-      "filename": "Astroblast! S2E23 Best Guests.mp4",
-      "frame_index": 18915,
-      "posted_at": "2026-12-18T21:38:34.664650+00:00"
-    },
     {
       "key": "Astroblast! S2E22 A Gift From Halley.mp4::16829",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 17605,
       "posted_at": "2026-12-24T02:08:31.714186+00:00"
+    },
+    {
+      "key": "Astroblast! S1E06 Lost and Found.mp4::4537",
+      "season": 1,
+      "episode": 6,
+      "title": "Lost and Found",
+      "filename": "Astroblast! S1E06 Lost and Found.mp4",
+      "frame_index": 4537,
+      "posted_at": "2026-12-24T02:38:39.833651+00:00"
     }
   ]
 }
