@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T03:38:29.276489+00:00",
+  "updated_at": "2026-12-24T04:08:29.995873+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E05 Shape Up.mp4::16293",
-      "season": 2,
-      "episode": 5,
-      "title": "Shape Up",
-      "filename": "Astroblast! S2E05 Shape Up.mp4",
-      "frame_index": 16293,
-      "posted_at": "2026-12-18T23:08:24.714073+00:00"
-    },
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::308",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 13114,
       "posted_at": "2026-12-24T03:38:29.276471+00:00"
+    },
+    {
+      "key": "Astroblast! S1E26 A Star is Born.mp4::5296",
+      "season": 1,
+      "episode": 26,
+      "title": "A Star is Born",
+      "filename": "Astroblast! S1E26 A Star is Born.mp4",
+      "frame_index": 5296,
+      "posted_at": "2026-12-24T04:08:29.995858+00:00"
     }
   ]
 }
