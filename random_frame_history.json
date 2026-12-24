@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T22:38:30.711731+00:00",
+  "updated_at": "2026-12-24T23:08:28.676906+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E10 Just Peachy.mp4::16949",
-      "season": 2,
-      "episode": 10,
-      "title": "Just Peachy",
-      "filename": "Astroblast! S2E10 Just Peachy.mp4",
-      "frame_index": 16949,
-      "posted_at": "2026-12-19T18:08:33.089138+00:00"
-    },
     {
       "key": "Astroblast! S1E11 Glippi's Visit.mp4::3992",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E26 Kapowsers!.mp4",
       "frame_index": 20004,
       "posted_at": "2026-12-24T22:38:30.711718+00:00"
+    },
+    {
+      "key": "Astroblast! S2E12 Treasure Hunt.mp4::17530",
+      "season": 2,
+      "episode": 12,
+      "title": "Treasure Hunt",
+      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
+      "frame_index": 17530,
+      "posted_at": "2026-12-24T23:08:28.676893+00:00"
     }
   ]
 }
