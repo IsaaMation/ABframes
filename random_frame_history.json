@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T14:38:28.774761+00:00",
+  "updated_at": "2026-12-24T15:08:28.073838+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::12528",
-      "season": 1,
-      "episode": 14,
-      "title": "Halley's Wannabe",
-      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
-      "frame_index": 12528,
-      "posted_at": "2026-12-19T10:08:46.919734+00:00"
-    },
     {
       "key": "Astroblast! S2E21 Radar for a Day.mp4::13291",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
       "frame_index": 10365,
       "posted_at": "2026-12-24T14:38:28.774748+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::4020",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 4020,
+      "posted_at": "2026-12-24T15:08:28.073825+00:00"
     }
   ]
 }
