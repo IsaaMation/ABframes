@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T18:08:32.870594+00:00",
+  "updated_at": "2026-12-24T18:38:25.650153+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E04 Oh, Brother….mp4::3254",
-      "season": 1,
-      "episode": 4,
-      "title": "Oh, Brother…",
-      "filename": "Astroblast! S1E04 Oh, Brother….mp4",
-      "frame_index": 3254,
-      "posted_at": "2026-12-19T13:38:39.924425+00:00"
-    },
     {
       "key": "Astroblast! S1E17 Billy Starrider.mp4::20441",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 13730,
       "posted_at": "2026-12-24T18:08:32.870585+00:00"
+    },
+    {
+      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::5383",
+      "season": 1,
+      "episode": 23,
+      "title": "Sputnik Takes Charge",
+      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
+      "frame_index": 5383,
+      "posted_at": "2026-12-24T18:38:25.650141+00:00"
     }
   ]
 }
