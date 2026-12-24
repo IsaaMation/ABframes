@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T15:38:29.842046+00:00",
+  "updated_at": "2026-12-24T16:08:54.748279+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::2668",
-      "season": 1,
-      "episode": 15,
-      "title": "Sputnik the Spoiler",
-      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
-      "frame_index": 2668,
-      "posted_at": "2026-12-19T11:08:34.390612+00:00"
-    },
     {
       "key": "Astroblast! S2E20 Shoes Blues.mp4::17695",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E07 I'll Save You!.mp4",
       "frame_index": 9435,
       "posted_at": "2026-12-24T15:38:29.842033+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::11509",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 11509,
+      "posted_at": "2026-12-24T16:08:54.748265+00:00"
     }
   ]
 }
