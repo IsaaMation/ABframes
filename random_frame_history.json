@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T08:08:28.112545+00:00",
+  "updated_at": "2026-12-24T08:38:30.619307+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E11 Hole in One.mp4::14702",
-      "season": 2,
-      "episode": 11,
-      "title": "Hole in One",
-      "filename": "Astroblast! S2E11 Hole in One.mp4",
-      "frame_index": 14702,
-      "posted_at": "2026-12-19T03:38:30.021688+00:00"
-    },
     {
       "key": "Astroblast! S2E26 Kapowsers!.mp4::19864",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
       "frame_index": 12566,
       "posted_at": "2026-12-24T08:08:28.112531+00:00"
+    },
+    {
+      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::3283",
+      "season": 1,
+      "episode": 23,
+      "title": "Sputnik Takes Charge",
+      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
+      "frame_index": 3283,
+      "posted_at": "2026-12-24T08:38:30.619292+00:00"
     }
   ]
 }
