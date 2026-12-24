@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T17:38:31.544635+00:00",
+  "updated_at": "2026-12-24T18:08:32.870594+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::8986",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 8986,
-      "posted_at": "2026-12-19T13:08:46.758813+00:00"
-    },
     {
       "key": "Astroblast! S1E04 Oh, Brother….mp4::3254",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 20281,
       "posted_at": "2026-12-24T17:38:31.544622+00:00"
+    },
+    {
+      "key": "Astroblast! S1E05 Bend It Like Radar.mp4::13730",
+      "season": 1,
+      "episode": 5,
+      "title": "Bend It Like Radar",
+      "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
+      "frame_index": 13730,
+      "posted_at": "2026-12-24T18:08:32.870585+00:00"
     }
   ]
 }
