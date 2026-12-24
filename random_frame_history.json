@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T06:08:31.557926+00:00",
+  "updated_at": "2026-12-24T06:38:31.516083+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E14 Be Mine.mp4::2936",
-      "season": 2,
-      "episode": 14,
-      "title": "Be Mine",
-      "filename": "Astroblast! S2E14 Be Mine.mp4",
-      "frame_index": 2936,
-      "posted_at": "2026-12-19T01:38:28.744897+00:00"
-    },
     {
       "key": "Astroblast! S1E25 Comet's Gift.mp4::7249",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
       "frame_index": 11453,
       "posted_at": "2026-12-24T06:08:31.557914+00:00"
+    },
+    {
+      "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::18909",
+      "season": 2,
+      "episode": 7,
+      "title": "I Love a Parade…Sometimes",
+      "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
+      "frame_index": 18909,
+      "posted_at": "2026-12-24T06:38:31.516070+00:00"
     }
   ]
 }
