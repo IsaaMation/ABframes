@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T02:38:39.833665+00:00",
+  "updated_at": "2026-12-24T03:08:27.074927+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E22 A Gift From Halley.mp4::16829",
-      "season": 2,
-      "episode": 22,
-      "title": "A Gift From Halley",
-      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
-      "frame_index": 16829,
-      "posted_at": "2026-12-18T22:08:29.507138+00:00"
-    },
     {
       "key": "Astroblast! S1E13 Are You My Piffin.mp4::6669",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E06 Lost and Found.mp4",
       "frame_index": 4537,
       "posted_at": "2026-12-24T02:38:39.833651+00:00"
+    },
+    {
+      "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::3986",
+      "season": 2,
+      "episode": 17,
+      "title": "Who's Afraid of the Big Bad Alligator",
+      "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
+      "frame_index": 3986,
+      "posted_at": "2026-12-24T03:08:27.074912+00:00"
     }
   ]
 }
