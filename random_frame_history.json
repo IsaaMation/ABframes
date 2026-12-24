@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T13:38:30.832793+00:00",
+  "updated_at": "2026-12-24T14:08:27.215508+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E07 I'll Save You!.mp4::19310",
-      "season": 1,
-      "episode": 7,
-      "title": "I'll Save You!",
-      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
-      "frame_index": 19310,
-      "posted_at": "2026-12-19T09:08:25.944795+00:00"
-    },
     {
       "key": "Astroblast! S1E18 Sore Loser.mp4::9720",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
       "frame_index": 21280,
       "posted_at": "2026-12-24T13:38:30.832780+00:00"
+    },
+    {
+      "key": "Astroblast! S2E11 Hole in One.mp4::1957",
+      "season": 2,
+      "episode": 11,
+      "title": "Hole in One",
+      "filename": "Astroblast! S2E11 Hole in One.mp4",
+      "frame_index": 1957,
+      "posted_at": "2026-12-24T14:08:27.215493+00:00"
     }
   ]
 }
