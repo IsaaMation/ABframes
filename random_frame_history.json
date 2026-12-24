@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T14:08:27.215508+00:00",
+  "updated_at": "2026-12-24T14:38:28.774761+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E18 Sore Loser.mp4::9720",
-      "season": 1,
-      "episode": 18,
-      "title": "Sore Loser",
-      "filename": "Astroblast! S1E18 Sore Loser.mp4",
-      "frame_index": 9720,
-      "posted_at": "2026-12-19T09:38:34.401289+00:00"
-    },
     {
       "key": "Astroblast! S1E14 Halley's Wannabe.mp4::12528",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E11 Hole in One.mp4",
       "frame_index": 1957,
       "posted_at": "2026-12-24T14:08:27.215493+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::10365",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 10365,
+      "posted_at": "2026-12-24T14:38:28.774748+00:00"
     }
   ]
 }
