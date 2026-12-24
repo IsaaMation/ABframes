@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T01:38:42.686715+00:00",
+  "updated_at": "2026-12-24T02:08:31.714201+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::6885",
-      "season": 2,
-      "episode": 2,
-      "title": "How Do You Get to Carnegie Nebula Practice, Practice, Practice",
-      "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
-      "frame_index": 6885,
-      "posted_at": "2026-12-18T21:08:34.234579+00:00"
-    },
     {
       "key": "Astroblast! S2E23 Best Guests.mp4::18915",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E18 Sore Loser.mp4",
       "frame_index": 1545,
       "posted_at": "2026-12-24T01:38:42.686701+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::17605",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 17605,
+      "posted_at": "2026-12-24T02:08:31.714186+00:00"
     }
   ]
 }
