@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T01:08:34.072575+00:00",
+  "updated_at": "2026-12-25T01:38:27.128850+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::11611",
-      "season": 2,
-      "episode": 6,
-      "title": "Surfin' Space Safari",
-      "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
-      "frame_index": 11611,
-      "posted_at": "2026-12-19T20:38:31.800737+00:00"
-    },
     {
       "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::17193",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E18 Sore Loser.mp4",
       "frame_index": 13008,
       "posted_at": "2026-12-25T01:08:34.072560+00:00"
+    },
+    {
+      "key": "Astroblast! S1E06 Lost and Found.mp4::7027",
+      "season": 1,
+      "episode": 6,
+      "title": "Lost and Found",
+      "filename": "Astroblast! S1E06 Lost and Found.mp4",
+      "frame_index": 7027,
+      "posted_at": "2026-12-25T01:38:27.128838+00:00"
     }
   ]
 }
