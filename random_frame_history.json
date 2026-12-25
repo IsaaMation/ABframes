@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T21:08:26.198689+00:00",
+  "updated_at": "2026-12-25T21:38:28.121750+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E05 Shape Up.mp4::14287",
-      "season": 2,
-      "episode": 5,
-      "title": "Shape Up",
-      "filename": "Astroblast! S2E05 Shape Up.mp4",
-      "frame_index": 14287,
-      "posted_at": "2026-12-20T16:38:26.339447+00:00"
-    },
     {
       "key": "Astroblast! S1E14 Halley's Wannabe.mp4::12038",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E06 Lost and Found.mp4",
       "frame_index": 12148,
       "posted_at": "2026-12-25T21:08:26.198676+00:00"
+    },
+    {
+      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::1380",
+      "season": 1,
+      "episode": 19,
+      "title": "Halley Goes Solo",
+      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
+      "frame_index": 1380,
+      "posted_at": "2026-12-25T21:38:28.121738+00:00"
     }
   ]
 }
