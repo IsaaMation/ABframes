@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T11:38:26.676856+00:00",
+  "updated_at": "2026-12-25T12:08:27.196203+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E19 I Feel Fine.mp4::13104",
-      "season": 2,
-      "episode": 19,
-      "title": "I Feel Fine",
-      "filename": "Astroblast! S2E19 I Feel Fine.mp4",
-      "frame_index": 13104,
-      "posted_at": "2026-12-20T07:08:28.205378+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::9864",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E26 Kapowsers!.mp4",
       "frame_index": 2995,
       "posted_at": "2026-12-25T11:38:26.676843+00:00"
+    },
+    {
+      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::12914",
+      "season": 1,
+      "episode": 15,
+      "title": "Sputnik the Spoiler",
+      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
+      "frame_index": 12914,
+      "posted_at": "2026-12-25T12:08:27.196191+00:00"
     }
   ]
 }
