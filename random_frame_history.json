@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T17:38:26.168729+00:00",
+  "updated_at": "2026-12-25T18:08:27.152741+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::5720",
-      "season": 2,
-      "episode": 2,
-      "title": "How Do You Get to Carnegie Nebula Practice, Practice, Practice",
-      "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
-      "frame_index": 5720,
-      "posted_at": "2026-12-20T13:10:38.459046+00:00"
-    },
     {
       "key": "Astroblast! S1E11 Glippi's Visit.mp4::20928",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E11 Hole in One.mp4",
       "frame_index": 1184,
       "posted_at": "2026-12-25T17:38:26.168718+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::13218",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 13218,
+      "posted_at": "2026-12-25T18:08:27.152729+00:00"
     }
   ]
 }
