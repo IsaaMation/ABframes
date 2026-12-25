@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T11:08:28.605800+00:00",
+  "updated_at": "2026-12-25T11:38:26.676856+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E22 Beck and Call.mp4::7656",
-      "season": 1,
-      "episode": 22,
-      "title": "Beck and Call",
-      "filename": "Astroblast! S1E22 Beck and Call.mp4",
-      "frame_index": 7656,
-      "posted_at": "2026-12-20T06:38:29.818361+00:00"
-    },
     {
       "key": "Astroblast! S2E19 I Feel Fine.mp4::13104",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E20 Shoes Blues.mp4",
       "frame_index": 19420,
       "posted_at": "2026-12-25T11:08:28.605786+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::2995",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 2995,
+      "posted_at": "2026-12-25T11:38:26.676843+00:00"
     }
   ]
 }
