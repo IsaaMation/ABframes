@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T13:08:26.135098+00:00",
+  "updated_at": "2026-12-25T13:38:24.849300+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E18 Sore Loser.mp4::6346",
-      "season": 1,
-      "episode": 18,
-      "title": "Sore Loser",
-      "filename": "Astroblast! S1E18 Sore Loser.mp4",
-      "frame_index": 6346,
-      "posted_at": "2026-12-20T08:38:32.004989+00:00"
-    },
     {
       "key": "Astroblast! S2E22 A Gift From Halley.mp4::17659",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E21 What a Mess!.mp4",
       "frame_index": 17566,
       "posted_at": "2026-12-25T13:08:26.135084+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::13944",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 13944,
+      "posted_at": "2026-12-25T13:38:24.849291+00:00"
     }
   ]
 }
