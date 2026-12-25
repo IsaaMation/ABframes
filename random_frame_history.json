@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T15:08:27.316393+00:00",
+  "updated_at": "2026-12-25T15:38:32.330792+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E26 Kapowsers!.mp4::799",
-      "season": 2,
-      "episode": 26,
-      "title": "Kapowsers!",
-      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
-      "frame_index": 799,
-      "posted_at": "2026-12-20T10:38:30.984327+00:00"
-    },
     {
       "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::803",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
       "frame_index": 12072,
       "posted_at": "2026-12-25T15:08:27.316379+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::14383",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 14383,
+      "posted_at": "2026-12-25T15:38:32.330780+00:00"
     }
   ]
 }
