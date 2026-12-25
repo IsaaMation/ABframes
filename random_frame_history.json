@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T06:08:29.663646+00:00",
+  "updated_at": "2026-12-25T06:38:29.569300+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E08 Growin' Crazy.mp4::2778",
-      "season": 1,
-      "episode": 8,
-      "title": "Growin' Crazy",
-      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
-      "frame_index": 2778,
-      "posted_at": "2026-12-20T01:38:28.764553+00:00"
-    },
     {
       "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::11091",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E14 Be Mine.mp4",
       "frame_index": 2552,
       "posted_at": "2026-12-25T06:08:29.663632+00:00"
+    },
+    {
+      "key": "Astroblast! S2E16 Three's a Crowd.mp4::18207",
+      "season": 2,
+      "episode": 16,
+      "title": "Three's a Crowd",
+      "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
+      "frame_index": 18207,
+      "posted_at": "2026-12-25T06:38:29.569287+00:00"
     }
   ]
 }
