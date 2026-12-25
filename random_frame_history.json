@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T22:08:31.486404+00:00",
+  "updated_at": "2026-12-25T22:38:33.430186+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E04 Oh, Brother….mp4::966",
-      "season": 1,
-      "episode": 4,
-      "title": "Oh, Brother…",
-      "filename": "Astroblast! S1E04 Oh, Brother….mp4",
-      "frame_index": 966,
-      "posted_at": "2026-12-20T17:38:32.160989+00:00"
-    },
     {
       "key": "Astroblast! S2E09 Stop Booging Me.mp4::12347",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
       "frame_index": 1886,
       "posted_at": "2026-12-25T22:08:31.486390+00:00"
+    },
+    {
+      "key": "Astroblast! S1E22 Beck and Call.mp4::7503",
+      "season": 1,
+      "episode": 22,
+      "title": "Beck and Call",
+      "filename": "Astroblast! S1E22 Beck and Call.mp4",
+      "frame_index": 7503,
+      "posted_at": "2026-12-25T22:38:33.430173+00:00"
     }
   ]
 }
