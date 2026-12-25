@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T18:08:27.152741+00:00",
+  "updated_at": "2026-12-25T18:38:28.286002+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E11 Glippi's Visit.mp4::20928",
-      "season": 1,
-      "episode": 11,
-      "title": "Glippi's Visit",
-      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
-      "frame_index": 20928,
-      "posted_at": "2026-12-20T13:38:40.186031+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::20900",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
       "frame_index": 13218,
       "posted_at": "2026-12-25T18:08:27.152729+00:00"
+    },
+    {
+      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::18520",
+      "season": 1,
+      "episode": 14,
+      "title": "Halley's Wannabe",
+      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
+      "frame_index": 18520,
+      "posted_at": "2026-12-25T18:38:28.285990+00:00"
     }
   ]
 }
