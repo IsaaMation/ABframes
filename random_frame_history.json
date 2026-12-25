@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T12:08:27.196203+00:00",
+  "updated_at": "2026-12-25T12:38:29.893575+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::9864",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 9864,
-      "posted_at": "2026-12-20T07:38:24.173591+00:00"
-    },
     {
       "key": "Astroblast! S2E05 Shape Up.mp4::14455",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
       "frame_index": 12914,
       "posted_at": "2026-12-25T12:08:27.196191+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::1049",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 1049,
+      "posted_at": "2026-12-25T12:38:29.893561+00:00"
     }
   ]
 }
