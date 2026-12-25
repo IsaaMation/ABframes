@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T19:08:29.756133+00:00",
+  "updated_at": "2026-12-25T19:38:34.198075+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::1984",
-      "season": 2,
-      "episode": 2,
-      "title": "How Do You Get to Carnegie Nebula Practice, Practice, Practice",
-      "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
-      "frame_index": 1984,
-      "posted_at": "2026-12-20T14:38:27.713324+00:00"
-    },
     {
       "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::892",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
       "frame_index": 3502,
       "posted_at": "2026-12-25T19:08:29.756120+00:00"
+    },
+    {
+      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::3465",
+      "season": 2,
+      "episode": 24,
+      "title": "Puzzle Hunt",
+      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
+      "frame_index": 3465,
+      "posted_at": "2026-12-25T19:38:34.198063+00:00"
     }
   ]
 }
