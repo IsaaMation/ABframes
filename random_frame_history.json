@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T00:08:35.465031+00:00",
+  "updated_at": "2026-12-25T00:38:34.066705+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E09 Stop Booging Me.mp4::14257",
-      "season": 2,
-      "episode": 9,
-      "title": "Stop Booging Me",
-      "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
-      "frame_index": 14257,
-      "posted_at": "2026-12-19T19:38:38.555059+00:00"
-    },
     {
       "key": "Astroblast! S1E19 Halley Goes Solo.mp4::10795",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 14241,
       "posted_at": "2026-12-25T00:08:35.465017+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::10594",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 10594,
+      "posted_at": "2026-12-25T00:38:34.066677+00:00"
     }
   ]
 }
