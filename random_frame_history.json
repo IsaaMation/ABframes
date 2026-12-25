@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T03:08:39.296886+00:00",
+  "updated_at": "2026-12-25T03:38:31.213536+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4::10546",
-      "season": 2,
-      "episode": 13,
-      "title": "Something Borrowed, Someone Blue",
-      "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
-      "frame_index": 10546,
-      "posted_at": "2026-12-19T22:38:28.413633+00:00"
-    },
     {
       "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::16207",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
       "frame_index": 19045,
       "posted_at": "2026-12-25T03:08:39.296872+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::14386",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 14386,
+      "posted_at": "2026-12-25T03:38:31.213524+00:00"
     }
   ]
 }
