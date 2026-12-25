@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T02:08:28.790594+00:00",
+  "updated_at": "2026-12-25T02:38:33.016766+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E25 Comet's Gift.mp4::13646",
-      "season": 1,
-      "episode": 25,
-      "title": "Comet's Gift",
-      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
-      "frame_index": 13646,
-      "posted_at": "2026-12-19T21:38:28.755775+00:00"
-    },
     {
       "key": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4::9974",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
       "frame_index": 17243,
       "posted_at": "2026-12-25T02:08:28.790579+00:00"
+    },
+    {
+      "key": "Astroblast! S2E11 Hole in One.mp4::14476",
+      "season": 2,
+      "episode": 11,
+      "title": "Hole in One",
+      "filename": "Astroblast! S2E11 Hole in One.mp4",
+      "frame_index": 14476,
+      "posted_at": "2026-12-25T02:38:33.016753+00:00"
     }
   ]
 }
