@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T12:08:31.146814+00:00",
+  "updated_at": "2026-12-26T12:38:30.288980+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E05 Shape Up.mp4::19560",
-      "season": 2,
-      "episode": 5,
-      "title": "Shape Up",
-      "filename": "Astroblast! S2E05 Shape Up.mp4",
-      "frame_index": 19560,
-      "posted_at": "2026-12-21T07:38:34.393536+00:00"
-    },
     {
       "key": "Astroblast! S1E02 Smoothie Operator.mp4::17563",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
       "frame_index": 15212,
       "posted_at": "2026-12-26T12:08:31.146801+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::20087",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 20087,
+      "posted_at": "2026-12-26T12:38:30.288968+00:00"
     }
   ]
 }
