@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T01:38:29.559237+00:00",
+  "updated_at": "2026-12-26T02:08:30.089456+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E26 Kapowsers!.mp4::18236",
-      "season": 2,
-      "episode": 26,
-      "title": "Kapowsers!",
-      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
-      "frame_index": 18236,
-      "posted_at": "2026-12-20T21:08:26.425334+00:00"
-    },
     {
       "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::16004",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 1971,
       "posted_at": "2026-12-26T01:38:29.559224+00:00"
+    },
+    {
+      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::13440",
+      "season": 2,
+      "episode": 8,
+      "title": "Radar Sleeps Over",
+      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
+      "frame_index": 13440,
+      "posted_at": "2026-12-26T02:08:30.089441+00:00"
     }
   ]
 }
