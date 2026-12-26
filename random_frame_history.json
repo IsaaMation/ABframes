@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T11:38:36.737250+00:00",
+  "updated_at": "2026-12-26T12:08:31.146814+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E26 A Star is Born.mp4::6787",
-      "season": 1,
-      "episode": 26,
-      "title": "A Star is Born",
-      "filename": "Astroblast! S1E26 A Star is Born.mp4",
-      "frame_index": 6787,
-      "posted_at": "2026-12-21T07:08:40.864361+00:00"
-    },
     {
       "key": "Astroblast! S2E05 Shape Up.mp4::19560",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 4139,
       "posted_at": "2026-12-26T11:38:36.737236+00:00"
+    },
+    {
+      "key": "Astroblast! S2E09 Stop Booging Me.mp4::15212",
+      "season": 2,
+      "episode": 9,
+      "title": "Stop Booging Me",
+      "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
+      "frame_index": 15212,
+      "posted_at": "2026-12-26T12:08:31.146801+00:00"
     }
   ]
 }
