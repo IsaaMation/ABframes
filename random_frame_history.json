@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T16:38:32.324285+00:00",
+  "updated_at": "2026-12-26T17:08:37.044614+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E16 Three's a Crowd.mp4::15476",
-      "season": 2,
-      "episode": 16,
-      "title": "Three's a Crowd",
-      "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
-      "frame_index": 15476,
-      "posted_at": "2026-12-21T12:08:40.851640+00:00"
-    },
     {
       "key": "Astroblast! S1E10 Building the Perfect Present.mp4::19899",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E05 Shape Up.mp4",
       "frame_index": 10280,
       "posted_at": "2026-12-26T16:38:32.324273+00:00"
+    },
+    {
+      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::14926",
+      "season": 2,
+      "episode": 24,
+      "title": "Puzzle Hunt",
+      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
+      "frame_index": 14926,
+      "posted_at": "2026-12-26T17:08:37.044602+00:00"
     }
   ]
 }
