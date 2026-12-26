@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T00:38:31.925173+00:00",
+  "updated_at": "2026-12-26T01:08:31.978414+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E07 I'll Save You!.mp4::8798",
-      "season": 1,
-      "episode": 7,
-      "title": "I'll Save You!",
-      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
-      "frame_index": 8798,
-      "posted_at": "2026-12-20T20:08:27.228803+00:00"
-    },
     {
       "key": "Astroblast! S1E19 Halley Goes Solo.mp4::16637",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 20168,
       "posted_at": "2026-12-26T00:38:31.925159+00:00"
+    },
+    {
+      "key": "Astroblast! S2E23 Best Guests.mp4::11937",
+      "season": 2,
+      "episode": 23,
+      "title": "Best Guests",
+      "filename": "Astroblast! S2E23 Best Guests.mp4",
+      "frame_index": 11937,
+      "posted_at": "2026-12-26T01:08:31.978399+00:00"
     }
   ]
 }
