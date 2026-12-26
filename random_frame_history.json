@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T08:38:31.866456+00:00",
+  "updated_at": "2026-12-26T09:08:28.118893+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4::9821",
-      "season": 1,
-      "episode": 16,
-      "title": "Don’t Fear the Surfboard",
-      "filename": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4",
-      "frame_index": 9821,
-      "posted_at": "2026-12-21T04:20:43.946419+00:00"
-    },
     {
       "key": "Astroblast! S2E11 Hole in One.mp4::6500",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E14 Be Mine.mp4",
       "frame_index": 2266,
       "posted_at": "2026-12-26T08:38:31.866437+00:00"
+    },
+    {
+      "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::21672",
+      "season": 2,
+      "episode": 6,
+      "title": "Surfin' Space Safari",
+      "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
+      "frame_index": 21672,
+      "posted_at": "2026-12-26T09:08:28.118879+00:00"
     }
   ]
 }
