@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T02:08:30.089456+00:00",
+  "updated_at": "2026-12-26T02:38:40.714848+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::16004",
-      "season": 1,
-      "episode": 15,
-      "title": "Sputnik the Spoiler",
-      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
-      "frame_index": 16004,
-      "posted_at": "2026-12-20T21:38:30.134042+00:00"
-    },
     {
       "key": "Astroblast! S2E23 Best Guests.mp4::19282",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
       "frame_index": 13440,
       "posted_at": "2026-12-26T02:08:30.089441+00:00"
+    },
+    {
+      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::18704",
+      "season": 2,
+      "episode": 8,
+      "title": "Radar Sleeps Over",
+      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
+      "frame_index": 18704,
+      "posted_at": "2026-12-26T02:38:40.714834+00:00"
     }
   ]
 }
