@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T01:08:31.978414+00:00",
+  "updated_at": "2026-12-26T01:38:29.559237+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::16637",
-      "season": 1,
-      "episode": 19,
-      "title": "Halley Goes Solo",
-      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
-      "frame_index": 16637,
-      "posted_at": "2026-12-20T20:38:32.192821+00:00"
-    },
     {
       "key": "Astroblast! S2E26 Kapowsers!.mp4::18236",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E23 Best Guests.mp4",
       "frame_index": 11937,
       "posted_at": "2026-12-26T01:08:31.978399+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::1971",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 1971,
+      "posted_at": "2026-12-26T01:38:29.559224+00:00"
     }
   ]
 }
