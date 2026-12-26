@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T10:08:29.696981+00:00",
+  "updated_at": "2026-12-26T10:38:28.653210+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E08 Growin' Crazy.mp4::5138",
-      "season": 1,
-      "episode": 8,
-      "title": "Growin' Crazy",
-      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
-      "frame_index": 5138,
-      "posted_at": "2026-12-21T05:38:28.745886+00:00"
-    },
     {
       "key": "Astroblast! S1E13 Are You My Piffin.mp4::1144",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 14559,
       "posted_at": "2026-12-26T10:08:29.696967+00:00"
+    },
+    {
+      "key": "Astroblast! S2E11 Hole in One.mp4::11766",
+      "season": 2,
+      "episode": 11,
+      "title": "Hole in One",
+      "filename": "Astroblast! S2E11 Hole in One.mp4",
+      "frame_index": 11766,
+      "posted_at": "2026-12-26T10:38:28.653198+00:00"
     }
   ]
 }
