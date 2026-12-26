@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T19:38:31.380894+00:00",
+  "updated_at": "2026-12-26T20:08:33.394776+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::9097",
-      "season": 2,
-      "episode": 25,
-      "title": "Bop Til You Drop",
-      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
-      "frame_index": 9097,
-      "posted_at": "2026-12-21T15:08:57.086932+00:00"
-    },
     {
       "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::5209",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 2980,
       "posted_at": "2026-12-26T19:38:31.380880+00:00"
+    },
+    {
+      "key": "Astroblast! S1E11 Glippi's Visit.mp4::11026",
+      "season": 1,
+      "episode": 11,
+      "title": "Glippi's Visit",
+      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
+      "frame_index": 11026,
+      "posted_at": "2026-12-26T20:08:33.394761+00:00"
     }
   ]
 }
