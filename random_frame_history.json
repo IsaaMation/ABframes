@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T06:08:39.361255+00:00",
+  "updated_at": "2026-12-27T06:38:26.916285+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E26 A Star is Born.mp4::12006",
-      "season": 1,
-      "episode": 26,
-      "title": "A Star is Born",
-      "filename": "Astroblast! S1E26 A Star is Born.mp4",
-      "frame_index": 12006,
-      "posted_at": "2026-12-22T01:38:31.760605+00:00"
-    },
     {
       "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::9795",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E23 Best Guests.mp4",
       "frame_index": 17006,
       "posted_at": "2026-12-27T06:08:39.361240+00:00"
+    },
+    {
+      "key": "Astroblast! S2E23 Best Guests.mp4::4517",
+      "season": 2,
+      "episode": 23,
+      "title": "Best Guests",
+      "filename": "Astroblast! S2E23 Best Guests.mp4",
+      "frame_index": 4517,
+      "posted_at": "2026-12-27T06:38:26.916277+00:00"
     }
   ]
 }
