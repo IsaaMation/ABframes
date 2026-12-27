@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:38:34.178522+00:00",
+  "updated_at": "2026-12-27T11:08:28.191861+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E04 Lights Out.mp4::9924",
-      "season": 2,
-      "episode": 4,
-      "title": "Lights Out",
-      "filename": "Astroblast! S2E04 Lights Out.mp4",
-      "frame_index": 9924,
-      "posted_at": "2026-12-22T06:08:30.866111+00:00"
-    },
     {
       "key": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4::9764",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 15209,
       "posted_at": "2026-12-27T10:38:34.178507+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::2824",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 2824,
+      "posted_at": "2026-12-27T11:08:28.191846+00:00"
     }
   ]
 }
