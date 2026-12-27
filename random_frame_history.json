@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T02:38:29.569866+00:00",
+  "updated_at": "2026-12-27T03:08:33.940776+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E12 Treasure Hunt.mp4::6717",
-      "season": 2,
-      "episode": 12,
-      "title": "Treasure Hunt",
-      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
-      "frame_index": 6717,
-      "posted_at": "2026-12-21T22:08:40.057246+00:00"
-    },
     {
       "key": "Astroblast! S2E24 Puzzle Hunt.mp4::16670",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
       "frame_index": 6514,
       "posted_at": "2026-12-27T02:38:29.569851+00:00"
+    },
+    {
+      "key": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4::18076",
+      "season": 1,
+      "episode": 16,
+      "title": "Don’t Fear the Surfboard",
+      "filename": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4",
+      "frame_index": 18076,
+      "posted_at": "2026-12-27T03:08:33.940762+00:00"
     }
   ]
 }
