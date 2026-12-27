@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:38:28.436004+00:00",
+  "updated_at": "2026-12-27T18:08:30.849870+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E08 Growin' Crazy.mp4::1142",
-      "season": 1,
-      "episode": 8,
-      "title": "Growin' Crazy",
-      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
-      "frame_index": 1142,
-      "posted_at": "2026-12-22T13:08:26.815861+00:00"
-    },
     {
       "key": "Astroblast! S2E22 A Gift From Halley.mp4::13145",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E26 Kapowsers!.mp4",
       "frame_index": 18443,
       "posted_at": "2026-12-27T17:38:28.435991+00:00"
+    },
+    {
+      "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::3533",
+      "season": 2,
+      "episode": 7,
+      "title": "I Love a Parade…Sometimes",
+      "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
+      "frame_index": 3533,
+      "posted_at": "2026-12-27T18:08:30.849855+00:00"
     }
   ]
 }
