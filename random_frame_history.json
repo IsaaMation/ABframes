@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:38:32.930386+00:00",
+  "updated_at": "2026-12-27T21:08:31.319600+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E22 A Gift From Halley.mp4::14570",
-      "season": 2,
-      "episode": 22,
-      "title": "A Gift From Halley",
-      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
-      "frame_index": 14570,
-      "posted_at": "2026-12-22T16:08:33.648705+00:00"
-    },
     {
       "key": "Astroblast! S1E14 Halley's Wannabe.mp4::1912",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E19 I Feel Fine.mp4",
       "frame_index": 14678,
       "posted_at": "2026-12-27T20:38:32.930371+00:00"
+    },
+    {
+      "key": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4::1223",
+      "season": 2,
+      "episode": 13,
+      "title": "Something Borrowed, Someone Blue",
+      "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
+      "frame_index": 1223,
+      "posted_at": "2026-12-27T21:08:31.319587+00:00"
     }
   ]
 }
