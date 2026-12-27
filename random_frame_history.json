@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T00:38:28.056871+00:00",
+  "updated_at": "2026-12-27T01:08:23.796976+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E26 Kapowsers!.mp4::13983",
-      "season": 2,
-      "episode": 26,
-      "title": "Kapowsers!",
-      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
-      "frame_index": 13983,
-      "posted_at": "2026-12-21T20:08:31.703428+00:00"
-    },
     {
       "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::11203",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
       "frame_index": 20417,
       "posted_at": "2026-12-27T00:38:28.056855+00:00"
+    },
+    {
+      "key": "Astroblast! S1E12 Don't Touch!.mp4::129",
+      "season": 1,
+      "episode": 12,
+      "title": "Don't Touch!",
+      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
+      "frame_index": 129,
+      "posted_at": "2026-12-27T01:08:23.796968+00:00"
     }
   ]
 }
