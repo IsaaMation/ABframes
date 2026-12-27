@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T09:38:26.298826+00:00",
+  "updated_at": "2026-12-27T10:08:32.523202+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E20 Shoes Blues.mp4::1944",
-      "season": 2,
-      "episode": 20,
-      "title": "Shoes Blues",
-      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
-      "frame_index": 1944,
-      "posted_at": "2026-12-22T05:08:31.455594+00:00"
-    },
     {
       "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::333",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E21 What a Mess!.mp4",
       "frame_index": 15418,
       "posted_at": "2026-12-27T09:38:26.298810+00:00"
+    },
+    {
+      "key": "Astroblast! S2E05 Shape Up.mp4::20820",
+      "season": 2,
+      "episode": 5,
+      "title": "Shape Up",
+      "filename": "Astroblast! S2E05 Shape Up.mp4",
+      "frame_index": 20820,
+      "posted_at": "2026-12-27T10:08:32.523189+00:00"
     }
   ]
 }
