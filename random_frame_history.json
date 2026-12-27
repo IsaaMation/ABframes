@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T02:08:30.749587+00:00",
+  "updated_at": "2026-12-27T02:38:29.569866+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::9975",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 9975,
-      "posted_at": "2026-12-21T21:39:07.280406+00:00"
-    },
     {
       "key": "Astroblast! S2E12 Treasure Hunt.mp4::6717",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E04 Lights Out.mp4",
       "frame_index": 3718,
       "posted_at": "2026-12-27T02:08:30.749575+00:00"
+    },
+    {
+      "key": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4::6514",
+      "season": 2,
+      "episode": 15,
+      "title": "GamGam Knows Best (aka The GamGam Games)",
+      "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
+      "frame_index": 6514,
+      "posted_at": "2026-12-27T02:38:29.569851+00:00"
     }
   ]
 }
