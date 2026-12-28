@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:38:26.505772+00:00",
+  "updated_at": "2026-12-28T10:08:29.056729+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E12 Don't Touch!.mp4::5229",
-      "season": 1,
-      "episode": 12,
-      "title": "Don't Touch!",
-      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
-      "frame_index": 5229,
-      "posted_at": "2026-12-23T05:08:25.243600+00:00"
-    },
     {
       "key": "Astroblast! S2E09 Stop Booging Me.mp4::20886",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 7266,
       "posted_at": "2026-12-28T09:38:26.505759+00:00"
+    },
+    {
+      "key": "Astroblast! S1E25 Comet's Gift.mp4::19767",
+      "season": 1,
+      "episode": 25,
+      "title": "Comet's Gift",
+      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
+      "frame_index": 19767,
+      "posted_at": "2026-12-28T10:08:29.056701+00:00"
     }
   ]
 }
