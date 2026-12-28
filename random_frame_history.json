@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T05:08:28.948542+00:00",
+  "updated_at": "2026-12-28T05:38:45.492520+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E12 Treasure Hunt.mp4::7903",
-      "season": 2,
-      "episode": 12,
-      "title": "Treasure Hunt",
-      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
-      "frame_index": 7903,
-      "posted_at": "2026-12-23T00:38:32.650082+00:00"
-    },
     {
       "key": "Astroblast! S2E01 A Bird in the Hand.mp4::15774",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E22 Beck and Call.mp4",
       "frame_index": 18704,
       "posted_at": "2026-12-28T05:08:28.948535+00:00"
+    },
+    {
+      "key": "Astroblast! S1E17 Billy Starrider.mp4::5459",
+      "season": 1,
+      "episode": 17,
+      "title": "Billy Starrider",
+      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
+      "frame_index": 5459,
+      "posted_at": "2026-12-28T05:38:45.492502+00:00"
     }
   ]
 }
