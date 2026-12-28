@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T06:38:28.816272+00:00",
+  "updated_at": "2026-12-28T07:08:32.918040+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E10 Just Peachy.mp4::5534",
-      "season": 2,
-      "episode": 10,
-      "title": "Just Peachy",
-      "filename": "Astroblast! S2E10 Just Peachy.mp4",
-      "frame_index": 5534,
-      "posted_at": "2026-12-23T02:08:31.381978+00:00"
-    },
     {
       "key": "Astroblast! S1E25 Comet's Gift.mp4::20199",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E04 Oh, Brother….mp4",
       "frame_index": 20784,
       "posted_at": "2026-12-28T06:38:28.816260+00:00"
+    },
+    {
+      "key": "Astroblast! S1E12 Don't Touch!.mp4::10095",
+      "season": 1,
+      "episode": 12,
+      "title": "Don't Touch!",
+      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
+      "frame_index": 10095,
+      "posted_at": "2026-12-28T07:08:32.918027+00:00"
     }
   ]
 }
