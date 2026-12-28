@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T00:38:26.581953+00:00",
+  "updated_at": "2026-12-28T01:08:32.072030+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4::5755",
-      "season": 2,
-      "episode": 13,
-      "title": "Something Borrowed, Someone Blue",
-      "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
-      "frame_index": 5755,
-      "posted_at": "2026-12-22T20:08:34.107846+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::16953",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 12700,
       "posted_at": "2026-12-28T00:38:26.581939+00:00"
+    },
+    {
+      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::1880",
+      "season": 1,
+      "episode": 23,
+      "title": "Sputnik Takes Charge",
+      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
+      "frame_index": 1880,
+      "posted_at": "2026-12-28T01:08:32.072009+00:00"
     }
   ]
 }
