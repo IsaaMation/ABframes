@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T01:38:24.291835+00:00",
+  "updated_at": "2026-12-28T02:08:42.594110+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E09 Twice the Talent.mp4::16807",
-      "season": 1,
-      "episode": 9,
-      "title": "Twice the Talent",
-      "filename": "Astroblast! S1E09 Twice the Talent.mp4",
-      "frame_index": 16807,
-      "posted_at": "2026-12-22T21:08:32.749695+00:00"
-    },
     {
       "key": "Astroblast! S1E18 Sore Loser.mp4::18363",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
       "frame_index": 15136,
       "posted_at": "2026-12-28T01:38:24.291820+00:00"
+    },
+    {
+      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::12122",
+      "season": 1,
+      "episode": 19,
+      "title": "Halley Goes Solo",
+      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
+      "frame_index": 12122,
+      "posted_at": "2026-12-28T02:08:42.594097+00:00"
     }
   ]
 }
