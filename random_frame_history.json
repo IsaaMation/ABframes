@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T21:38:32.669678+00:00",
+  "updated_at": "2026-12-28T22:08:30.840369+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::3610",
-      "season": 2,
-      "episode": 25,
-      "title": "Bop Til You Drop",
-      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
-      "frame_index": 3610,
-      "posted_at": "2026-12-23T17:08:30.238670+00:00"
-    },
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::20159",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E05 Shape Up.mp4",
       "frame_index": 21798,
       "posted_at": "2026-12-28T21:38:32.669660+00:00"
+    },
+    {
+      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::19831",
+      "season": 2,
+      "episode": 25,
+      "title": "Bop Til You Drop",
+      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
+      "frame_index": 19831,
+      "posted_at": "2026-12-28T22:08:30.840353+00:00"
     }
   ]
 }
