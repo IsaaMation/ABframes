@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T04:08:44.185899+00:00",
+  "updated_at": "2026-12-28T04:38:28.127233+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E20 Z-Max Mania.mp4::9206",
-      "season": 1,
-      "episode": 20,
-      "title": "Z-Max Mania",
-      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
-      "frame_index": 9206,
-      "posted_at": "2026-12-22T23:38:26.302706+00:00"
-    },
     {
       "key": "Astroblast! S1E03 Take Off!.mp4::21571",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
       "frame_index": 19270,
       "posted_at": "2026-12-28T04:08:44.185885+00:00"
+    },
+    {
+      "key": "Astroblast! S1E25 Comet's Gift.mp4::3128",
+      "season": 1,
+      "episode": 25,
+      "title": "Comet's Gift",
+      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
+      "frame_index": 3128,
+      "posted_at": "2026-12-28T04:38:28.127220+00:00"
     }
   ]
 }
