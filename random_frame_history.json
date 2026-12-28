@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T23:38:30.503097+00:00",
+  "updated_at": "2026-12-28T00:08:26.895169+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E26 Kapowsers!.mp4::1993",
-      "season": 2,
-      "episode": 26,
-      "title": "Kapowsers!",
-      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
-      "frame_index": 1993,
-      "posted_at": "2026-12-22T19:08:43.911462+00:00"
-    },
     {
       "key": "Astroblast! S2E05 Shape Up.mp4::13217",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 16549,
       "posted_at": "2026-12-27T23:38:30.503082+00:00"
+    },
+    {
+      "key": "Astroblast! S1E22 Beck and Call.mp4::15525",
+      "season": 1,
+      "episode": 22,
+      "title": "Beck and Call",
+      "filename": "Astroblast! S1E22 Beck and Call.mp4",
+      "frame_index": 15525,
+      "posted_at": "2026-12-28T00:08:26.895154+00:00"
     }
   ]
 }
