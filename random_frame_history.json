@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T10:38:34.124490+00:00",
+  "updated_at": "2026-12-28T11:08:31.207977+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E17 Billy Starrider.mp4::6539",
-      "season": 1,
-      "episode": 17,
-      "title": "Billy Starrider",
-      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
-      "frame_index": 6539,
-      "posted_at": "2026-12-23T06:08:29.386176+00:00"
-    },
     {
       "key": "Astroblast! S1E02 Smoothie Operator.mp4::6493",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E07 I'll Save You!.mp4",
       "frame_index": 18835,
       "posted_at": "2026-12-28T10:38:34.124475+00:00"
+    },
+    {
+      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::20339",
+      "season": 2,
+      "episode": 3,
+      "title": "Who Let the Stuffie Out",
+      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
+      "frame_index": 20339,
+      "posted_at": "2026-12-28T11:08:31.207964+00:00"
     }
   ]
 }
