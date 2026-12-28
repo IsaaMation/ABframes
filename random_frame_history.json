@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T16:08:27.495267+00:00",
+  "updated_at": "2026-12-28T16:38:28.559113+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E20 Z-Max Mania.mp4::18190",
-      "season": 1,
-      "episode": 20,
-      "title": "Z-Max Mania",
-      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
-      "frame_index": 18190,
-      "posted_at": "2026-12-23T11:38:27.010908+00:00"
-    },
     {
       "key": "Astroblast! S1E26 A Star is Born.mp4::13911",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
       "frame_index": 20728,
       "posted_at": "2026-12-28T16:08:27.495253+00:00"
+    },
+    {
+      "key": "Astroblast! S1E17 Billy Starrider.mp4::21074",
+      "season": 1,
+      "episode": 17,
+      "title": "Billy Starrider",
+      "filename": "Astroblast! S1E17 Billy Starrider.mp4",
+      "frame_index": 21074,
+      "posted_at": "2026-12-28T16:38:28.559099+00:00"
     }
   ]
 }
