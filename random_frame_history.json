@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T17:38:29.937689+00:00",
+  "updated_at": "2026-12-28T18:09:14.166456+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E12 Don't Touch!.mp4::364",
-      "season": 1,
-      "episode": 12,
-      "title": "Don't Touch!",
-      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
-      "frame_index": 364,
-      "posted_at": "2026-12-23T13:08:28.234950+00:00"
-    },
     {
       "key": "Astroblast! S2E01 A Bird in the Hand.mp4::15887",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
       "frame_index": 5902,
       "posted_at": "2026-12-28T17:38:29.937677+00:00"
+    },
+    {
+      "key": "Astroblast! S1E11 Glippi's Visit.mp4::7330",
+      "season": 1,
+      "episode": 11,
+      "title": "Glippi's Visit",
+      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
+      "frame_index": 7330,
+      "posted_at": "2026-12-28T18:09:14.166443+00:00"
     }
   ]
 }
