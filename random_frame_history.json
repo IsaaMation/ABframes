@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T17:08:31.899967+00:00",
+  "updated_at": "2026-12-28T17:38:29.937689+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::9020",
-      "season": 1,
-      "episode": 1,
-      "title": "Spic 'n' Span",
-      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
-      "frame_index": 9020,
-      "posted_at": "2026-12-23T12:38:48.733199+00:00"
-    },
     {
       "key": "Astroblast! S1E12 Don't Touch!.mp4::364",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 8824,
       "posted_at": "2026-12-28T17:08:31.899954+00:00"
+    },
+    {
+      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::5902",
+      "season": 2,
+      "episode": 1,
+      "title": "A Bird in the Hand",
+      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
+      "frame_index": 5902,
+      "posted_at": "2026-12-28T17:38:29.937677+00:00"
     }
   ]
 }
