@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T22:38:34.728811+00:00",
+  "updated_at": "2026-12-28T23:08:30.522054+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E10 Just Peachy.mp4::18237",
-      "season": 2,
-      "episode": 10,
-      "title": "Just Peachy",
-      "filename": "Astroblast! S2E10 Just Peachy.mp4",
-      "frame_index": 18237,
-      "posted_at": "2026-12-23T18:08:32.613888+00:00"
-    },
     {
       "key": "Astroblast! S1E01 Spic 'n' Span.mp4::568",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
       "frame_index": 21624,
       "posted_at": "2026-12-28T22:38:34.728798+00:00"
+    },
+    {
+      "key": "Astroblast! S1E25 Comet's Gift.mp4::17720",
+      "season": 1,
+      "episode": 25,
+      "title": "Comet's Gift",
+      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
+      "frame_index": 17720,
+      "posted_at": "2026-12-28T23:08:30.522041+00:00"
     }
   ]
 }
