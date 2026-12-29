@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T05:08:32.378756+00:00",
+  "updated_at": "2026-12-29T05:38:40.292161+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E13 Are You My Piffin.mp4::12367",
-      "season": 1,
-      "episode": 13,
-      "title": "Are You My Piffin",
-      "filename": "Astroblast! S1E13 Are You My Piffin.mp4",
-      "frame_index": 12367,
-      "posted_at": "2026-12-24T00:38:29.160928+00:00"
-    },
     {
       "key": "Astroblast! S2E24 Puzzle Hunt.mp4::21438",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
       "frame_index": 3643,
       "posted_at": "2026-12-29T05:08:32.378742+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::17539",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 17539,
+      "posted_at": "2026-12-29T05:38:40.292148+00:00"
     }
   ]
 }
