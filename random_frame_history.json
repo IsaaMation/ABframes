@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T13:38:38.364015+00:00",
+  "updated_at": "2026-12-29T14:08:33.274586+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::12407",
-      "season": 1,
-      "episode": 1,
-      "title": "Spic 'n' Span",
-      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
-      "frame_index": 12407,
-      "posted_at": "2026-12-24T09:08:42.004307+00:00"
-    },
     {
       "key": "Astroblast! S1E17 Billy Starrider.mp4::20161",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E07 I'll Save You!.mp4",
       "frame_index": 18145,
       "posted_at": "2026-12-29T13:38:38.364001+00:00"
+    },
+    {
+      "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::6616",
+      "season": 2,
+      "episode": 18,
+      "title": "Sing Along to the Bouncing Monkey",
+      "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
+      "frame_index": 6616,
+      "posted_at": "2026-12-29T14:08:33.274573+00:00"
     }
   ]
 }
