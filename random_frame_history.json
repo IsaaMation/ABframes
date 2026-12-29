@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T22:38:30.178087+00:00",
+  "updated_at": "2026-12-29T23:08:28.800731+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E05 Bend It Like Radar.mp4::13730",
-      "season": 1,
-      "episode": 5,
-      "title": "Bend It Like Radar",
-      "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
-      "frame_index": 13730,
-      "posted_at": "2026-12-24T18:08:32.870585+00:00"
-    },
     {
       "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::5383",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
       "frame_index": 17161,
       "posted_at": "2026-12-29T22:38:30.178075+00:00"
+    },
+    {
+      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::8006",
+      "season": 2,
+      "episode": 24,
+      "title": "Puzzle Hunt",
+      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
+      "frame_index": 8006,
+      "posted_at": "2026-12-29T23:08:28.800718+00:00"
     }
   ]
 }
