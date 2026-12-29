@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T00:08:38.353956+00:00",
+  "updated_at": "2026-12-29T00:38:38.775893+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E20 Shoes Blues.mp4::2712",
-      "season": 2,
-      "episode": 20,
-      "title": "Shoes Blues",
-      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
-      "frame_index": 2712,
-      "posted_at": "2026-12-23T19:38:28.498560+00:00"
-    },
     {
       "key": "Astroblast! S1E20 Z-Max Mania.mp4::14740",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E07 I'll Save You!.mp4",
       "frame_index": 9426,
       "posted_at": "2026-12-29T00:08:38.353944+00:00"
+    },
+    {
+      "key": "Astroblast! S2E12 Treasure Hunt.mp4::13378",
+      "season": 2,
+      "episode": 12,
+      "title": "Treasure Hunt",
+      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
+      "frame_index": 13378,
+      "posted_at": "2026-12-29T00:38:38.775878+00:00"
     }
   ]
 }
