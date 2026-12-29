@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T08:38:28.313968+00:00",
+  "updated_at": "2026-12-29T09:08:46.535154+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E26 A Star is Born.mp4::5296",
-      "season": 1,
-      "episode": 26,
-      "title": "A Star is Born",
-      "filename": "Astroblast! S1E26 A Star is Born.mp4",
-      "frame_index": 5296,
-      "posted_at": "2026-12-24T04:08:29.995858+00:00"
-    },
     {
       "key": "Astroblast! S2E22 A Gift From Halley.mp4::5557",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
       "frame_index": 12370,
       "posted_at": "2026-12-29T08:38:28.313952+00:00"
+    },
+    {
+      "key": "Astroblast! S2E22 A Gift From Halley.mp4::7088",
+      "season": 2,
+      "episode": 22,
+      "title": "A Gift From Halley",
+      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
+      "frame_index": 7088,
+      "posted_at": "2026-12-29T09:08:46.535140+00:00"
     }
   ]
 }
