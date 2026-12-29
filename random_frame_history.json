@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:38:29.016952+00:00",
+  "updated_at": "2026-12-29T20:08:39.311982+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::4020",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 4020,
-      "posted_at": "2026-12-24T15:08:28.073825+00:00"
-    },
     {
       "key": "Astroblast! S1E07 I'll Save You!.mp4::9435",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E13 Are You My Piffin.mp4",
       "frame_index": 13166,
       "posted_at": "2026-12-29T19:38:29.016940+00:00"
+    },
+    {
+      "key": "Astroblast! S2E12 Treasure Hunt.mp4::16284",
+      "season": 2,
+      "episode": 12,
+      "title": "Treasure Hunt",
+      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
+      "frame_index": 16284,
+      "posted_at": "2026-12-29T20:08:39.311969+00:00"
     }
   ]
 }
