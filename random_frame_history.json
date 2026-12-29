@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T07:08:47.398124+00:00",
+  "updated_at": "2026-12-29T07:38:35.938586+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E06 Lost and Found.mp4::4537",
-      "season": 1,
-      "episode": 6,
-      "title": "Lost and Found",
-      "filename": "Astroblast! S1E06 Lost and Found.mp4",
-      "frame_index": 4537,
-      "posted_at": "2026-12-24T02:38:39.833651+00:00"
-    },
     {
       "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::3986",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E20 Shoes Blues.mp4",
       "frame_index": 12630,
       "posted_at": "2026-12-29T07:08:47.398111+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::6889",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 6889,
+      "posted_at": "2026-12-29T07:38:35.938572+00:00"
     }
   ]
 }
