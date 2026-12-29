@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T20:08:39.311982+00:00",
+  "updated_at": "2026-12-29T20:38:30.948682+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E07 I'll Save You!.mp4::9435",
-      "season": 1,
-      "episode": 7,
-      "title": "I'll Save You!",
-      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
-      "frame_index": 9435,
-      "posted_at": "2026-12-24T15:38:29.842033+00:00"
-    },
     {
       "key": "Astroblast! S2E10 Just Peachy.mp4::11509",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
       "frame_index": 16284,
       "posted_at": "2026-12-29T20:08:39.311969+00:00"
+    },
+    {
+      "key": "Astroblast! S1E26 A Star is Born.mp4::741",
+      "season": 1,
+      "episode": 26,
+      "title": "A Star is Born",
+      "filename": "Astroblast! S1E26 A Star is Born.mp4",
+      "frame_index": 741,
+      "posted_at": "2026-12-29T20:38:30.948668+00:00"
     }
   ]
 }
