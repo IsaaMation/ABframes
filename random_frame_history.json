@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T00:38:38.775893+00:00",
+  "updated_at": "2026-12-29T01:08:26.775417+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E20 Z-Max Mania.mp4::14740",
-      "season": 1,
-      "episode": 20,
-      "title": "Z-Max Mania",
-      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
-      "frame_index": 14740,
-      "posted_at": "2026-12-23T20:08:44.774234+00:00"
-    },
     {
       "key": "Astroblast! S2E23 Best Guests.mp4::17890",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
       "frame_index": 13378,
       "posted_at": "2026-12-29T00:38:38.775878+00:00"
+    },
+    {
+      "key": "Astroblast! S1E14 Halley's Wannabe.mp4::5357",
+      "season": 1,
+      "episode": 14,
+      "title": "Halley's Wannabe",
+      "filename": "Astroblast! S1E14 Halley's Wannabe.mp4",
+      "frame_index": 5357,
+      "posted_at": "2026-12-29T01:08:26.775402+00:00"
     }
   ]
 }
