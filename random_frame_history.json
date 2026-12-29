@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T05:38:40.292161+00:00",
+  "updated_at": "2026-12-29T06:08:28.293843+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::21438",
-      "season": 2,
-      "episode": 24,
-      "title": "Puzzle Hunt",
-      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
-      "frame_index": 21438,
-      "posted_at": "2026-12-24T01:08:32.756775+00:00"
-    },
     {
       "key": "Astroblast! S1E18 Sore Loser.mp4::1545",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
       "frame_index": 17539,
       "posted_at": "2026-12-29T05:38:40.292148+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::7409",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 7409,
+      "posted_at": "2026-12-29T06:08:28.293830+00:00"
     }
   ]
 }
