@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T06:38:29.805090+00:00",
+  "updated_at": "2026-12-29T07:08:47.398124+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E03 Take Off!.mp4::17605",
-      "season": 1,
-      "episode": 3,
-      "title": "Take Off!",
-      "filename": "Astroblast! S1E03 Take Off!.mp4",
-      "frame_index": 17605,
-      "posted_at": "2026-12-24T02:08:31.714186+00:00"
-    },
     {
       "key": "Astroblast! S1E06 Lost and Found.mp4::4537",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
       "frame_index": 2605,
       "posted_at": "2026-12-29T06:38:29.805078+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::12630",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 12630,
+      "posted_at": "2026-12-29T07:08:47.398111+00:00"
     }
   ]
 }
