@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T03:08:32.490379+00:00",
+  "updated_at": "2026-12-29T03:38:30.812839+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::5996",
-      "season": 1,
-      "episode": 19,
-      "title": "Halley Goes Solo",
-      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
-      "frame_index": 5996,
-      "posted_at": "2026-12-23T22:38:31.294150+00:00"
-    },
     {
       "key": "Astroblast! S1E04 Oh, Brother….mp4::11842",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E04 Oh, Brother….mp4",
       "frame_index": 14957,
       "posted_at": "2026-12-29T03:08:32.490367+00:00"
+    },
+    {
+      "key": "Astroblast! S1E08 Growin' Crazy.mp4::1987",
+      "season": 1,
+      "episode": 8,
+      "title": "Growin' Crazy",
+      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
+      "frame_index": 1987,
+      "posted_at": "2026-12-29T03:38:30.812824+00:00"
     }
   ]
 }
