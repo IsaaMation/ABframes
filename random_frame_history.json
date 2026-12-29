@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T07:38:35.938586+00:00",
+  "updated_at": "2026-12-29T08:08:28.665398+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::3986",
-      "season": 2,
-      "episode": 17,
-      "title": "Who's Afraid of the Big Bad Alligator",
-      "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
-      "frame_index": 3986,
-      "posted_at": "2026-12-24T03:08:27.074912+00:00"
-    },
     {
       "key": "Astroblast! S1E14 Halley's Wannabe.mp4::13114",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E03 Take Off!.mp4",
       "frame_index": 6889,
       "posted_at": "2026-12-29T07:38:35.938572+00:00"
+    },
+    {
+      "key": "Astroblast! S2E05 Shape Up.mp4::3452",
+      "season": 2,
+      "episode": 5,
+      "title": "Shape Up",
+      "filename": "Astroblast! S2E05 Shape Up.mp4",
+      "frame_index": 3452,
+      "posted_at": "2026-12-29T08:08:28.665384+00:00"
     }
   ]
 }
