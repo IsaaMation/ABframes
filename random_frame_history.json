@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T22:38:34.854186+00:00",
+  "updated_at": "2026-12-30T23:08:35.772875+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E02 Smoothie Operator.mp4::13218",
-      "season": 1,
-      "episode": 2,
-      "title": "Smoothie Operator",
-      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
-      "frame_index": 13218,
-      "posted_at": "2026-12-25T18:08:27.152729+00:00"
-    },
     {
       "key": "Astroblast! S1E14 Halley's Wannabe.mp4::18520",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
       "frame_index": 15304,
       "posted_at": "2026-12-30T22:38:34.854172+00:00"
+    },
+    {
+      "key": "Astroblast! S1E07 I'll Save You!.mp4::10057",
+      "season": 1,
+      "episode": 7,
+      "title": "I'll Save You!",
+      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
+      "frame_index": 10057,
+      "posted_at": "2026-12-30T23:08:35.772862+00:00"
     }
   ]
 }
