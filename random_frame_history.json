@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T21:08:33.085424+00:00",
+  "updated_at": "2026-12-30T21:38:40.877697+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::6830",
-      "season": 2,
-      "episode": 6,
-      "title": "Surfin' Space Safari",
-      "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
-      "frame_index": 6830,
-      "posted_at": "2026-12-25T16:38:26.449595+00:00"
-    },
     {
       "key": "Astroblast! S1E20 Z-Max Mania.mp4::20941",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
       "frame_index": 8221,
       "posted_at": "2026-12-30T21:08:33.085409+00:00"
+    },
+    {
+      "key": "Astroblast! S1E21 What a Mess!.mp4::9580",
+      "season": 1,
+      "episode": 21,
+      "title": "What a Mess!",
+      "filename": "Astroblast! S1E21 What a Mess!.mp4",
+      "frame_index": 9580,
+      "posted_at": "2026-12-30T21:38:40.877686+00:00"
     }
   ]
 }
