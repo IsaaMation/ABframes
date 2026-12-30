@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T00:38:34.630832+00:00",
+  "updated_at": "2026-12-30T01:08:44.128668+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::3717",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 3717,
-      "posted_at": "2026-12-24T20:08:24.597742+00:00"
-    },
     {
       "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::13910",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E11 Hole in One.mp4",
       "frame_index": 4194,
       "posted_at": "2026-12-30T00:38:34.630818+00:00"
+    },
+    {
+      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::13750",
+      "season": 2,
+      "episode": 1,
+      "title": "A Bird in the Hand",
+      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
+      "frame_index": 13750,
+      "posted_at": "2026-12-30T01:08:44.128655+00:00"
     }
   ]
 }
