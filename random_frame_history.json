@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:38:25.263420+00:00",
+  "updated_at": "2026-12-30T20:08:30.031907+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::12072",
-      "season": 1,
-      "episode": 1,
-      "title": "Spic 'n' Span",
-      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
-      "frame_index": 12072,
-      "posted_at": "2026-12-25T15:08:27.316379+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::14383",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
       "frame_index": 14071,
       "posted_at": "2026-12-30T19:38:25.263407+00:00"
+    },
+    {
+      "key": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4::12100",
+      "season": 2,
+      "episode": 13,
+      "title": "Something Borrowed, Someone Blue",
+      "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
+      "frame_index": 12100,
+      "posted_at": "2026-12-30T20:08:30.031894+00:00"
     }
   ]
 }
