@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T20:08:30.031907+00:00",
+  "updated_at": "2026-12-30T20:38:27.944413+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::14383",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 14383,
-      "posted_at": "2026-12-25T15:38:32.330780+00:00"
-    },
     {
       "key": "Astroblast! S2E19 I Feel Fine.mp4::18422",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 12100,
       "posted_at": "2026-12-30T20:08:30.031894+00:00"
+    },
+    {
+      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::1110",
+      "season": 2,
+      "episode": 24,
+      "title": "Puzzle Hunt",
+      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
+      "frame_index": 1110,
+      "posted_at": "2026-12-30T20:38:27.944399+00:00"
     }
   ]
 }
