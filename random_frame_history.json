@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T03:38:33.124059+00:00",
+  "updated_at": "2026-12-30T04:08:29.646709+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E12 Treasure Hunt.mp4::17530",
-      "season": 2,
-      "episode": 12,
-      "title": "Treasure Hunt",
-      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
-      "frame_index": 17530,
-      "posted_at": "2026-12-24T23:08:28.676893+00:00"
-    },
     {
       "key": "Astroblast! S2E05 Shape Up.mp4::13163",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E25 Comet's Gift.mp4",
       "frame_index": 9053,
       "posted_at": "2026-12-30T03:38:33.124046+00:00"
+    },
+    {
+      "key": "Astroblast! S2E12 Treasure Hunt.mp4::8221",
+      "season": 2,
+      "episode": 12,
+      "title": "Treasure Hunt",
+      "filename": "Astroblast! S2E12 Treasure Hunt.mp4",
+      "frame_index": 8221,
+      "posted_at": "2026-12-30T04:08:29.646696+00:00"
     }
   ]
 }
