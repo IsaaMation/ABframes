@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T08:08:29.697173+00:00",
+  "updated_at": "2026-12-30T08:38:28.220402+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E02 Smoothie Operator.mp4::14386",
-      "season": 1,
-      "episode": 2,
-      "title": "Smoothie Operator",
-      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
-      "frame_index": 14386,
-      "posted_at": "2026-12-25T03:38:31.213524+00:00"
-    },
     {
       "key": "Astroblast! S2E24 Puzzle Hunt.mp4::10385",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E16 Three's a Crowd.mp4",
       "frame_index": 4810,
       "posted_at": "2026-12-30T08:08:29.697159+00:00"
+    },
+    {
+      "key": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4::10265",
+      "season": 1,
+      "episode": 16,
+      "title": "Don’t Fear the Surfboard",
+      "filename": "Astroblast! S1E16 Don’t Fear the Surfboard.mp4",
+      "frame_index": 10265,
+      "posted_at": "2026-12-30T08:38:28.220396+00:00"
     }
   ]
 }
