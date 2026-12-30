@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T00:08:47.362705+00:00",
+  "updated_at": "2026-12-30T00:38:34.630832+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::9486",
-      "season": 2,
-      "episode": 6,
-      "title": "Surfin' Space Safari",
-      "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
-      "frame_index": 9486,
-      "posted_at": "2026-12-24T19:38:31.831671+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::3717",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
       "frame_index": 15196,
       "posted_at": "2026-12-30T00:08:47.362690+00:00"
+    },
+    {
+      "key": "Astroblast! S2E11 Hole in One.mp4::4194",
+      "season": 2,
+      "episode": 11,
+      "title": "Hole in One",
+      "filename": "Astroblast! S2E11 Hole in One.mp4",
+      "frame_index": 4194,
+      "posted_at": "2026-12-30T00:38:34.630818+00:00"
     }
   ]
 }
