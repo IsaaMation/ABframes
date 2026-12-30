@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:08:32.845715+00:00",
+  "updated_at": "2026-12-30T17:38:48.459399+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E02 Smoothie Operator.mp4::1049",
-      "season": 1,
-      "episode": 2,
-      "title": "Smoothie Operator",
-      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
-      "frame_index": 1049,
-      "posted_at": "2026-12-25T12:38:29.893561+00:00"
-    },
     {
       "key": "Astroblast! S1E21 What a Mess!.mp4::17566",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E17 Billy Starrider.mp4",
       "frame_index": 13605,
       "posted_at": "2026-12-30T17:08:32.845699+00:00"
+    },
+    {
+      "key": "Astroblast! S1E18 Sore Loser.mp4::7220",
+      "season": 1,
+      "episode": 18,
+      "title": "Sore Loser",
+      "filename": "Astroblast! S1E18 Sore Loser.mp4",
+      "frame_index": 7220,
+      "posted_at": "2026-12-30T17:38:48.459382+00:00"
     }
   ]
 }
