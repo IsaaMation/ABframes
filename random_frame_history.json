@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T15:38:31.881640+00:00",
+  "updated_at": "2026-12-30T16:08:38.349587+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E20 Shoes Blues.mp4::19420",
-      "season": 2,
-      "episode": 20,
-      "title": "Shoes Blues",
-      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
-      "frame_index": 19420,
-      "posted_at": "2026-12-25T11:08:28.605786+00:00"
-    },
     {
       "key": "Astroblast! S2E26 Kapowsers!.mp4::2995",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
       "frame_index": 15121,
       "posted_at": "2026-12-30T15:38:31.881625+00:00"
+    },
+    {
+      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::9887",
+      "season": 2,
+      "episode": 8,
+      "title": "Radar Sleeps Over",
+      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
+      "frame_index": 9887,
+      "posted_at": "2026-12-30T16:08:38.349571+00:00"
     }
   ]
 }
