@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T03:08:48.694824+00:00",
+  "updated_at": "2026-12-30T03:38:33.124059+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E26 Kapowsers!.mp4::20004",
-      "season": 2,
-      "episode": 26,
-      "title": "Kapowsers!",
-      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
-      "frame_index": 20004,
-      "posted_at": "2026-12-24T22:38:30.711718+00:00"
-    },
     {
       "key": "Astroblast! S2E12 Treasure Hunt.mp4::17530",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E18 Sore Loser.mp4",
       "frame_index": 15745,
       "posted_at": "2026-12-30T03:08:48.694811+00:00"
+    },
+    {
+      "key": "Astroblast! S1E25 Comet's Gift.mp4::9053",
+      "season": 1,
+      "episode": 25,
+      "title": "Comet's Gift",
+      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
+      "frame_index": 9053,
+      "posted_at": "2026-12-30T03:38:33.124046+00:00"
     }
   ]
 }
