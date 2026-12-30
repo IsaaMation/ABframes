@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T20:38:27.944413+00:00",
+  "updated_at": "2026-12-30T21:08:33.085424+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E19 I Feel Fine.mp4::18422",
-      "season": 2,
-      "episode": 19,
-      "title": "I Feel Fine",
-      "filename": "Astroblast! S2E19 I Feel Fine.mp4",
-      "frame_index": 18422,
-      "posted_at": "2026-12-25T16:08:31.282592+00:00"
-    },
     {
       "key": "Astroblast! S2E06 Surfin' Space Safari.mp4::6830",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
       "frame_index": 1110,
       "posted_at": "2026-12-30T20:38:27.944399+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::8221",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 8221,
+      "posted_at": "2026-12-30T21:08:33.085409+00:00"
     }
   ]
 }
