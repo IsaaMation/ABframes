@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:08:34.075856+00:00",
+  "updated_at": "2026-12-30T13:38:34.364202+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E26 Kapowsers!.mp4::3812",
-      "season": 2,
-      "episode": 26,
-      "title": "Kapowsers!",
-      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
-      "frame_index": 3812,
-      "posted_at": "2026-12-25T08:38:32.462085+00:00"
-    },
     {
       "key": "Astroblast! S2E24 Puzzle Hunt.mp4::9779",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 7107,
       "posted_at": "2026-12-30T13:08:34.075839+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::17994",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 17994,
+      "posted_at": "2026-12-30T13:38:34.364190+00:00"
     }
   ]
 }
