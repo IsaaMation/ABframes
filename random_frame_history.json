@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T16:08:32.414663+00:00",
+  "updated_at": "2026-12-31T16:38:33.591165+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::4139",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 4139,
-      "posted_at": "2026-12-26T11:38:36.737236+00:00"
-    },
     {
       "key": "Astroblast! S2E09 Stop Booging Me.mp4::15212",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 6352,
       "posted_at": "2026-12-31T16:08:32.414651+00:00"
+    },
+    {
+      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::1169",
+      "season": 2,
+      "episode": 3,
+      "title": "Who Let the Stuffie Out",
+      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
+      "frame_index": 1169,
+      "posted_at": "2026-12-31T16:38:33.591151+00:00"
     }
   ]
 }
