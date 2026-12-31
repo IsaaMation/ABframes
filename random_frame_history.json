@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T10:38:26.472639+00:00",
+  "updated_at": "2026-12-31T11:08:31.437595+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E24 The Clean Machine.mp4::7108",
-      "season": 1,
-      "episode": 24,
-      "title": "The Clean Machine",
-      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
-      "frame_index": 7108,
-      "posted_at": "2026-12-26T06:08:24.361201+00:00"
-    },
     {
       "key": "Astroblast! S1E14 Halley's Wannabe.mp4::20599",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 247,
       "posted_at": "2026-12-31T10:38:26.472626+00:00"
+    },
+    {
+      "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::21253",
+      "season": 2,
+      "episode": 2,
+      "title": "How Do You Get to Carnegie Nebula Practice, Practice, Practice",
+      "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
+      "frame_index": 21253,
+      "posted_at": "2026-12-31T11:08:31.437582+00:00"
     }
   ]
 }
