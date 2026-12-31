@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T04:38:25.572923+00:00",
+  "updated_at": "2026-12-31T05:08:28.980196+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E22 Beck and Call.mp4::8826",
-      "season": 1,
-      "episode": 22,
-      "title": "Beck and Call",
-      "filename": "Astroblast! S1E22 Beck and Call.mp4",
-      "frame_index": 8826,
-      "posted_at": "2026-12-26T00:08:31.944351+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::20168",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E23 Best Guests.mp4",
       "frame_index": 19240,
       "posted_at": "2026-12-31T04:38:25.572909+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::14126",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 14126,
+      "posted_at": "2026-12-31T05:08:28.980184+00:00"
     }
   ]
 }
