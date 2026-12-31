@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T09:08:30.847370+00:00",
+  "updated_at": "2026-12-31T09:38:30.404254+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E25 Comet's Gift.mp4::16048",
-      "season": 1,
-      "episode": 25,
-      "title": "Comet's Gift",
-      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
-      "frame_index": 16048,
-      "posted_at": "2026-12-26T04:38:30.423290+00:00"
-    },
     {
       "key": "Astroblast! S1E03 Take Off!.mp4::7716",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E13 Something Borrowed, Someone Blue.mp4",
       "frame_index": 9717,
       "posted_at": "2026-12-31T09:08:30.847357+00:00"
+    },
+    {
+      "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::18360",
+      "season": 2,
+      "episode": 3,
+      "title": "Who Let the Stuffie Out",
+      "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
+      "frame_index": 18360,
+      "posted_at": "2026-12-31T09:38:30.404239+00:00"
     }
   ]
 }
