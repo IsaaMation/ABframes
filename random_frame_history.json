@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T08:08:33.953861+00:00",
+  "updated_at": "2026-12-31T08:38:26.412931+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E08 Growin' Crazy.mp4::7007",
-      "season": 1,
-      "episode": 8,
-      "title": "Growin' Crazy",
-      "filename": "Astroblast! S1E08 Growin' Crazy.mp4",
-      "frame_index": 7007,
-      "posted_at": "2026-12-26T03:38:29.335326+00:00"
-    },
     {
       "key": "Astroblast! S2E11 Hole in One.mp4::19051",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4",
       "frame_index": 4555,
       "posted_at": "2026-12-31T08:08:33.953848+00:00"
+    },
+    {
+      "key": "Astroblast! S2E26 Kapowsers!.mp4::565",
+      "season": 2,
+      "episode": 26,
+      "title": "Kapowsers!",
+      "filename": "Astroblast! S2E26 Kapowsers!.mp4",
+      "frame_index": 565,
+      "posted_at": "2026-12-31T08:38:26.412917+00:00"
     }
   ]
 }
