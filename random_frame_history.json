@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T02:38:39.601244+00:00",
+  "updated_at": "2026-12-31T03:08:47.227110+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E24 Puzzle Hunt.mp4::1886",
-      "season": 2,
-      "episode": 24,
-      "title": "Puzzle Hunt",
-      "filename": "Astroblast! S2E24 Puzzle Hunt.mp4",
-      "frame_index": 1886,
-      "posted_at": "2026-12-25T22:08:31.486390+00:00"
-    },
     {
       "key": "Astroblast! S1E22 Beck and Call.mp4::7503",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E05 Shape Up.mp4",
       "frame_index": 3424,
       "posted_at": "2026-12-31T02:38:39.601228+00:00"
+    },
+    {
+      "key": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4::20465",
+      "season": 2,
+      "episode": 17,
+      "title": "Who's Afraid of the Big Bad Alligator",
+      "filename": "Astroblast! S2E17 Who's Afraid of the Big Bad Alligator.mp4",
+      "frame_index": 20465,
+      "posted_at": "2026-12-31T03:08:47.227096+00:00"
     }
   ]
 }
