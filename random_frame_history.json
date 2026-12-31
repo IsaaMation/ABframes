@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T14:08:37.850591+00:00",
+  "updated_at": "2026-12-31T14:38:26.997624+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E06 Lost and Found.mp4::6018",
-      "season": 1,
-      "episode": 6,
-      "title": "Lost and Found",
-      "filename": "Astroblast! S1E06 Lost and Found.mp4",
-      "frame_index": 6018,
-      "posted_at": "2026-12-26T09:38:28.936636+00:00"
-    },
     {
       "key": "Astroblast! S1E24 The Clean Machine.mp4::14559",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E06 Surfin' Space Safari.mp4",
       "frame_index": 10300,
       "posted_at": "2026-12-31T14:08:37.850576+00:00"
+    },
+    {
+      "key": "Astroblast! S1E26 A Star is Born.mp4::580",
+      "season": 1,
+      "episode": 26,
+      "title": "A Star is Born",
+      "filename": "Astroblast! S1E26 A Star is Born.mp4",
+      "frame_index": 580,
+      "posted_at": "2026-12-31T14:38:26.997612+00:00"
     }
   ]
 }
