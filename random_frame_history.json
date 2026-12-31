@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T09:38:30.404254+00:00",
+  "updated_at": "2026-12-31T10:08:26.334589+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E03 Take Off!.mp4::7716",
-      "season": 1,
-      "episode": 3,
-      "title": "Take Off!",
-      "filename": "Astroblast! S1E03 Take Off!.mp4",
-      "frame_index": 7716,
-      "posted_at": "2026-12-26T05:08:31.370086+00:00"
-    },
     {
       "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::3846",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E03 Who Let the Stuffie Out.mp4",
       "frame_index": 18360,
       "posted_at": "2026-12-31T09:38:30.404239+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::3475",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 3475,
+      "posted_at": "2026-12-31T10:08:26.334574+00:00"
     }
   ]
 }
