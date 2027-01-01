@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T02:08:39.491397+00:00",
+  "updated_at": "2027-01-01T02:38:21.748728+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::17936",
-      "season": 1,
-      "episode": 15,
-      "title": "Sputnik the Spoiler",
-      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
-      "frame_index": 17936,
-      "posted_at": "2026-12-26T21:38:24.146390+00:00"
-    },
     {
       "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::18959",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
       "frame_index": 3556,
       "posted_at": "2027-01-01T02:08:39.491382+00:00"
+    },
+    {
+      "key": "Astroblast! S2E10 Just Peachy.mp4::21295",
+      "season": 2,
+      "episode": 10,
+      "title": "Just Peachy",
+      "filename": "Astroblast! S2E10 Just Peachy.mp4",
+      "frame_index": 21295,
+      "posted_at": "2027-01-01T02:38:21.748714+00:00"
     }
   ]
 }
