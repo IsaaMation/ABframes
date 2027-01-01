@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T08:38:25.191203+00:00",
+  "updated_at": "2027-01-01T09:08:26.878561+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::18532",
-      "season": 1,
-      "episode": 23,
-      "title": "Sputnik Takes Charge",
-      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
-      "frame_index": 18532,
-      "posted_at": "2026-12-27T04:08:25.640021+00:00"
-    },
     {
       "key": "Astroblast! S1E18 Sore Loser.mp4::5772",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
       "frame_index": 10564,
       "posted_at": "2027-01-01T08:38:25.191193+00:00"
+    },
+    {
+      "key": "Astroblast! S2E11 Hole in One.mp4::2502",
+      "season": 2,
+      "episode": 11,
+      "title": "Hole in One",
+      "filename": "Astroblast! S2E11 Hole in One.mp4",
+      "frame_index": 2502,
+      "posted_at": "2027-01-01T09:08:26.878546+00:00"
     }
   ]
 }
