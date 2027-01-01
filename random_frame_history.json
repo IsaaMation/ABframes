@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T08:08:25.532130+00:00",
+  "updated_at": "2027-01-01T08:38:25.191203+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E10 Building the Perfect Present.mp4::17295",
-      "season": 1,
-      "episode": 10,
-      "title": "Building the Perfect Present",
-      "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
-      "frame_index": 17295,
-      "posted_at": "2026-12-27T03:38:29.240461+00:00"
-    },
     {
       "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::18532",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E20 Shoes Blues.mp4",
       "frame_index": 2101,
       "posted_at": "2027-01-01T08:08:25.532115+00:00"
+    },
+    {
+      "key": "Astroblast! S2E25 Bop Til You Drop.mp4::10564",
+      "season": 2,
+      "episode": 25,
+      "title": "Bop Til You Drop",
+      "filename": "Astroblast! S2E25 Bop Til You Drop.mp4",
+      "frame_index": 10564,
+      "posted_at": "2027-01-01T08:38:25.191193+00:00"
     }
   ]
 }
