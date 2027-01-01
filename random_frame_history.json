@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T11:38:25.217113+00:00",
+  "updated_at": "2027-01-01T12:08:27.530304+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::17334",
-      "season": 1,
-      "episode": 23,
-      "title": "Sputnik Takes Charge",
-      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
-      "frame_index": 17334,
-      "posted_at": "2026-12-27T07:08:27.602910+00:00"
-    },
     {
       "key": "Astroblast! S2E15 GamGam Knows Best (aka The GamGam Games).mp4::4092",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E14 Be Mine.mp4",
       "frame_index": 3754,
       "posted_at": "2027-01-01T11:38:25.217083+00:00"
+    },
+    {
+      "key": "Astroblast! S2E04 Lights Out.mp4::7611",
+      "season": 2,
+      "episode": 4,
+      "title": "Lights Out",
+      "filename": "Astroblast! S2E04 Lights Out.mp4",
+      "frame_index": 7611,
+      "posted_at": "2027-01-01T12:08:27.530295+00:00"
     }
   ]
 }
