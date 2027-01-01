@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T10:38:24.450264+00:00",
+  "updated_at": "2027-01-01T11:08:44.709529+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E23 Best Guests.mp4::17006",
-      "season": 2,
-      "episode": 23,
-      "title": "Best Guests",
-      "filename": "Astroblast! S2E23 Best Guests.mp4",
-      "frame_index": 17006,
-      "posted_at": "2026-12-27T06:08:39.361240+00:00"
-    },
     {
       "key": "Astroblast! S2E23 Best Guests.mp4::4517",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
       "frame_index": 4711,
       "posted_at": "2027-01-01T10:38:24.450225+00:00"
+    },
+    {
+      "key": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4::17474",
+      "season": 2,
+      "episode": 18,
+      "title": "Sing Along to the Bouncing Monkey",
+      "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
+      "frame_index": 17474,
+      "posted_at": "2027-01-01T11:08:44.709514+00:00"
     }
   ]
 }
