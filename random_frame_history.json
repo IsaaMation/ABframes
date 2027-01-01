@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:08:25.541707+00:00",
+  "updated_at": "2027-01-01T18:38:41.418774+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E09 Twice the Talent.mp4::7134",
-      "season": 1,
-      "episode": 9,
-      "title": "Twice the Talent",
-      "filename": "Astroblast! S1E09 Twice the Talent.mp4",
-      "frame_index": 7134,
-      "posted_at": "2026-12-27T13:38:28.123463+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::21129",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E13 Are You My Piffin.mp4",
       "frame_index": 17884,
       "posted_at": "2027-01-01T18:08:25.541694+00:00"
+    },
+    {
+      "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::17361",
+      "season": 2,
+      "episode": 7,
+      "title": "I Love a Parade…Sometimes",
+      "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
+      "frame_index": 17361,
+      "posted_at": "2027-01-01T18:38:41.418760+00:00"
     }
   ]
 }
