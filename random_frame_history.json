@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T19:38:39.912892+00:00",
+  "updated_at": "2027-01-01T20:08:34.175420+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E06 Lost and Found.mp4::18659",
-      "season": 1,
-      "episode": 6,
-      "title": "Lost and Found",
-      "filename": "Astroblast! S1E06 Lost and Found.mp4",
-      "frame_index": 18659,
-      "posted_at": "2026-12-27T15:08:34.740211+00:00"
-    },
     {
       "key": "Astroblast! S1E03 Take Off!.mp4::10205",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E12 Don't Touch!.mp4",
       "frame_index": 6835,
       "posted_at": "2027-01-01T19:38:39.912878+00:00"
+    },
+    {
+      "key": "Astroblast! S2E08 Radar Sleeps Over.mp4::16210",
+      "season": 2,
+      "episode": 8,
+      "title": "Radar Sleeps Over",
+      "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
+      "frame_index": 16210,
+      "posted_at": "2027-01-01T20:08:34.175406+00:00"
     }
   ]
 }
