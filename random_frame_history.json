@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T16:38:25.589891+00:00",
+  "updated_at": "2027-01-01T17:08:25.606874+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E10 Building the Perfect Present.mp4::1384",
-      "season": 1,
-      "episode": 10,
-      "title": "Building the Perfect Present",
-      "filename": "Astroblast! S1E10 Building the Perfect Present.mp4",
-      "frame_index": 1384,
-      "posted_at": "2026-12-27T12:08:37.710659+00:00"
-    },
     {
       "key": "Astroblast! S1E06 Lost and Found.mp4::16203",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E05 Bend It Like Radar.mp4",
       "frame_index": 16631,
       "posted_at": "2027-01-01T16:38:25.589878+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::20570",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 20570,
+      "posted_at": "2027-01-01T17:08:25.606861+00:00"
     }
   ]
 }
