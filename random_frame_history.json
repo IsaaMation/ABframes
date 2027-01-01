@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T06:08:25.908858+00:00",
+  "updated_at": "2027-01-01T06:38:21.548339+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E10 Just Peachy.mp4::15785",
-      "season": 2,
-      "episode": 10,
-      "title": "Just Peachy",
-      "filename": "Astroblast! S2E10 Just Peachy.mp4",
-      "frame_index": 15785,
-      "posted_at": "2026-12-27T01:38:27.838414+00:00"
-    },
     {
       "key": "Astroblast! S2E04 Lights Out.mp4::3718",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E26 Kapowsers!.mp4",
       "frame_index": 19932,
       "posted_at": "2027-01-01T06:08:25.908844+00:00"
+    },
+    {
+      "key": "Astroblast! S2E22 A Gift From Halley.mp4::1703",
+      "season": 2,
+      "episode": 22,
+      "title": "A Gift From Halley",
+      "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
+      "frame_index": 1703,
+      "posted_at": "2027-01-01T06:38:21.548323+00:00"
     }
   ]
 }
