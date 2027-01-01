@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T19:08:25.991853+00:00",
+  "updated_at": "2027-01-01T19:38:39.912892+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E02 Smoothie Operator.mp4::3603",
-      "season": 1,
-      "episode": 2,
-      "title": "Smoothie Operator",
-      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
-      "frame_index": 3603,
-      "posted_at": "2026-12-27T14:38:42.654399+00:00"
-    },
     {
       "key": "Astroblast! S1E06 Lost and Found.mp4::18659",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E08 Radar Sleeps Over.mp4",
       "frame_index": 11181,
       "posted_at": "2027-01-01T19:08:25.991840+00:00"
+    },
+    {
+      "key": "Astroblast! S1E12 Don't Touch!.mp4::6835",
+      "season": 1,
+      "episode": 12,
+      "title": "Don't Touch!",
+      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
+      "frame_index": 6835,
+      "posted_at": "2027-01-01T19:38:39.912878+00:00"
     }
   ]
 }
