@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T16:08:29.870830+00:00",
+  "updated_at": "2027-01-02T16:38:25.169333+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E18 Sore Loser.mp4::2256",
-      "season": 1,
-      "episode": 18,
-      "title": "Sore Loser",
-      "filename": "Astroblast! S1E18 Sore Loser.mp4",
-      "frame_index": 2256,
-      "posted_at": "2026-12-28T11:38:37.295543+00:00"
-    },
     {
       "key": "Astroblast! S1E07 I'll Save You!.mp4::21480",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E18 Sing Along to the Bouncing Monkey.mp4",
       "frame_index": 19296,
       "posted_at": "2027-01-02T16:08:29.870815+00:00"
+    },
+    {
+      "key": "Astroblast! S1E02 Smoothie Operator.mp4::14329",
+      "season": 1,
+      "episode": 2,
+      "title": "Smoothie Operator",
+      "filename": "Astroblast! S1E02 Smoothie Operator.mp4",
+      "frame_index": 14329,
+      "posted_at": "2027-01-02T16:38:25.169318+00:00"
     }
   ]
 }
