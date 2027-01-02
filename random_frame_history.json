@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T15:08:29.021709+00:00",
+  "updated_at": "2027-01-02T15:38:29.312392+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E07 I'll Save You!.mp4::18835",
-      "season": 1,
-      "episode": 7,
-      "title": "I'll Save You!",
-      "filename": "Astroblast! S1E07 I'll Save You!.mp4",
-      "frame_index": 18835,
-      "posted_at": "2026-12-28T10:38:34.124475+00:00"
-    },
     {
       "key": "Astroblast! S2E03 Who Let the Stuffie Out.mp4::20339",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
       "frame_index": 10354,
       "posted_at": "2027-01-02T15:08:29.021696+00:00"
+    },
+    {
+      "key": "Astroblast! S1E20 Z-Max Mania.mp4::15426",
+      "season": 1,
+      "episode": 20,
+      "title": "Z-Max Mania",
+      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
+      "frame_index": 15426,
+      "posted_at": "2027-01-02T15:38:29.312379+00:00"
     }
   ]
 }
