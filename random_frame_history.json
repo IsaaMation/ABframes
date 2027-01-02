@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T06:08:23.631190+00:00",
+  "updated_at": "2027-01-02T06:38:31.289439+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E20 Z-Max Mania.mp4::15136",
-      "season": 1,
-      "episode": 20,
-      "title": "Z-Max Mania",
-      "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
-      "frame_index": 15136,
-      "posted_at": "2026-12-28T01:38:24.291820+00:00"
-    },
     {
       "key": "Astroblast! S1E19 Halley Goes Solo.mp4::12122",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E09 Stop Booging Me.mp4",
       "frame_index": 2156,
       "posted_at": "2027-01-02T06:08:23.631182+00:00"
+    },
+    {
+      "key": "Astroblast! S1E23 Sputnik Takes Charge.mp4::11545",
+      "season": 1,
+      "episode": 23,
+      "title": "Sputnik Takes Charge",
+      "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
+      "frame_index": 11545,
+      "posted_at": "2027-01-02T06:38:31.289424+00:00"
     }
   ]
 }
