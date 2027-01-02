@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T08:38:28.283328+00:00",
+  "updated_at": "2027-01-02T09:08:23.311061+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E01 Spic 'n' Span.mp4::19270",
-      "season": 1,
-      "episode": 1,
-      "title": "Spic 'n' Span",
-      "filename": "Astroblast! S1E01 Spic 'n' Span.mp4",
-      "frame_index": 19270,
-      "posted_at": "2026-12-28T04:08:44.185885+00:00"
-    },
     {
       "key": "Astroblast! S1E25 Comet's Gift.mp4::3128",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E24 The Clean Machine.mp4",
       "frame_index": 20373,
       "posted_at": "2027-01-02T08:38:28.283313+00:00"
+    },
+    {
+      "key": "Astroblast! S1E11 Glippi's Visit.mp4::9456",
+      "season": 1,
+      "episode": 11,
+      "title": "Glippi's Visit",
+      "filename": "Astroblast! S1E11 Glippi's Visit.mp4",
+      "frame_index": 9456,
+      "posted_at": "2027-01-02T09:08:23.311048+00:00"
     }
   ]
 }
