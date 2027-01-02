@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T09:38:27.987575+00:00",
+  "updated_at": "2027-01-02T10:08:21.468023+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E22 Beck and Call.mp4::18704",
-      "season": 1,
-      "episode": 22,
-      "title": "Beck and Call",
-      "filename": "Astroblast! S1E22 Beck and Call.mp4",
-      "frame_index": 18704,
-      "posted_at": "2026-12-28T05:08:28.948535+00:00"
-    },
     {
       "key": "Astroblast! S1E17 Billy Starrider.mp4::5459",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E19 I Feel Fine.mp4",
       "frame_index": 12269,
       "posted_at": "2027-01-02T09:38:27.987560+00:00"
+    },
+    {
+      "key": "Astroblast! S2E11 Hole in One.mp4::13577",
+      "season": 2,
+      "episode": 11,
+      "title": "Hole in One",
+      "filename": "Astroblast! S2E11 Hole in One.mp4",
+      "frame_index": 13577,
+      "posted_at": "2027-01-02T10:08:21.468012+00:00"
     }
   ]
 }
