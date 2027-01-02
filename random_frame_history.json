@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T04:38:24.269354+00:00",
+  "updated_at": "2027-01-02T05:08:25.142543+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E22 Beck and Call.mp4::15525",
-      "season": 1,
-      "episode": 22,
-      "title": "Beck and Call",
-      "filename": "Astroblast! S1E22 Beck and Call.mp4",
-      "frame_index": 15525,
-      "posted_at": "2026-12-28T00:08:26.895154+00:00"
-    },
     {
       "key": "Astroblast! S1E05 Bend It Like Radar.mp4::12700",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E22 A Gift From Halley.mp4",
       "frame_index": 14367,
       "posted_at": "2027-01-02T04:38:24.269340+00:00"
+    },
+    {
+      "key": "Astroblast! S2E20 Shoes Blues.mp4::12657",
+      "season": 2,
+      "episode": 20,
+      "title": "Shoes Blues",
+      "filename": "Astroblast! S2E20 Shoes Blues.mp4",
+      "frame_index": 12657,
+      "posted_at": "2027-01-02T05:08:25.142529+00:00"
     }
   ]
 }
