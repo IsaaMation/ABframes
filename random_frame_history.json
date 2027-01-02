@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T06:38:31.289439+00:00",
+  "updated_at": "2027-01-02T07:08:23.982044+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E19 Halley Goes Solo.mp4::12122",
-      "season": 1,
-      "episode": 19,
-      "title": "Halley Goes Solo",
-      "filename": "Astroblast! S1E19 Halley Goes Solo.mp4",
-      "frame_index": 12122,
-      "posted_at": "2026-12-28T02:08:42.594097+00:00"
-    },
     {
       "key": "Astroblast! S2E24 Puzzle Hunt.mp4::12877",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E23 Sputnik Takes Charge.mp4",
       "frame_index": 11545,
       "posted_at": "2027-01-02T06:38:31.289424+00:00"
+    },
+    {
+      "key": "Astroblast! S2E01 A Bird in the Hand.mp4::21543",
+      "season": 2,
+      "episode": 1,
+      "title": "A Bird in the Hand",
+      "filename": "Astroblast! S2E01 A Bird in the Hand.mp4",
+      "frame_index": 21543,
+      "posted_at": "2027-01-02T07:08:23.982028+00:00"
     }
   ]
 }
