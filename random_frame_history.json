@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T17:38:27.506194+00:00",
+  "updated_at": "2027-01-02T18:08:26.210136+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4::9110",
-      "season": 2,
-      "episode": 2,
-      "title": "How Do You Get to Carnegie Nebula Practice, Practice, Practice",
-      "filename": "Astroblast! S2E02 How Do You Get to Carnegie Nebula Practice, Practice, Practice..mp4",
-      "frame_index": 9110,
-      "posted_at": "2026-12-28T13:08:40.214876+00:00"
-    },
     {
       "key": "Astroblast! S2E01 A Bird in the Hand.mp4::6070",
       "season": 2,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E14 Be Mine.mp4",
       "frame_index": 663,
       "posted_at": "2027-01-02T17:38:27.506182+00:00"
+    },
+    {
+      "key": "Astroblast! S1E09 Twice the Talent.mp4::3215",
+      "season": 1,
+      "episode": 9,
+      "title": "Twice the Talent",
+      "filename": "Astroblast! S1E09 Twice the Talent.mp4",
+      "frame_index": 3215,
+      "posted_at": "2027-01-02T18:08:26.210123+00:00"
     }
   ]
 }
