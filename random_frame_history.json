@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T08:08:22.548600+00:00",
+  "updated_at": "2027-01-02T08:38:28.283328+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E12 Don't Touch!.mp4::1910",
-      "season": 1,
-      "episode": 12,
-      "title": "Don't Touch!",
-      "filename": "Astroblast! S1E12 Don't Touch!.mp4",
-      "frame_index": 1910,
-      "posted_at": "2026-12-28T03:38:31.172940+00:00"
-    },
     {
       "key": "Astroblast! S1E01 Spic 'n' Span.mp4::19270",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E20 Z-Max Mania.mp4",
       "frame_index": 16812,
       "posted_at": "2027-01-02T08:08:22.548586+00:00"
+    },
+    {
+      "key": "Astroblast! S1E24 The Clean Machine.mp4::20373",
+      "season": 1,
+      "episode": 24,
+      "title": "The Clean Machine",
+      "filename": "Astroblast! S1E24 The Clean Machine.mp4",
+      "frame_index": 20373,
+      "posted_at": "2027-01-02T08:38:28.283313+00:00"
     }
   ]
 }
