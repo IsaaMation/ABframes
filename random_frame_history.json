@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T14:38:27.560011+00:00",
+  "updated_at": "2027-01-02T15:08:29.021709+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E25 Comet's Gift.mp4::19767",
-      "season": 1,
-      "episode": 25,
-      "title": "Comet's Gift",
-      "filename": "Astroblast! S1E25 Comet's Gift.mp4",
-      "frame_index": 19767,
-      "posted_at": "2026-12-28T10:08:29.056701+00:00"
-    },
     {
       "key": "Astroblast! S1E07 I'll Save You!.mp4::18835",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S2E20 Shoes Blues.mp4",
       "frame_index": 1639,
       "posted_at": "2027-01-02T14:38:27.559998+00:00"
+    },
+    {
+      "key": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4::10354",
+      "season": 2,
+      "episode": 7,
+      "title": "I Love a Parade…Sometimes",
+      "filename": "Astroblast! S2E07 I Love a Parade…Sometimes.mp4",
+      "frame_index": 10354,
+      "posted_at": "2027-01-02T15:08:29.021696+00:00"
     }
   ]
 }
