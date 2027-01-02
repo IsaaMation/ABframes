@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T03:38:27.025299+00:00",
+  "updated_at": "2027-01-02T04:08:26.467239+00:00",
   "recent": [
-    {
-      "key": "Astroblast! S1E15 Sputnik the Spoiler.mp4::1829",
-      "season": 1,
-      "episode": 15,
-      "title": "Sputnik the Spoiler",
-      "filename": "Astroblast! S1E15 Sputnik the Spoiler.mp4",
-      "frame_index": 1829,
-      "posted_at": "2026-12-27T23:08:30.481502+00:00"
-    },
     {
       "key": "Astroblast! S1E14 Halley's Wannabe.mp4::16549",
       "season": 1,
@@ -2251,6 +2242,15 @@
       "filename": "Astroblast! S1E18 Sore Loser.mp4",
       "frame_index": 20095,
       "posted_at": "2027-01-02T03:38:27.025285+00:00"
+    },
+    {
+      "key": "Astroblast! S1E03 Take Off!.mp4::7758",
+      "season": 1,
+      "episode": 3,
+      "title": "Take Off!",
+      "filename": "Astroblast! S1E03 Take Off!.mp4",
+      "frame_index": 7758,
+      "posted_at": "2027-01-02T04:08:26.467226+00:00"
     }
   ]
 }
